@@ -1,0 +1,55 @@
+{
+ "id": "Prop_Savanna_TermiteMound",
+ "category": "Props",
+ "class": "prop",
+ "voxel_studs": 0.45,
+ "tris": 436,
+ "budget": 1500,
+ "size_studs": {
+  "w": 4.95,
+  "d": 3.6,
+  "h": 8.55
+ },
+ "bbox_min": [
+  -2.475,
+  -1.8,
+  0.0
+ ],
+ "bbox_max": [
+  2.475,
+  1.8,
+  8.55
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": null,
+ "symmetry_error": null,
+ "parts": [
+  {
+   "name": "Prop_Savanna_TermiteMound",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 436,
+   "dims": [
+    4.95,
+    3.6,
+    8.55
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y"
+ },
+ "uv": "stud",
+ "tints": {},
+ "glb": "Exports/GLB/Props/Prop_Savanna_TermiteMound.glb",
+ "render": "Exports/Renders/Props/Prop_Savanna_TermiteMound.png",
+ "compare": "BlenderScripts/_review/Prop_Savanna_TermiteMound_compare.png",
+ "seconds": 5.0
+}

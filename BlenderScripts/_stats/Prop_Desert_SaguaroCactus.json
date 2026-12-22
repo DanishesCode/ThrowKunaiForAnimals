@@ -1,0 +1,55 @@
+{
+ "id": "Prop_Desert_SaguaroCactus",
+ "category": "Props",
+ "class": "prop",
+ "voxel_studs": 0.45,
+ "tris": 764,
+ "budget": 1500,
+ "size_studs": {
+  "w": 6.3,
+  "d": 3.15,
+  "h": 10.8
+ },
+ "bbox_min": [
+  -3.375,
+  -1.35,
+  0.0
+ ],
+ "bbox_max": [
+  2.925,
+  1.8,
+  10.8
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": null,
+ "symmetry_error": null,
+ "parts": [
+  {
+   "name": "Prop_Desert_SaguaroCactus",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 764,
+   "dims": [
+    6.3,
+    3.15,
+    10.8
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y"
+ },
+ "uv": "stud",
+ "tints": {},
+ "glb": "Exports/GLB/Props/Prop_Desert_SaguaroCactus.glb",
+ "render": "Exports/Renders/Props/Prop_Desert_SaguaroCactus.png",
+ "compare": "BlenderScripts/_review/Prop_Desert_SaguaroCactus_compare.png",
+ "seconds": 7.0
+}

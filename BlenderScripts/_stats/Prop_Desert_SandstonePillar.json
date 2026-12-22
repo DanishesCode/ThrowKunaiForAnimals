@@ -1,0 +1,55 @@
+{
+ "id": "Prop_Desert_SandstonePillar",
+ "category": "Props",
+ "class": "prop",
+ "voxel_studs": 0.7,
+ "tris": 396,
+ "budget": 1500,
+ "size_studs": {
+  "w": 6.3,
+  "d": 6.3,
+  "h": 13.3
+ },
+ "bbox_min": [
+  -3.15,
+  -2.8,
+  0.0
+ ],
+ "bbox_max": [
+  3.15,
+  3.5,
+  13.3
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": null,
+ "symmetry_error": null,
+ "parts": [
+  {
+   "name": "Prop_Desert_SandstonePillar",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 396,
+   "dims": [
+    6.3,
+    6.3,
+    13.3
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y"
+ },
+ "uv": "stud",
+ "tints": {},
+ "glb": "Exports/GLB/Props/Prop_Desert_SandstonePillar.glb",
+ "render": "Exports/Renders/Props/Prop_Desert_SandstonePillar.png",
+ "compare": "BlenderScripts/_review/Prop_Desert_SandstonePillar_compare.png",
+ "seconds": 12.8
+}

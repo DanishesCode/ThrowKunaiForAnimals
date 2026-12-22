@@ -1,0 +1,45 @@
+{
+ "id": "Prop_Snow_Snowman",
+ "category": "Props",
+ "class": "prop",
+ "voxel_studs": 0.5,
+ "tris": 424,
+ "size_studs": {
+  "w": 6.5,
+  "d": 4.0,
+  "h": 8.0
+ },
+ "bbox_min": [
+  -3.25,
+  -2.0,
+  0.0
+ ],
+ "bbox_max": [
+  3.25,
+  2.0,
+  8.0
+ ],
+ "parts": [
+  {
+   "name": "Prop_Snow_Snowman",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 424,
+   "dims": [
+    6.5,
+    4.0,
+    8.0
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y"
+ },
+ "uv": "stud",
+ "tints": {}
+}

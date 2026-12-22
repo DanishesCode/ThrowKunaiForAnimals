@@ -1,0 +1,55 @@
+{
+ "id": "Prop_Savanna_TallGrassCluster",
+ "category": "Props",
+ "class": "prop",
+ "voxel_studs": 0.3,
+ "tris": 308,
+ "budget": 1500,
+ "size_studs": {
+  "w": 3.3,
+  "d": 1.2,
+  "h": 3.9
+ },
+ "bbox_min": [
+  -1.65,
+  -0.6,
+  0.0
+ ],
+ "bbox_max": [
+  1.65,
+  0.6,
+  3.9
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": null,
+ "symmetry_error": null,
+ "parts": [
+  {
+   "name": "Prop_Savanna_TallGrassCluster",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 308,
+   "dims": [
+    3.3,
+    1.2,
+    3.9
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y"
+ },
+ "uv": "stud",
+ "tints": {},
+ "glb": "Exports/GLB/Props/Prop_Savanna_TallGrassCluster.glb",
+ "render": "Exports/Renders/Props/Prop_Savanna_TallGrassCluster.png",
+ "compare": "BlenderScripts/_review/Prop_Savanna_TallGrassCluster_compare.png",
+ "seconds": 12.6
+}

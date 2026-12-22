@@ -1,0 +1,45 @@
+{
+ "id": "Prop_Jungle_PalmTree",
+ "category": "Props",
+ "class": "prop",
+ "voxel_studs": 0.65,
+ "tris": 754,
+ "size_studs": {
+  "w": 9.1,
+  "d": 7.8,
+  "h": 14.3
+ },
+ "bbox_min": [
+  -3.9,
+  -3.9,
+  0.0
+ ],
+ "bbox_max": [
+  5.2,
+  3.9,
+  14.3
+ ],
+ "parts": [
+  {
+   "name": "Prop_Jungle_PalmTree",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 754,
+   "dims": [
+    9.1,
+    7.8,
+    14.3
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y"
+ },
+ "uv": "stud",
+ "tints": {}
+}

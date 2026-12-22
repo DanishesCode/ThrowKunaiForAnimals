@@ -1,0 +1,45 @@
+{
+ "id": "Prop_Snow_IglooMini",
+ "category": "Props",
+ "class": "prop",
+ "voxel_studs": 0.75,
+ "tris": 400,
+ "size_studs": {
+  "w": 7.5,
+  "d": 7.5,
+  "h": 5.25
+ },
+ "bbox_min": [
+  -3.75,
+  -4.5,
+  0.0
+ ],
+ "bbox_max": [
+  3.75,
+  3.0,
+  5.25
+ ],
+ "parts": [
+  {
+   "name": "Prop_Snow_IglooMini",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 400,
+   "dims": [
+    7.5,
+    7.5,
+    5.25
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y"
+ },
+ "uv": "stud",
+ "tints": {}
+}

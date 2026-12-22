@@ -1,0 +1,95 @@
+--!strict
+-- Edit-mode tool (ServerStorage.BuildTools.DressBiomes), never required by the game: dresses the rims of biomes 3-12.
+--   dress(biome?) -> report    one biome by name, or every biome whose props are in MapKit
+-- Run it again after BuildMap, which clears Workspace.Map.Dressing. Farm and Forest come from dressing.py.
+-- Nothing stands on the lane floor (animals cross it) and nothing on a rim comes closer to the lane than |x| = 46.
+local LENGTH = 120
+
+type Piece = { any } -- { prop, scale }
+type Set = { Index: number, Low: { Piece }, Mid: { Piece }, High: { Piece }, Back: { Piece }, Hero: Piece }
+
+local SETS: { [string]: Set } = {
+	Savanna = { Index = 3,
+		Low = { { "TallGrassCluster", 1.2 }, { "TallGrassCluster", 0.9 }, { "DryBoulder", 0.8 } },
+		Mid = { { "AcaciaTree", 1 }, { "DryBoulder", 1.3 }, { "TallGrassCluster", 1.5 } },
+		High = { { "AcaciaTree", 1.4 }, { "TermiteMound", 1.2 } },
+		Back = { { "AcaciaTree", 1.9 }, { "AcaciaTree", 1.6 } },
+		Hero = { "TermiteMound", 1.5 } },
+	Jungle = { Index = 4,
+		Low = { { "GiantFlower", 1 }, { "GiantFlower", 0.75 } },
+		Mid = { { "PalmTree", 0.9 }, { "GiantFlower", 1.4 }, { "StoneTotem", 1 } },
+		High = { { "PalmTree", 1.3 }, { "PalmTree", 1.1 } },
+		Back = { { "PalmTree", 1.7 }, { "PalmTree", 1.5 } },
+		Hero = { "VineArch", 1 } },
+	Desert = { Index = 5,
+		Low = { { "SaguaroCactus", 0.6 }, { "SaguaroCactus", 0.45 } },
+		Mid = { { "SaguaroCactus", 1 }, { "SandstonePillar", 0.8 } },
+		High = { { "SaguaroCactus", 1.4 }, { "SandstonePillar", 1.2 }, { "OasisPalm", 1.1 } },
+		Back = { { "SandstonePillar", 1.6 }, { "MiniPyramid", 2 } },
+		Hero = { "MiniPyramid", 1.1 } },
+	Snow = { Index = 6,
+		Low = { { "IceCrystalCluster", 0.9 }, { "Snowman", 0.8 }, { "IceCrystalCluster", 0.7 } },
+		Mid = { { "FrostedPine", 0.9 }, { "Snowman", 1.1 }, { "IceCrystalCluster", 1.2 } },
+		High = { { "FrostedPine", 1.3 }, { "FrostedPine", 1.1 } },
+		Back = { { "FrostedPine", 1.8 }, { "FrostedPine", 1.6 } },
+		Hero = { "IglooMini", 1.4 } },
+}
+
+-- x from the lane's middle, ledge height, spacing, first z
+local ROWS = {
+	{ Key = "Low", X = 53, Y = 15, Every = 16, From = 12 },
+	{ Key = "Mid", X = 63, Y = 28, Every = 16, From = 8 },
+	{ Key = "High", X = 76, Y = 41, Every = 18, From = 14 },
+	{ Key = "Back", X = 93, Y = 41, Every = 20, From = 8 },
+	{ Key = "Back", X = 108, Y = 41, Every = 20, From = 18 },
+}
+
+return function(only: string?): string
+	local kit = (script.Parent :: any).MapKit
+	local dressing = (workspace :: any).Map.Dressing
+	local report = {}
+	for biome, set in SETS do
+		if (only and only ~= biome) or not kit:FindFirstChild(`Prop_{biome}_{set.Hero[1]}`) then
+			continue
+		end
+		local old = dressing:FindFirstChild(biome)
+		if old then
+			old:Destroy()
+		end
+		local folder = Instance.new("Folder")
+		folder.Name = biome
+		local count = 0
+		local function put(piece: Piece, x: number, y: number, z: number, faceLane: boolean, turn: number)
+			local model = kit[`Prop_{biome}_{piece[1]}`]:Clone()
+			model:ScaleTo(piece[2])
+			count += 1
+			model.Name = `{piece[1]}_{count}`
+			-- fronts look down -Z: turned to the lane, with a small twist so a row is not a stencil
+			local yaw = (if x < 0 then -90 else 90) + (if faceLane then 0 else turn)
+			model:PivotTo(CFrame.new(x, y, -(set.Index - 1) * LENGTH - z) * CFrame.Angles(0, math.rad(yaw), 0))
+			for _, part in model:GetDescendants() do
+				if part:IsA("BasePart") then
+					part.CanCollide, part.CanQuery, part.CanTouch, part.CastShadow = false, false, false, false
+				end
+			end
+			model.Parent = folder
+		end
+		for _, side in { -1, 1 } do
+			for r, row in ROWS do
+				local pieces = (set :: any)[row.Key] :: { Piece }
+				local k = if side > 0 then 1 else 0
+				for z = row.From, LENGTH - 6, row.Every do
+					k += 1
+					if not (row.Key == "Mid" and math.abs(z - LENGTH / 2) < 14) then
+						put(pieces[(k + r) % #pieces + 1], side * row.X, row.Y, z, false, (k * 7 % 5 - 2) * 8)
+					end
+				end
+			end
+			put(set.Hero, side * 64, 28, LENGTH / 2, true, 0)
+		end
+		folder.Parent = dressing
+		table.insert(report, `{biome} {count}`)
+		task.wait()
+	end
+	return table.concat(report, ", ")
+end

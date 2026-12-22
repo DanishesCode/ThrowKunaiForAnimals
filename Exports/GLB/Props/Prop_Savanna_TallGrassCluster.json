@@ -1,0 +1,45 @@
+{
+ "id": "Prop_Savanna_TallGrassCluster",
+ "category": "Props",
+ "class": "prop",
+ "voxel_studs": 0.3,
+ "tris": 308,
+ "size_studs": {
+  "w": 3.3,
+  "d": 1.2,
+  "h": 3.9
+ },
+ "bbox_min": [
+  -1.65,
+  -0.6,
+  0.0
+ ],
+ "bbox_max": [
+  1.65,
+  0.6,
+  3.9
+ ],
+ "parts": [
+  {
+   "name": "Prop_Savanna_TallGrassCluster",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 308,
+   "dims": [
+    3.3,
+    1.2,
+    3.9
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y"
+ },
+ "uv": "stud",
+ "tints": {}
+}

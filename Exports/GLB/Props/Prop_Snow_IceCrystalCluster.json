@@ -1,0 +1,45 @@
+{
+ "id": "Prop_Snow_IceCrystalCluster",
+ "category": "Props",
+ "class": "prop",
+ "voxel_studs": 0.45,
+ "tris": 576,
+ "size_studs": {
+  "w": 5.4,
+  "d": 5.4,
+  "h": 8.1
+ },
+ "bbox_min": [
+  -2.7,
+  -2.7,
+  0.0
+ ],
+ "bbox_max": [
+  2.7,
+  2.7,
+  8.1
+ ],
+ "parts": [
+  {
+   "name": "Prop_Snow_IceCrystalCluster",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 576,
+   "dims": [
+    5.4,
+    5.4,
+    8.1
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y"
+ },
+ "uv": "stud",
+ "tints": {}
+}

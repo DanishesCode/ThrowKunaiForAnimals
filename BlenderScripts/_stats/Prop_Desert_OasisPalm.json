@@ -1,0 +1,55 @@
+{
+ "id": "Prop_Desert_OasisPalm",
+ "category": "Props",
+ "class": "prop",
+ "voxel_studs": 0.75,
+ "tris": 1050,
+ "budget": 1500,
+ "size_studs": {
+  "w": 12.0,
+  "d": 12.0,
+  "h": 12.75
+ },
+ "bbox_min": [
+  -5.25,
+  -6.0,
+  0.0
+ ],
+ "bbox_max": [
+  6.75,
+  6.0,
+  12.75
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": null,
+ "symmetry_error": null,
+ "parts": [
+  {
+   "name": "Prop_Desert_OasisPalm",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 1050,
+   "dims": [
+    12.0,
+    12.0,
+    12.75
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y"
+ },
+ "uv": "stud",
+ "tints": {},
+ "glb": "Exports/GLB/Props/Prop_Desert_OasisPalm.glb",
+ "render": "Exports/Renders/Props/Prop_Desert_OasisPalm.png",
+ "compare": "BlenderScripts/_review/Prop_Desert_OasisPalm_compare.png",
+ "seconds": 13.2
+}

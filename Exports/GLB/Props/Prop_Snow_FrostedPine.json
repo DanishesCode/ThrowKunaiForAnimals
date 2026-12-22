@@ -1,0 +1,45 @@
+{
+ "id": "Prop_Snow_FrostedPine",
+ "category": "Props",
+ "class": "prop",
+ "voxel_studs": 0.85,
+ "tris": 566,
+ "size_studs": {
+  "w": 10.2,
+  "d": 10.2,
+  "h": 14.45
+ },
+ "bbox_min": [
+  -5.1,
+  -5.1,
+  0.0
+ ],
+ "bbox_max": [
+  5.1,
+  5.1,
+  14.45
+ ],
+ "parts": [
+  {
+   "name": "Prop_Snow_FrostedPine",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 566,
+   "dims": [
+    10.2,
+    10.2,
+    14.45
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y"
+ },
+ "uv": "stud",
+ "tints": {}
+}

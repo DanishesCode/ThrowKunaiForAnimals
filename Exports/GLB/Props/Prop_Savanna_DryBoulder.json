@@ -1,0 +1,45 @@
+{
+ "id": "Prop_Savanna_DryBoulder",
+ "category": "Props",
+ "class": "prop",
+ "voxel_studs": 0.4,
+ "tris": 292,
+ "size_studs": {
+  "w": 5.6,
+  "d": 3.6,
+  "h": 4.8
+ },
+ "bbox_min": [
+  -2.8,
+  -2.0,
+  0.0
+ ],
+ "bbox_max": [
+  2.8,
+  1.6,
+  4.8
+ ],
+ "parts": [
+  {
+   "name": "Prop_Savanna_DryBoulder",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 292,
+   "dims": [
+    5.6,
+    3.6,
+    4.8
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y"
+ },
+ "uv": "stud",
+ "tints": {}
+}

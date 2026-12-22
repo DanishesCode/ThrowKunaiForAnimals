@@ -1,0 +1,55 @@
+{
+ "id": "Prop_Jungle_VineArch",
+ "category": "Props",
+ "class": "prop",
+ "voxel_studs": 0.5,
+ "tris": 908,
+ "budget": 1500,
+ "size_studs": {
+  "w": 12.0,
+  "d": 3.5,
+  "h": 15.0
+ },
+ "bbox_min": [
+  -6.0,
+  -2.0,
+  0.0
+ ],
+ "bbox_max": [
+  6.0,
+  1.5,
+  15.0
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": null,
+ "symmetry_error": null,
+ "parts": [
+  {
+   "name": "Prop_Jungle_VineArch",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 908,
+   "dims": [
+    12.0,
+    3.5,
+    15.0
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y"
+ },
+ "uv": "stud",
+ "tints": {},
+ "glb": "Exports/GLB/Props/Prop_Jungle_VineArch.glb",
+ "render": "Exports/Renders/Props/Prop_Jungle_VineArch.png",
+ "compare": "BlenderScripts/_review/Prop_Jungle_VineArch_compare.png",
+ "seconds": 5.0
+}

@@ -1,0 +1,45 @@
+{
+ "id": "Prop_Jungle_StoneTotem",
+ "category": "Props",
+ "class": "prop",
+ "voxel_studs": 0.4,
+ "tris": 570,
+ "size_studs": {
+  "w": 5.2,
+  "d": 2.8,
+  "h": 10.8
+ },
+ "bbox_min": [
+  -2.6,
+  -1.2,
+  0.0
+ ],
+ "bbox_max": [
+  2.6,
+  1.6,
+  10.8
+ ],
+ "parts": [
+  {
+   "name": "Prop_Jungle_StoneTotem",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 570,
+   "dims": [
+    5.2,
+    2.8,
+    10.8
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y"
+ },
+ "uv": "stud",
+ "tints": {}
+}
