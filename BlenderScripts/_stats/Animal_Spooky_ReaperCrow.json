@@ -1,0 +1,172 @@
+{
+ "id": "Animal_Spooky_ReaperCrow",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.24,
+ "tris": 1440,
+ "budget": 4000,
+ "size_studs": {
+  "w": 3.6,
+  "d": 3.6,
+  "h": 6.0
+ },
+ "bbox_min": [
+  -1.8,
+  -1.68,
+  0.0
+ ],
+ "bbox_max": [
+  1.8,
+  1.92,
+  6.0
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": "X",
+ "symmetry_error": {
+  "X": 0.0
+ },
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.24,
+    0.0
+   ],
+   "tris": 576,
+   "dims": [
+    2.64,
+    2.4,
+    2.88
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    0.12,
+    3.6
+   ],
+   "tris": 512,
+   "dims": [
+    2.16,
+    2.88,
+    2.88
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegL",
+   "joint": [
+    0.36,
+    0.12,
+    0.72
+   ],
+   "tris": 32,
+   "dims": [
+    0.72,
+    0.96,
+    0.96
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegR",
+   "joint": [
+    -0.36,
+    0.12,
+    0.72
+   ],
+   "tris": 32,
+   "dims": [
+    0.72,
+    0.96,
+    0.96
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    0.96,
+    1.44
+   ],
+   "tris": 128,
+   "dims": [
+    1.2,
+    0.96,
+    0.96
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "WingL",
+   "joint": [
+    1.32,
+    0.24,
+    3.12
+   ],
+   "tris": 80,
+   "dims": [
+    0.72,
+    1.2,
+    2.16
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "WingR",
+   "joint": [
+    -1.32,
+    0.24,
+    3.12
+   ],
+   "tris": 80,
+   "dims": [
+    0.72,
+    1.2,
+    2.16
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body"
+  },
+  "body_colour": "#2E234C",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegL": "Body",
+  "LegR": "Body",
+  "Tail": "Body",
+  "WingL": "Body",
+  "WingR": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 510,
+  "CutBack": 682
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0,
+ "glb": "Exports/GLB/Animals/Animal_Spooky_ReaperCrow.glb",
+ "render": "Exports/Renders/Animals/Animal_Spooky_ReaperCrow.png",
+ "compare": "BlenderScripts/_review/Animal_Spooky_ReaperCrow_compare.png",
+ "seconds": 15.1
+}

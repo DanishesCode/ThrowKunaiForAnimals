@@ -1,0 +1,160 @@
+{
+ "id": "Animal_Spooky_BlackCat",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.22,
+ "tris": 516,
+ "size_studs": {
+  "w": 2.42,
+  "d": 3.3,
+  "h": 4.84
+ },
+ "bbox_min": [
+  -1.21,
+  -1.54,
+  0.0
+ ],
+ "bbox_max": [
+  1.21,
+  1.76,
+  4.84
+ ],
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.22,
+    0.0
+   ],
+   "tris": 48,
+   "dims": [
+    1.54,
+    2.2,
+    1.1
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -0.22,
+    1.98
+   ],
+   "tris": 308,
+   "dims": [
+    2.42,
+    1.76,
+    3.08
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFL",
+   "joint": [
+    0.55,
+    -0.22,
+    0.88
+   ],
+   "tris": 24,
+   "dims": [
+    0.44,
+    0.44,
+    1.1
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFR",
+   "joint": [
+    -0.55,
+    -0.22,
+    0.88
+   ],
+   "tris": 24,
+   "dims": [
+    0.44,
+    0.44,
+    1.1
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBL",
+   "joint": [
+    0.55,
+    0.88,
+    0.88
+   ],
+   "tris": 24,
+   "dims": [
+    0.44,
+    0.44,
+    1.1
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBR",
+   "joint": [
+    -0.55,
+    0.88,
+    0.88
+   ],
+   "tris": 24,
+   "dims": [
+    0.44,
+    0.44,
+    1.1
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    1.32,
+    1.1
+   ],
+   "tris": 64,
+   "dims": [
+    0.22,
+    0.66,
+    1.54
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body"
+  },
+  "body_colour": "#33293B",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegFL": "Body",
+  "LegFR": "Body",
+  "LegBL": "Body",
+  "LegBR": "Body",
+  "Tail": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 364,
+  "CutBack": 148
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0
+}

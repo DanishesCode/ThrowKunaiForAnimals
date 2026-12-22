@@ -1,0 +1,170 @@
+{
+ "id": "Animal_Spooky_GhostPirateParrot",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.24,
+ "tris": 694,
+ "budget": 4000,
+ "size_studs": {
+  "w": 2.64,
+  "d": 3.12,
+  "h": 6.0
+ },
+ "bbox_min": [
+  -1.32,
+  -1.44,
+  0.0
+ ],
+ "bbox_max": [
+  1.32,
+  1.68,
+  6.0
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": null,
+ "symmetry_error": null,
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.12,
+    0.0
+   ],
+   "tris": 114,
+   "dims": [
+    1.68,
+    1.44,
+    2.16
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    0.0,
+    2.88
+   ],
+   "tris": 280,
+   "dims": [
+    2.64,
+    2.64,
+    3.36
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegL",
+   "joint": [
+    0.36,
+    0.12,
+    0.72
+   ],
+   "tris": 36,
+   "dims": [
+    0.48,
+    0.96,
+    0.96
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegR",
+   "joint": [
+    -0.36,
+    0.12,
+    0.72
+   ],
+   "tris": 36,
+   "dims": [
+    0.48,
+    0.96,
+    0.96
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    0.96,
+    1.44
+   ],
+   "tris": 112,
+   "dims": [
+    0.72,
+    0.96,
+    1.92
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "WingL",
+   "joint": [
+    0.84,
+    0.0,
+    2.4
+   ],
+   "tris": 58,
+   "dims": [
+    0.72,
+    1.2,
+    1.92
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "WingR",
+   "joint": [
+    -0.84,
+    0.0,
+    2.4
+   ],
+   "tris": 58,
+   "dims": [
+    0.72,
+    1.2,
+    1.92
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body"
+  },
+  "body_colour": "#6BF4BB",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegL": "Body",
+  "LegR": "Body",
+  "Tail": "Body",
+  "WingL": "Body",
+  "WingR": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 338,
+  "CutBack": 460
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0,
+ "glb": "Exports/GLB/Animals/Animal_Spooky_GhostPirateParrot.glb",
+ "render": "Exports/Renders/Animals/Animal_Spooky_GhostPirateParrot.png",
+ "compare": "BlenderScripts/_review/Animal_Spooky_GhostPirateParrot_compare.png",
+ "seconds": 8.9
+}
