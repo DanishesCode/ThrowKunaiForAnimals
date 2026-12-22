@@ -1,0 +1,53 @@
+{
+ "id": "Digit_5",
+ "category": "Dice",
+ "class": "die",
+ "voxel_studs": 0.12,
+ "tris": 100,
+ "size_studs": {
+  "w": 1.2,
+  "d": 0.12,
+  "h": 1.92
+ },
+ "bbox_min": [
+  -0.6,
+  -0.12,
+  -0.96
+ ],
+ "bbox_max": [
+  0.6,
+  0.0,
+  0.96
+ ],
+ "parts": [
+  {
+   "name": "Digit",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 100,
+   "dims": [
+    1.2,
+    0.12,
+    1.92
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "origin": "middle of the back face",
+  "front": "-Y in Blender = -Z in Roblox (the side you read)",
+  "box_studs": [
+   1.2,
+   0.12,
+   1.92
+  ],
+  "stroke_studs": 0.36,
+  "colour": "white vertex colour, tint in code",
+  "pair": "two digits at x -0.7 and +0.7: 2.6 studs wide on a 4-stud side"
+ },
+ "uv": "voxel",
+ "tints": {}
+}

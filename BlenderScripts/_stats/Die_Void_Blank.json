@@ -1,0 +1,57 @@
+{
+ "id": "Die_Void_Blank",
+ "category": "Dice",
+ "class": "die",
+ "voxel_studs": 0.17391304347826086,
+ "tris": 492,
+ "budget": 1500,
+ "size_studs": {
+  "w": 4.0,
+  "d": 4.0,
+  "h": 4.0
+ },
+ "bbox_min": [
+  -2.0,
+  -1.913,
+  -1.913
+ ],
+ "bbox_max": [
+  2.0,
+  2.087,
+  2.087
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": null,
+ "symmetry_error": null,
+ "parts": [
+  {
+   "name": "Die",
+   "joint": [
+    0.0,
+    0.087,
+    0.087
+   ],
+   "tris": 492,
+   "dims": [
+    4.0,
+    4.0,
+    4.0
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "origin": "exact centre of the cube",
+  "pips": "none: code places Digit_0..Digit_9 on the six sides",
+  "digit_zone": "the middle 3.2 x 2.2 studs of every side are plain body colour",
+  "sides": "all six sides are the same; side numbers are only the names of the Blender axes"
+ },
+ "uv": "voxel",
+ "tints": {},
+ "glb": "Exports/GLB/Dice/Die_Void_Blank.glb",
+ "render": "Exports/Renders/Dice/Die_Void_Blank.png",
+ "compare": "BlenderScripts/_review/Die_Void_Blank_compare.png",
+ "seconds": 7.7
+}

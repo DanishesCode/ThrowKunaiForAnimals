@@ -120,7 +120,7 @@ g = _D()
 _rims(g, PINK, fence=False)
 for sx in (-1, 1):
     for k, z in enumerate(range(-10, -111, -25)):
-        g.add(MOSSLOG if k % 2 == 0 else SHROOM, sx * 48, 15, z, yaw=(90 if sx > 0 else 270), s=1.3)
+        g.add(MOSSLOG if k % 2 == 0 else SHROOM, sx * 51, 15, z, yaw=(90 if sx > 0 else 270), s=1.3)
 _floor(g, [
     (MOSSLOG, -38, -30, 100, 1.4), (SHROOM, -34, -26, 0), (FLOWER, -40, -35, 0),
     (SHROOM, 38, -29, 90, 1.3), (BUSH, 35, -33, 0), (LOGS, 40, -27, 80),

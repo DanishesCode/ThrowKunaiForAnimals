@@ -3,15 +3,15 @@
  "category": "Animals",
  "class": "animal",
  "voxel_studs": 0.33,
- "tris": 652,
+ "tris": 632,
  "size_studs": {
   "w": 4.29,
-  "d": 5.94,
+  "d": 5.61,
   "h": 5.61
  },
  "bbox_min": [
   -2.145,
-  -2.97,
+  -2.64,
   0.0
  ],
  "bbox_max": [
@@ -24,14 +24,14 @@
    "name": "Body",
    "joint": [
     0.0,
-    0.66,
+    0.99,
     0.0
    ],
-   "tris": 196,
+   "tris": 216,
    "dims": [
     4.29,
-    3.63,
-    3.63
+    3.3,
+    3.96
    ],
    "parent": null
   },
@@ -39,14 +39,14 @@
    "name": "Head",
    "joint": [
     0.0,
-    -0.99,
+    -0.66,
     3.63
    ],
-   "tris": 204,
+   "tris": 164,
    "dims": [
     2.97,
-    2.64,
-    2.97
+    2.31,
+    2.64
    ],
    "parent": "Body"
   },
@@ -54,7 +54,7 @@
    "name": "LegFL",
    "joint": [
     1.32,
-    -0.495,
+    -0.165,
     1.32
    ],
    "tris": 56,
@@ -69,7 +69,7 @@
    "name": "LegFR",
    "joint": [
     -1.32,
-    -0.495,
+    -0.165,
     1.32
    ],
    "tris": 56,
@@ -151,8 +151,8 @@
   "CutBack"
  ],
  "cut_tris": {
-  "CutFront": 346,
-  "CutBack": 196
+  "CutFront": 328,
+  "CutBack": 268
  },
  "cut_cap": "#F6E3C4",
  "cut_plane_y": 0.0

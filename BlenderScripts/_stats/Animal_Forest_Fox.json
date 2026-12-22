@@ -3,16 +3,16 @@
  "category": "Animals",
  "class": "animal",
  "voxel_studs": 0.25,
- "tris": 700,
+ "tris": 728,
  "budget": 4000,
  "size_studs": {
   "w": 2.25,
-  "d": 3.75,
+  "d": 4.0,
   "h": 4.25
  },
  "bbox_min": [
   -1.125,
-  -1.75,
+  -2.0,
   0.0
  ],
  "bbox_max": [
@@ -31,10 +31,10 @@
    "name": "Body",
    "joint": [
     0.0,
-    0.5,
+    0.25,
     0.0
    ],
-   "tris": 156,
+   "tris": 208,
    "dims": [
     2.25,
     1.75,
@@ -46,7 +46,7 @@
    "name": "Head",
    "joint": [
     0.0,
-    -0.25,
+    -0.5,
     2.25
    ],
    "tris": 252,
@@ -61,7 +61,7 @@
    "name": "LegFL",
    "joint": [
     0.625,
-    0.0,
+    -0.25,
     1.0
    ],
    "tris": 38,
@@ -76,7 +76,7 @@
    "name": "LegFR",
    "joint": [
     -0.625,
-    0.0,
+    -0.25,
     1.0
    ],
    "tris": 38,
@@ -91,10 +91,10 @@
    "name": "LegBL",
    "joint": [
     0.625,
-    1.0,
+    0.75,
     1.0
    ],
-   "tris": 38,
+   "tris": 32,
    "dims": [
     0.5,
     0.5,
@@ -106,10 +106,10 @@
    "name": "LegBR",
    "joint": [
     -0.625,
-    1.0,
+    0.75,
     1.0
    ],
-   "tris": 38,
+   "tris": 32,
    "dims": [
     0.5,
     0.5,
@@ -122,9 +122,9 @@
    "joint": [
     0.0,
     1.25,
-    1.75
+    1.5
    ],
-   "tris": 140,
+   "tris": 128,
    "dims": [
     1.25,
     1.0,
@@ -159,13 +159,13 @@
   "CutBack"
  ],
  "cut_tris": {
-  "CutFront": 260,
-  "CutBack": 252
+  "CutFront": 340,
+  "CutBack": 226
  },
  "cut_cap": "#F6E3C4",
  "cut_plane_y": 0.0,
  "glb": "Exports/GLB/Animals/Animal_Forest_Fox.glb",
  "render": "Exports/Renders/Animals/Animal_Forest_Fox.png",
  "compare": "BlenderScripts/_review/Animal_Forest_Fox_compare.png",
- "seconds": 4.2
+ "seconds": 14.4
 }

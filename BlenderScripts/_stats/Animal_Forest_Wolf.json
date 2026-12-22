@@ -3,22 +3,22 @@
  "category": "Animals",
  "class": "animal",
  "voxel_studs": 0.25,
- "tris": 636,
+ "tris": 752,
  "budget": 4000,
  "size_studs": {
   "w": 2.25,
-  "d": 4.75,
-  "h": 4.5
+  "d": 5.25,
+  "h": 5.0
  },
  "bbox_min": [
   -1.125,
-  -2.25,
+  -2.5,
   0.0
  ],
  "bbox_max": [
   1.125,
-  2.5,
-  4.5
+  2.75,
+  5.0
  ],
  "gate": "PASS",
  "fails": [],
@@ -34,11 +34,11 @@
     0.5,
     0.0
    ],
-   "tris": 180,
+   "tris": 264,
    "dims": [
     2.25,
-    2.25,
-    1.75
+    2.75,
+    2.25
    ],
    "parent": null
   },
@@ -46,14 +46,14 @@
    "name": "Head",
    "joint": [
     0.0,
-    -0.75,
+    -1.0,
     3.0
    ],
-   "tris": 212,
+   "tris": 276,
    "dims": [
-    1.75,
+    2.25,
     2.0,
-    2.0
+    2.25
    ],
    "parent": "Body"
   },
@@ -94,7 +94,7 @@
     1.25,
     1.25
    ],
-   "tris": 38,
+   "tris": 32,
    "dims": [
     0.5,
     0.5,
@@ -109,7 +109,7 @@
     1.25,
     1.25
    ],
-   "tris": 38,
+   "tris": 32,
    "dims": [
     0.5,
     0.5,
@@ -121,13 +121,13 @@
    "name": "Tail",
    "joint": [
     0.0,
-    1.5,
-    2.25
+    2.0,
+    2.0
    ],
-   "tris": 104,
+   "tris": 84,
    "dims": [
     0.75,
-    1.25,
+    1.0,
     1.5
    ],
    "parent": "Body"
@@ -159,13 +159,13 @@
   "CutBack"
  ],
  "cut_tris": {
-  "CutFront": 312,
-  "CutBack": 152
+  "CutFront": 356,
+  "CutBack": 202
  },
  "cut_cap": "#F6E3C4",
  "cut_plane_y": 0.0,
  "glb": "Exports/GLB/Animals/Animal_Forest_Wolf.glb",
  "render": "Exports/Renders/Animals/Animal_Forest_Wolf.png",
  "compare": "BlenderScripts/_review/Animal_Forest_Wolf_compare.png",
- "seconds": 6.3
+ "seconds": 13.5
 }

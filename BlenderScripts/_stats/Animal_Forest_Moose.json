@@ -3,7 +3,7 @@
  "category": "Animals",
  "class": "animal",
  "voxel_studs": 0.33,
- "tris": 748,
+ "tris": 724,
  "budget": 4000,
  "size_studs": {
   "w": 4.29,
@@ -31,13 +31,13 @@
    "name": "Body",
    "joint": [
     0.0,
-    0.99,
+    1.32,
     0.0
    ],
-   "tris": 120,
+   "tris": 128,
    "dims": [
-    2.31,
-    3.3,
+    2.97,
+    2.97,
     2.97
    ],
    "parent": null
@@ -46,13 +46,13 @@
    "name": "Head",
    "joint": [
     0.0,
-    -0.33,
+    0.0,
     4.95
    ],
-   "tris": 428,
+   "tris": 432,
    "dims": [
     4.29,
-    3.3,
+    3.63,
     4.95
    ],
    "parent": "Body"
@@ -61,10 +61,10 @@
    "name": "LegFL",
    "joint": [
     0.825,
-    0.0,
+    0.33,
     2.97
    ],
-   "tris": 46,
+   "tris": 40,
    "dims": [
     0.66,
     0.66,
@@ -76,10 +76,10 @@
    "name": "LegFR",
    "joint": [
     -0.825,
-    0.0,
+    0.33,
     2.97
    ],
-   "tris": 46,
+   "tris": 40,
    "dims": [
     0.66,
     0.66,
@@ -94,7 +94,7 @@
     2.31,
     2.97
    ],
-   "tris": 40,
+   "tris": 28,
    "dims": [
     0.66,
     0.66,
@@ -109,7 +109,7 @@
     2.31,
     2.97
    ],
-   "tris": 40,
+   "tris": 28,
    "dims": [
     0.66,
     0.66,
@@ -159,13 +159,13 @@
   "CutBack"
  ],
  "cut_tris": {
-  "CutFront": 426,
-  "CutBack": 214
+  "CutFront": 330,
+  "CutBack": 236
  },
  "cut_cap": "#F6E3C4",
  "cut_plane_y": 0.0,
  "glb": "Exports/GLB/Animals/Animal_Forest_Moose.glb",
  "render": "Exports/Renders/Animals/Animal_Forest_Moose.png",
  "compare": "BlenderScripts/_review/Animal_Forest_Moose_compare.png",
- "seconds": 18.1
+ "seconds": 25.3
 }
