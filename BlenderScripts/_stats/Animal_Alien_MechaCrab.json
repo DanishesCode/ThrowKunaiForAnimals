@@ -1,0 +1,157 @@
+{
+ "id": "Animal_Alien_MechaCrab",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.25,
+ "tris": 1520,
+ "budget": 4000,
+ "size_studs": {
+  "w": 5.25,
+  "d": 4.25,
+  "h": 4.5
+ },
+ "bbox_min": [
+  -2.625,
+  -2.0,
+  0.0
+ ],
+ "bbox_max": [
+  2.625,
+  2.25,
+  4.5
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": "X",
+ "symmetry_error": {
+  "X": 0.0
+ },
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.625,
+    0.0
+   ],
+   "tris": 876,
+   "dims": [
+    3.75,
+    3.25,
+    3.25
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -0.875,
+    2.0
+   ],
+   "tris": 180,
+   "dims": [
+    2.25,
+    1.0,
+    2.25
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegL",
+   "joint": [
+    1.125,
+    0.625,
+    1.25
+   ],
+   "tris": 96,
+   "dims": [
+    0.75,
+    2.5,
+    1.5
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegR",
+   "joint": [
+    -1.125,
+    0.625,
+    1.25
+   ],
+   "tris": 96,
+   "dims": [
+    0.75,
+    2.5,
+    1.5
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "ArmL",
+   "joint": [
+    1.625,
+    -0.75,
+    2.0
+   ],
+   "tris": 136,
+   "dims": [
+    1.25,
+    2.0,
+    1.5
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "ArmR",
+   "joint": [
+    -1.625,
+    -0.75,
+    2.0
+   ],
+   "tris": 136,
+   "dims": [
+    1.25,
+    2.0,
+    1.5
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body",
+   "Arm": "Body"
+  },
+  "body_colour": "#F4652E",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegL": "Body",
+  "LegR": "Body",
+  "ArmL": "Body",
+  "ArmR": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 652,
+  "CutBack": 676
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0,
+ "glb": "Exports/GLB/Animals/Animal_Alien_MechaCrab.glb",
+ "render": "Exports/Renders/Animals/Animal_Alien_MechaCrab.png",
+ "compare": "BlenderScripts/_review/Animal_Alien_MechaCrab_compare.png",
+ "seconds": 9.6
+}

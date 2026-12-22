@@ -1,0 +1,172 @@
+{
+ "id": "Animal_Alien_AntennaElk",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.33,
+ "tris": 976,
+ "budget": 4000,
+ "size_studs": {
+  "w": 3.63,
+  "d": 5.61,
+  "h": 8.91
+ },
+ "bbox_min": [
+  -1.815,
+  -2.64,
+  0.0
+ ],
+ "bbox_max": [
+  1.815,
+  2.97,
+  8.91
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": "X",
+ "symmetry_error": {
+  "X": 0.0
+ },
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 268,
+   "dims": [
+    2.31,
+    3.3,
+    1.65
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -0.825,
+    3.63
+   ],
+   "tris": 480,
+   "dims": [
+    3.63,
+    2.97,
+    5.61
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFL",
+   "joint": [
+    0.495,
+    -0.66,
+    2.31
+   ],
+   "tris": 40,
+   "dims": [
+    0.66,
+    0.66,
+    2.64
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFR",
+   "joint": [
+    -0.495,
+    -0.66,
+    2.31
+   ],
+   "tris": 40,
+   "dims": [
+    0.66,
+    0.66,
+    2.64
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBL",
+   "joint": [
+    0.495,
+    0.99,
+    2.31
+   ],
+   "tris": 40,
+   "dims": [
+    0.66,
+    0.66,
+    2.64
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBR",
+   "joint": [
+    -0.495,
+    0.99,
+    2.31
+   ],
+   "tris": 40,
+   "dims": [
+    0.66,
+    0.66,
+    2.64
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    1.65,
+    3.465
+   ],
+   "tris": 68,
+   "dims": [
+    0.99,
+    1.65,
+    1.32
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body"
+  },
+  "body_colour": "#22C6B9",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegFL": "Body",
+  "LegFR": "Body",
+  "LegBL": "Body",
+  "LegBR": "Body",
+  "Tail": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 638,
+  "CutBack": 210
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0,
+ "glb": "Exports/GLB/Animals/Animal_Alien_AntennaElk.glb",
+ "render": "Exports/Renders/Animals/Animal_Alien_AntennaElk.png",
+ "compare": "BlenderScripts/_review/Animal_Alien_AntennaElk_compare.png",
+ "seconds": 9.5
+}

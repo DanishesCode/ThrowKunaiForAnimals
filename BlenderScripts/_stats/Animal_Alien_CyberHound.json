@@ -1,0 +1,172 @@
+{
+ "id": "Animal_Alien_CyberHound",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.25,
+ "tris": 692,
+ "budget": 4000,
+ "size_studs": {
+  "w": 2.25,
+  "d": 4.75,
+  "h": 5.5
+ },
+ "bbox_min": [
+  -1.125,
+  -2.25,
+  0.0
+ ],
+ "bbox_max": [
+  1.125,
+  2.5,
+  5.5
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": "X",
+ "symmetry_error": {
+  "X": 0.0
+ },
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.75,
+    0.0
+   ],
+   "tris": 184,
+   "dims": [
+    1.75,
+    2.5,
+    1.25
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -0.25,
+    2.5
+   ],
+   "tris": 276,
+   "dims": [
+    2.25,
+    2.5,
+    3.25
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFL",
+   "joint": [
+    0.625,
+    0.0,
+    1.5
+   ],
+   "tris": 48,
+   "dims": [
+    0.5,
+    0.5,
+    1.75
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFR",
+   "joint": [
+    -0.625,
+    0.0,
+    1.5
+   ],
+   "tris": 48,
+   "dims": [
+    0.5,
+    0.5,
+    1.75
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBL",
+   "joint": [
+    0.625,
+    1.5,
+    1.5
+   ],
+   "tris": 48,
+   "dims": [
+    0.5,
+    0.5,
+    1.75
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBR",
+   "joint": [
+    -0.625,
+    1.5,
+    1.5
+   ],
+   "tris": 48,
+   "dims": [
+    0.5,
+    0.5,
+    1.75
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    1.875,
+    2.75
+   ],
+   "tris": 40,
+   "dims": [
+    0.25,
+    0.75,
+    1.5
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body"
+  },
+  "body_colour": "#2C365B",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegFL": "Body",
+  "LegFR": "Body",
+  "LegBL": "Body",
+  "LegBR": "Body",
+  "Tail": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 336,
+  "CutBack": 348
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0,
+ "glb": "Exports/GLB/Animals/Animal_Alien_CyberHound.glb",
+ "render": "Exports/Renders/Animals/Animal_Alien_CyberHound.png",
+ "compare": "BlenderScripts/_review/Animal_Alien_CyberHound_compare.png",
+ "seconds": 8.9
+}

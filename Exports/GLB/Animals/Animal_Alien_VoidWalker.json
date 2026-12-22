@@ -1,0 +1,160 @@
+{
+ "id": "Animal_Alien_VoidWalker",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.3,
+ "tris": 1004,
+ "size_studs": {
+  "w": 2.7,
+  "d": 4.2,
+  "h": 9.6
+ },
+ "bbox_min": [
+  -1.35,
+  -2.1,
+  0.0
+ ],
+ "bbox_max": [
+  1.35,
+  2.1,
+  9.6
+ ],
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    -0.6,
+    0.0
+   ],
+   "tris": 354,
+   "dims": [
+    2.1,
+    2.4,
+    2.4
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -0.9,
+    6.9
+   ],
+   "tris": 406,
+   "dims": [
+    2.7,
+    2.4,
+    3.0
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFL",
+   "joint": [
+    0.3,
+    -1.35,
+    4.8
+   ],
+   "tris": 48,
+   "dims": [
+    0.3,
+    0.6,
+    4.5
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFR",
+   "joint": [
+    -0.3,
+    -1.35,
+    4.8
+   ],
+   "tris": 48,
+   "dims": [
+    0.3,
+    0.6,
+    4.5
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBL",
+   "joint": [
+    0.9,
+    0.15,
+    4.8
+   ],
+   "tris": 48,
+   "dims": [
+    0.3,
+    0.6,
+    5.1
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBR",
+   "joint": [
+    -0.9,
+    0.15,
+    4.8
+   ],
+   "tris": 48,
+   "dims": [
+    0.3,
+    0.6,
+    5.1
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    0.6,
+    5.4
+   ],
+   "tris": 52,
+   "dims": [
+    0.3,
+    1.8,
+    0.9
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body"
+  },
+  "body_colour": "#32235D",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegFL": "Body",
+  "LegFR": "Body",
+  "LegBL": "Body",
+  "LegBR": "Body",
+  "Tail": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 704,
+  "CutBack": 316
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0
+}

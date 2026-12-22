@@ -1,0 +1,160 @@
+{
+ "id": "Animal_Alien_CloudDragon",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.24,
+ "tris": 2288,
+ "size_studs": {
+  "w": 2.64,
+  "d": 8.64,
+  "h": 6.48
+ },
+ "bbox_min": [
+  -1.32,
+  -4.32,
+  0.0
+ ],
+ "bbox_max": [
+  1.32,
+  4.32,
+  6.48
+ ],
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.24,
+    0.0
+   ],
+   "tris": 480,
+   "dims": [
+    1.68,
+    4.56,
+    2.16
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -2.16,
+    1.44
+   ],
+   "tris": 1068,
+   "dims": [
+    2.64,
+    3.6,
+    5.28
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFL",
+   "joint": [
+    0.84,
+    -1.32,
+    0.72
+   ],
+   "tris": 38,
+   "dims": [
+    0.72,
+    0.96,
+    0.72
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFR",
+   "joint": [
+    -0.84,
+    -1.32,
+    0.72
+   ],
+   "tris": 38,
+   "dims": [
+    0.72,
+    0.96,
+    0.72
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBL",
+   "joint": [
+    0.84,
+    2.04,
+    0.72
+   ],
+   "tris": 38,
+   "dims": [
+    0.72,
+    0.96,
+    0.72
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBR",
+   "joint": [
+    -0.84,
+    2.04,
+    0.72
+   ],
+   "tris": 38,
+   "dims": [
+    0.72,
+    0.96,
+    0.72
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    2.64,
+    1.32
+   ],
+   "tris": 588,
+   "dims": [
+    1.68,
+    1.92,
+    3.12
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body"
+  },
+  "body_colour": "#A4D0FC",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegFL": "Body",
+  "LegFR": "Body",
+  "LegBL": "Body",
+  "LegBR": "Body",
+  "Tail": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 1150,
+  "CutBack": 786
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0
+}

@@ -1,0 +1,80 @@
+{
+ "id": "Animal_Alien_AstroSlime",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.23,
+ "tris": 1620,
+ "size_studs": {
+  "w": 4.37,
+  "d": 4.37,
+  "h": 5.29
+ },
+ "bbox_min": [
+  -2.185,
+  -2.07,
+  0.0
+ ],
+ "bbox_max": [
+  2.185,
+  2.3,
+  5.29
+ ],
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.115,
+    0.0
+   ],
+   "tris": 1320,
+   "dims": [
+    4.37,
+    4.37,
+    3.91
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    0.115,
+    3.91
+   ],
+   "tris": 300,
+   "dims": [
+    2.07,
+    2.07,
+    1.61
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "rig": "Slide",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body"
+  },
+  "body_colour": "#05DAC4",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Slide",
+ "parents": {
+  "Head": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 752,
+  "CutBack": 872
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0
+}
