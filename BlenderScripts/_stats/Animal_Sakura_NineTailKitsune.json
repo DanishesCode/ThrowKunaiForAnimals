@@ -1,0 +1,206 @@
+{
+ "id": "Animal_Sakura_NineTailKitsune",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.27,
+ "tris": 2428,
+ "budget": 4000,
+ "size_studs": {
+  "w": 7.29,
+  "d": 7.29,
+  "h": 6.48
+ },
+ "bbox_min": [
+  -3.645,
+  -3.51,
+  0.0
+ ],
+ "bbox_max": [
+  3.645,
+  3.78,
+  6.48
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": "X",
+ "symmetry_error": {
+  "X": 0.0
+ },
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    -0.405,
+    0.0
+   ],
+   "tris": 68,
+   "dims": [
+    1.89,
+    3.24,
+    1.62
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -1.35,
+    3.24
+   ],
+   "tris": 528,
+   "dims": [
+    2.43,
+    3.24,
+    3.78
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFL",
+   "joint": [
+    0.675,
+    -1.35,
+    1.89
+   ],
+   "tris": 32,
+   "dims": [
+    0.54,
+    0.54,
+    2.16
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFR",
+   "joint": [
+    -0.675,
+    -1.35,
+    1.89
+   ],
+   "tris": 32,
+   "dims": [
+    0.54,
+    0.54,
+    2.16
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBL",
+   "joint": [
+    0.675,
+    0.81,
+    1.89
+   ],
+   "tris": 32,
+   "dims": [
+    0.54,
+    0.54,
+    2.16
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBR",
+   "joint": [
+    -0.675,
+    0.81,
+    1.89
+   ],
+   "tris": 32,
+   "dims": [
+    0.54,
+    0.54,
+    2.16
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    1.35,
+    2.7
+   ],
+   "tris": 668,
+   "dims": [
+    3.51,
+    2.7,
+    4.05
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail2",
+   "joint": [
+    0.27,
+    1.35,
+    2.7
+   ],
+   "tris": 518,
+   "dims": [
+    3.24,
+    2.16,
+    3.24
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail3",
+   "joint": [
+    -0.27,
+    1.35,
+    2.7
+   ],
+   "tris": 518,
+   "dims": [
+    3.24,
+    2.16,
+    3.24
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body",
+   "Tail2": "Body",
+   "Tail3": "Body"
+  },
+  "body_colour": "#FDEBDA",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegFL": "Body",
+  "LegFR": "Body",
+  "LegBL": "Body",
+  "LegBR": "Body",
+  "Tail": "Body",
+  "Tail2": "Body",
+  "Tail3": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 456,
+  "CutBack": 1696
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0,
+ "glb": "Exports/GLB/Animals/Animal_Sakura_NineTailKitsune.glb",
+ "render": "Exports/Renders/Animals/Animal_Sakura_NineTailKitsune.png",
+ "compare": "BlenderScripts/_review/Animal_Sakura_NineTailKitsune_compare.png",
+ "seconds": 9.5
+}

@@ -1,0 +1,171 @@
+{
+ "id": "Animal_Sakura_Tanuki",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.24,
+ "tris": 1314,
+ "budget": 4000,
+ "size_studs": {
+  "w": 3.6,
+  "d": 3.6,
+  "h": 5.52
+ },
+ "bbox_min": [
+  -1.8,
+  -1.68,
+  0.0
+ ],
+ "bbox_max": [
+  1.8,
+  1.92,
+  5.52
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": null,
+ "symmetry_error": null,
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    -0.24,
+    0.0
+   ],
+   "tris": 476,
+   "dims": [
+    2.64,
+    2.4,
+    2.16
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -0.24,
+    2.64
+   ],
+   "tris": 424,
+   "dims": [
+    3.6,
+    2.88,
+    3.12
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegL",
+   "joint": [
+    0.48,
+    -0.12,
+    0.72
+   ],
+   "tris": 50,
+   "dims": [
+    0.72,
+    0.96,
+    0.96
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegR",
+   "joint": [
+    -0.48,
+    -0.12,
+    0.72
+   ],
+   "tris": 50,
+   "dims": [
+    0.72,
+    0.96,
+    0.96
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    0.84,
+    1.2
+   ],
+   "tris": 274,
+   "dims": [
+    1.68,
+    1.44,
+    1.92
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "ArmL",
+   "joint": [
+    1.32,
+    -0.24,
+    2.04
+   ],
+   "tris": 20,
+   "dims": [
+    0.72,
+    0.72,
+    0.96
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "ArmR",
+   "joint": [
+    -1.32,
+    -0.24,
+    2.04
+   ],
+   "tris": 20,
+   "dims": [
+    0.72,
+    0.72,
+    0.96
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body",
+   "Arm": "Body"
+  },
+  "body_colour": "#A26338",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegL": "Body",
+  "LegR": "Body",
+  "Tail": "Body",
+  "ArmL": "Body",
+  "ArmR": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 678,
+  "CutBack": 610
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0,
+ "glb": "Exports/GLB/Animals/Animal_Sakura_Tanuki.glb",
+ "render": "Exports/Renders/Animals/Animal_Sakura_Tanuki.png",
+ "compare": "BlenderScripts/_review/Animal_Sakura_Tanuki_compare.png",
+ "seconds": 12.7
+}

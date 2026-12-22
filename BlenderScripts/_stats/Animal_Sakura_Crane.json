@@ -1,0 +1,172 @@
+{
+ "id": "Animal_Sakura_Crane",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.24,
+ "tris": 1212,
+ "budget": 4000,
+ "size_studs": {
+  "w": 2.16,
+  "d": 4.8,
+  "h": 7.2
+ },
+ "bbox_min": [
+  -1.08,
+  -2.4,
+  0.0
+ ],
+ "bbox_max": [
+  1.08,
+  2.4,
+  7.2
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": "X",
+ "symmetry_error": {
+  "X": 0.0
+ },
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.6,
+    0.0
+   ],
+   "tris": 352,
+   "dims": [
+    1.68,
+    2.4,
+    1.92
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    0.12,
+    4.32
+   ],
+   "tris": 292,
+   "dims": [
+    1.2,
+    3.12,
+    3.12
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegL",
+   "joint": [
+    0.48,
+    0.48,
+    2.64
+   ],
+   "tris": 32,
+   "dims": [
+    0.72,
+    0.96,
+    2.4
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegR",
+   "joint": [
+    -0.48,
+    0.48,
+    2.64
+   ],
+   "tris": 32,
+   "dims": [
+    0.72,
+    0.96,
+    2.4
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    1.68,
+    3.12
+   ],
+   "tris": 148,
+   "dims": [
+    1.2,
+    0.96,
+    1.44
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "WingL",
+   "joint": [
+    0.84,
+    0.24,
+    3.84
+   ],
+   "tris": 178,
+   "dims": [
+    0.48,
+    2.4,
+    1.68
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "WingR",
+   "joint": [
+    -0.84,
+    0.24,
+    3.84
+   ],
+   "tris": 178,
+   "dims": [
+    0.48,
+    2.4,
+    1.68
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body"
+  },
+  "body_colour": "#ECEDF6",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegL": "Body",
+  "LegR": "Body",
+  "Tail": "Body",
+  "WingL": "Body",
+  "WingR": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 210,
+  "CutBack": 668
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0,
+ "glb": "Exports/GLB/Animals/Animal_Sakura_Crane.glb",
+ "render": "Exports/Renders/Animals/Animal_Sakura_Crane.png",
+ "compare": "BlenderScripts/_review/Animal_Sakura_Crane_compare.png",
+ "seconds": 4.8
+}

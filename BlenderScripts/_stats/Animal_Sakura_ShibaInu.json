@@ -1,0 +1,170 @@
+{
+ "id": "Animal_Sakura_ShibaInu",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.23,
+ "tris": 580,
+ "budget": 4000,
+ "size_studs": {
+  "w": 2.76,
+  "d": 4.37,
+  "h": 4.83
+ },
+ "bbox_min": [
+  -1.265,
+  -2.07,
+  0.0
+ ],
+ "bbox_max": [
+  1.495,
+  2.3,
+  4.83
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": null,
+ "symmetry_error": null,
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.575,
+    0.0
+   ],
+   "tris": 100,
+   "dims": [
+    2.53,
+    2.99,
+    1.38
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -0.23,
+    2.53
+   ],
+   "tris": 272,
+   "dims": [
+    2.76,
+    2.3,
+    2.53
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFL",
+   "joint": [
+    0.69,
+    -0.115,
+    1.15
+   ],
+   "tris": 32,
+   "dims": [
+    0.69,
+    0.69,
+    1.38
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFR",
+   "joint": [
+    -0.69,
+    -0.115,
+    1.15
+   ],
+   "tris": 32,
+   "dims": [
+    0.69,
+    0.69,
+    1.38
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBL",
+   "joint": [
+    0.69,
+    1.495,
+    1.15
+   ],
+   "tris": 32,
+   "dims": [
+    0.69,
+    0.69,
+    1.38
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBR",
+   "joint": [
+    -0.69,
+    1.495,
+    1.15
+   ],
+   "tris": 32,
+   "dims": [
+    0.69,
+    0.69,
+    1.38
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    1.61,
+    2.53
+   ],
+   "tris": 80,
+   "dims": [
+    0.69,
+    1.15,
+    1.38
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body"
+  },
+  "body_colour": "#F29234",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegFL": "Body",
+  "LegFR": "Body",
+  "LegBL": "Body",
+  "LegBR": "Body",
+  "Tail": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 376,
+  "CutBack": 260
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0,
+ "glb": "Exports/GLB/Animals/Animal_Sakura_ShibaInu.glb",
+ "render": "Exports/Renders/Animals/Animal_Sakura_ShibaInu.png",
+ "compare": "BlenderScripts/_review/Animal_Sakura_ShibaInu_compare.png",
+ "seconds": 16.2
+}

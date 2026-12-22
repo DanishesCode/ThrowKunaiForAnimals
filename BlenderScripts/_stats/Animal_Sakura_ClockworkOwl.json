@@ -1,0 +1,172 @@
+{
+ "id": "Animal_Sakura_ClockworkOwl",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.25,
+ "tris": 1396,
+ "budget": 4000,
+ "size_studs": {
+  "w": 4.25,
+  "d": 3.0,
+  "h": 6.75
+ },
+ "bbox_min": [
+  -2.125,
+  -1.5,
+  0.0
+ ],
+ "bbox_max": [
+  2.125,
+  1.5,
+  6.75
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": "X",
+ "symmetry_error": {
+  "X": 0.0
+ },
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 612,
+   "dims": [
+    3.25,
+    2.25,
+    2.5
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    0.0,
+    3.25
+   ],
+   "tris": 524,
+   "dims": [
+    3.25,
+    2.75,
+    3.75
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegL",
+   "joint": [
+    0.375,
+    0.0,
+    0.75
+   ],
+   "tris": 32,
+   "dims": [
+    0.75,
+    1.0,
+    1.0
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegR",
+   "joint": [
+    -0.375,
+    0.0,
+    0.75
+   ],
+   "tris": 32,
+   "dims": [
+    0.75,
+    1.0,
+    1.0
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    1.0,
+    1.5
+   ],
+   "tris": 60,
+   "dims": [
+    1.25,
+    0.25,
+    0.75
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "WingL",
+   "joint": [
+    1.625,
+    0.0,
+    2.75
+   ],
+   "tris": 68,
+   "dims": [
+    0.75,
+    1.25,
+    2.0
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "WingR",
+   "joint": [
+    -1.625,
+    0.0,
+    2.75
+   ],
+   "tris": 68,
+   "dims": [
+    0.75,
+    1.25,
+    2.0
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body"
+  },
+  "body_colour": "#934E19",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegL": "Body",
+  "LegR": "Body",
+  "Tail": "Body",
+  "WingL": "Body",
+  "WingR": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 796,
+  "CutBack": 782
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0,
+ "glb": "Exports/GLB/Animals/Animal_Sakura_ClockworkOwl.glb",
+ "render": "Exports/Renders/Animals/Animal_Sakura_ClockworkOwl.png",
+ "compare": "BlenderScripts/_review/Animal_Sakura_ClockworkOwl_compare.png",
+ "seconds": 9.5
+}
