@@ -1,0 +1,172 @@
+{
+ "id": "Animal_Savanna_Hyena",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.28,
+ "tris": 844,
+ "budget": 4000,
+ "size_studs": {
+  "w": 2.52,
+  "d": 5.6,
+  "h": 5.04
+ },
+ "bbox_min": [
+  -1.26,
+  -2.8,
+  0.0
+ ],
+ "bbox_max": [
+  1.26,
+  2.8,
+  5.04
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": "X",
+ "symmetry_error": {
+  "X": 0.0
+ },
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.56,
+    0.0
+   ],
+   "tris": 280,
+   "dims": [
+    1.96,
+    2.8,
+    2.24
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -0.84,
+    3.08
+   ],
+   "tris": 320,
+   "dims": [
+    2.52,
+    2.52,
+    2.52
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFL",
+   "joint": [
+    0.7,
+    -0.28,
+    1.4
+   ],
+   "tris": 54,
+   "dims": [
+    0.56,
+    0.56,
+    1.68
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFR",
+   "joint": [
+    -0.7,
+    -0.28,
+    1.4
+   ],
+   "tris": 54,
+   "dims": [
+    0.56,
+    0.56,
+    1.68
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBL",
+   "joint": [
+    0.7,
+    1.68,
+    1.4
+   ],
+   "tris": 48,
+   "dims": [
+    0.56,
+    0.56,
+    1.68
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBR",
+   "joint": [
+    -0.7,
+    1.68,
+    1.4
+   ],
+   "tris": 48,
+   "dims": [
+    0.56,
+    0.56,
+    1.68
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    2.24,
+    2.24
+   ],
+   "tris": 40,
+   "dims": [
+    0.28,
+    0.84,
+    1.12
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body"
+  },
+  "body_colour": "#D29A5C",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegFL": "Body",
+  "LegFR": "Body",
+  "LegBL": "Body",
+  "LegBR": "Body",
+  "Tail": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 338,
+  "CutBack": 316
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0,
+ "glb": "Exports/GLB/Animals/Animal_Savanna_Hyena.glb",
+ "render": "Exports/Renders/Animals/Animal_Savanna_Hyena.png",
+ "compare": "BlenderScripts/_review/Animal_Savanna_Hyena_compare.png",
+ "seconds": 10.4
+}

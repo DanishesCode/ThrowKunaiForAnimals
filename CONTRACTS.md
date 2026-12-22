@@ -45,7 +45,7 @@ Paths starting with a Roblox service are places in the open Studio place. The re
 - `Workspace.Map` holds `Hub`, `Corridor.Biome01..12`, `Plots.Plot1..5`, `Anchors`, `Triggers`.
 - Each `PlotN` has attribute `PlotId` and children `Fence`, `SignExpand` (with `Panel`), `SignDummy` (the round upgrade pad), `DummyAnchor` (outside the fence), `AnimalArea` (invisible part), `OwnerAnchor`, `SpawnAnchor`. No base.
 - World labels: `StarterGui.WorldLabelsGui` + `HubLabelsController`. Signs need a flat part named `Panel` in `Hub.Shops.{KunaiShop,SellStall,WeatherBoard,UpdateBoard}`, Front face toward the player.
-- Spawn caves: 4 per wall per biome, attachments `Cave_L1..L4`, `Cave_R1..R4` under each biome's `Caves` folder.
+- Spawn caves: 4 per wall per biome, attachments `Cave_L1..L4`, `Cave_R1..R4` under each biome's `Caves` folder. An animal walks straight from one cave into the opposite one and is gone; it never wanders or stops.
 
 ## 5. Art pipeline
 - 1 Blender unit = 1 stud. Origin at bottom centre (kunai: grip centre, blade toward +Y in Blender). Models face `-Y` in Blender, which must end up as Roblox `-Z`: verify with an asymmetric feature, never assume.
@@ -69,7 +69,7 @@ Configs return arrays in progression order plus a `ById` map. Money and Range ar
 - `AnimalsConfig`: `{Id, Name, Biome, Rarity, Income, SpawnWeight, Limited?}`
 - `BiomesConfig`: `{Id, Index, Name, Emoji, RangeMin, RangeMax, FloorColors, TrailId, TrailStat, TrailBonus}`
 - `KunaisConfig`: `{Id, Name, Rarity, Dice = {"Normal","Gold",...}, Price?, RangeUnlock?, Robux?, SizeBonus?}`
-- `DiceConfig`: `{Id, Faces = {number}}`. Luck is the product of every die rolled.
+- `DiceConfig`: `{Id, Faces = {number}}`. Luck is the product of every die rolled. Every die model has the dots of a normal die (1 to 6, better rolls show more); the real value is only the text beside it.
 - `SizesConfig`: `Normal 1, Big 1.5, Large 2.25, Huge 3.4, Massive 5, Gigantic 7.5, Colossal 11, Titanic 17` as the income multiplier, plus a separate `Scale` capped so Titanic still fits a plot.
 - Volcano's trail is `Trail_Ember`. There is no Royal trail. The Celestial Kunai counts as a paid random item.
 - `MutationsConfig`: Silver, Gold, Ruby, Frost, Void, Rainbow, Celestial with `Multiplier`, `Weight`, `Tint`.

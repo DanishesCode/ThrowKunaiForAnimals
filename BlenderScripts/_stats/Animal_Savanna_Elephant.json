@@ -1,0 +1,172 @@
+{
+ "id": "Animal_Savanna_Elephant",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.37,
+ "tris": 912,
+ "budget": 4000,
+ "size_studs": {
+  "w": 6.29,
+  "d": 7.77,
+  "h": 6.66
+ },
+ "bbox_min": [
+  -3.145,
+  -3.7,
+  0.0
+ ],
+ "bbox_max": [
+  3.145,
+  4.07,
+  6.66
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": "X",
+ "symmetry_error": {
+  "X": 0.0
+ },
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    1.11,
+    0.0
+   ],
+   "tris": 280,
+   "dims": [
+    4.07,
+    4.44,
+    3.7
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -0.74,
+    4.44
+   ],
+   "tris": 364,
+   "dims": [
+    6.29,
+    3.7,
+    5.55
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFL",
+   "joint": [
+    1.11,
+    0.185,
+    1.85
+   ],
+   "tris": 54,
+   "dims": [
+    1.11,
+    1.11,
+    2.22
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFR",
+   "joint": [
+    -1.11,
+    0.185,
+    1.85
+   ],
+   "tris": 54,
+   "dims": [
+    1.11,
+    1.11,
+    2.22
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBL",
+   "joint": [
+    1.11,
+    2.775,
+    1.85
+   ],
+   "tris": 60,
+   "dims": [
+    1.11,
+    1.11,
+    2.22
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBR",
+   "joint": [
+    -1.11,
+    2.775,
+    1.85
+   ],
+   "tris": 60,
+   "dims": [
+    1.11,
+    1.11,
+    2.22
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    3.7,
+    4.44
+   ],
+   "tris": 40,
+   "dims": [
+    1.11,
+    0.74,
+    2.96
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body"
+  },
+  "body_colour": "#7691BD",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegFL": "Body",
+  "LegFR": "Body",
+  "LegBL": "Body",
+  "LegBR": "Body",
+  "Tail": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 392,
+  "CutBack": 360
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0,
+ "glb": "Exports/GLB/Animals/Animal_Savanna_Elephant.glb",
+ "render": "Exports/Renders/Animals/Animal_Savanna_Elephant.png",
+ "compare": "BlenderScripts/_review/Animal_Savanna_Elephant_compare.png",
+ "seconds": 4.2
+}

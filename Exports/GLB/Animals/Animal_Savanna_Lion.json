@@ -1,0 +1,160 @@
+{
+ "id": "Animal_Savanna_Lion",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.31,
+ "tris": 912,
+ "size_studs": {
+  "w": 4.03,
+  "d": 5.89,
+  "h": 6.2
+ },
+ "bbox_min": [
+  -2.015,
+  -2.79,
+  0.0
+ ],
+ "bbox_max": [
+  2.015,
+  3.1,
+  6.2
+ ],
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.93,
+    0.0
+   ],
+   "tris": 60,
+   "dims": [
+    2.17,
+    2.17,
+    1.86
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -0.31,
+    3.1
+   ],
+   "tris": 644,
+   "dims": [
+    4.03,
+    3.1,
+    4.65
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFL",
+   "joint": [
+    0.775,
+    0.465,
+    1.55
+   ],
+   "tris": 38,
+   "dims": [
+    0.62,
+    0.93,
+    1.86
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFR",
+   "joint": [
+    -0.775,
+    0.465,
+    1.55
+   ],
+   "tris": 38,
+   "dims": [
+    0.62,
+    0.93,
+    1.86
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBL",
+   "joint": [
+    0.775,
+    1.705,
+    1.55
+   ],
+   "tris": 38,
+   "dims": [
+    0.62,
+    0.93,
+    1.86
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBR",
+   "joint": [
+    -0.775,
+    1.705,
+    1.55
+   ],
+   "tris": 38,
+   "dims": [
+    0.62,
+    0.93,
+    1.86
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    2.17,
+    2.945
+   ],
+   "tris": 56,
+   "dims": [
+    0.93,
+    1.24,
+    2.48
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body"
+  },
+  "body_colour": "#FAAB32",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegFL": "Body",
+  "LegFR": "Body",
+  "LegBL": "Body",
+  "LegBR": "Body",
+  "Tail": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 524,
+  "CutBack": 204
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0
+}

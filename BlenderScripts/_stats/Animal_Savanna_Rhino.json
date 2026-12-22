@@ -1,0 +1,172 @@
+{
+ "id": "Animal_Savanna_Rhino",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.36,
+ "tris": 668,
+ "budget": 4000,
+ "size_studs": {
+  "w": 4.68,
+  "d": 8.28,
+  "h": 5.04
+ },
+ "bbox_min": [
+  -2.34,
+  -3.96,
+  0.0
+ ],
+ "bbox_max": [
+  2.34,
+  4.32,
+  5.04
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": "X",
+ "symmetry_error": {
+  "X": 0.0
+ },
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    1.44,
+    0.0
+   ],
+   "tris": 220,
+   "dims": [
+    4.68,
+    4.68,
+    3.24
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -1.08,
+    2.88
+   ],
+   "tris": 260,
+   "dims": [
+    2.52,
+    3.6,
+    3.24
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFL",
+   "joint": [
+    1.08,
+    0.18,
+    1.8
+   ],
+   "tris": 44,
+   "dims": [
+    1.08,
+    1.08,
+    2.16
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFR",
+   "joint": [
+    -1.08,
+    0.18,
+    1.8
+   ],
+   "tris": 44,
+   "dims": [
+    1.08,
+    1.08,
+    2.16
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBL",
+   "joint": [
+    1.08,
+    3.06,
+    1.8
+   ],
+   "tris": 44,
+   "dims": [
+    1.08,
+    1.08,
+    2.16
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBR",
+   "joint": [
+    -1.08,
+    3.06,
+    1.8
+   ],
+   "tris": 44,
+   "dims": [
+    1.08,
+    1.08,
+    2.16
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    3.96,
+    3.96
+   ],
+   "tris": 12,
+   "dims": [
+    0.36,
+    0.72,
+    1.8
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body"
+  },
+  "body_colour": "#8C95A4",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegFL": "Body",
+  "LegFR": "Body",
+  "LegBL": "Body",
+  "LegBR": "Body",
+  "Tail": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 342,
+  "CutBack": 320
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0,
+ "glb": "Exports/GLB/Animals/Animal_Savanna_Rhino.glb",
+ "render": "Exports/Renders/Animals/Animal_Savanna_Rhino.png",
+ "compare": "BlenderScripts/_review/Animal_Savanna_Rhino_compare.png",
+ "seconds": 23.4
+}

@@ -1,0 +1,172 @@
+{
+ "id": "Animal_Savanna_Zebra",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.32,
+ "tris": 1020,
+ "budget": 4000,
+ "size_studs": {
+  "w": 2.24,
+  "d": 5.76,
+  "h": 7.04
+ },
+ "bbox_min": [
+  -1.12,
+  -2.88,
+  0.0
+ ],
+ "bbox_max": [
+  1.12,
+  2.88,
+  7.04
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": "X",
+ "symmetry_error": {
+  "X": 0.0
+ },
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.64,
+    0.0
+   ],
+   "tris": 92,
+   "dims": [
+    2.24,
+    2.88,
+    1.6
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -0.48,
+    3.52
+   ],
+   "tris": 608,
+   "dims": [
+    2.24,
+    3.52,
+    3.84
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFL",
+   "joint": [
+    0.8,
+    -0.32,
+    1.92
+   ],
+   "tris": 70,
+   "dims": [
+    0.64,
+    0.64,
+    2.24
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFR",
+   "joint": [
+    -0.8,
+    -0.32,
+    1.92
+   ],
+   "tris": 70,
+   "dims": [
+    0.64,
+    0.64,
+    2.24
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBL",
+   "joint": [
+    0.8,
+    1.92,
+    1.92
+   ],
+   "tris": 70,
+   "dims": [
+    0.64,
+    0.64,
+    2.24
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBR",
+   "joint": [
+    -0.8,
+    1.92,
+    1.92
+   ],
+   "tris": 70,
+   "dims": [
+    0.64,
+    0.64,
+    2.24
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    2.24,
+    2.88
+   ],
+   "tris": 40,
+   "dims": [
+    0.32,
+    0.96,
+    1.6
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body"
+  },
+  "body_colour": "#EAE6EE",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegFL": "Body",
+  "LegFR": "Body",
+  "LegBL": "Body",
+  "LegBR": "Body",
+  "Tail": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 504,
+  "CutBack": 336
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0,
+ "glb": "Exports/GLB/Animals/Animal_Savanna_Zebra.glb",
+ "render": "Exports/Renders/Animals/Animal_Savanna_Zebra.png",
+ "compare": "BlenderScripts/_review/Animal_Savanna_Zebra_compare.png",
+ "seconds": 6.6
+}

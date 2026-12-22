@@ -157,3 +157,22 @@ def eyes_side(v, x, y, z, col=EYE, h=1, w=1, white=None):
     if white:
         gy = y if white == "front" else y + w - 1
         v.spaint(x, gy, z + h - 1, x, gy, z + h - 1, WHITE)
+
+
+def dust(fn, hexcol):
+    """Wrap a builder: meta.body_colour = the one body colour the hatch dust uses (Hatch.BODY)."""
+    def build():
+        m = fn()
+        m.meta["body_colour"] = hexcol
+        return m
+    return build
+
+
+def rbox(v, x0, y0, z0, x1, y1, z1, col):
+    """A box without its 12 edges (one row off each): reads rounder than a plain box, stays manifold."""
+    for x in range(x0, x1 + 1):
+        for y in range(y0, y1 + 1):
+            for z in range(z0, z1 + 1):
+                if (x in (x0, x1)) + (y in (y0, y1)) + (z in (z0, z1)) < 2:
+                    v.set(x, y, z, col(x, y, z) if callable(col) else col)
+    return v
