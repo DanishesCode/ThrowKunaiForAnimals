@@ -1,0 +1,140 @@
+{
+ "id": "Animal_Ocean_Orca",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.24,
+ "tris": 1528,
+ "budget": 4000,
+ "size_studs": {
+  "w": 4.56,
+  "d": 5.28,
+  "h": 4.08
+ },
+ "bbox_min": [
+  -2.28,
+  -2.64,
+  0.0
+ ],
+ "bbox_max": [
+  2.28,
+  2.64,
+  4.08
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": "X",
+ "symmetry_error": {
+  "X": 0.0
+ },
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    -0.24,
+    0.0
+   ],
+   "tris": 636,
+   "dims": [
+    2.64,
+    2.4,
+    4.08
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -1.2,
+    1.2
+   ],
+   "tris": 624,
+   "dims": [
+    2.64,
+    1.68,
+    3.36
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    1.2,
+    1.2
+   ],
+   "tris": 164,
+   "dims": [
+    2.16,
+    1.68,
+    1.2
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "WingL",
+   "joint": [
+    1.32,
+    -0.72,
+    0.72
+   ],
+   "tris": 52,
+   "dims": [
+    1.2,
+    1.44,
+    0.72
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "WingR",
+   "joint": [
+    -1.32,
+    -0.72,
+    0.72
+   ],
+   "tris": 52,
+   "dims": [
+    1.2,
+    1.44,
+    0.72
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "rig": "Swim",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body"
+  },
+  "body_colour": "#242B46",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Swim",
+ "parents": {
+  "Head": "Body",
+  "Tail": "Body",
+  "WingL": "Body",
+  "WingR": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 688,
+  "CutBack": 558
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0,
+ "glb": "Exports/GLB/Animals/Animal_Ocean_Orca.glb",
+ "render": "Exports/Renders/Animals/Animal_Ocean_Orca.png",
+ "compare": "BlenderScripts/_review/Animal_Ocean_Orca_compare.png",
+ "seconds": 10.9
+}

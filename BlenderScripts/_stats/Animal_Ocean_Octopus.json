@@ -1,0 +1,189 @@
+{
+ "id": "Animal_Ocean_Octopus",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.27,
+ "tris": 1524,
+ "budget": 4000,
+ "size_studs": {
+  "w": 4.59,
+  "d": 4.59,
+  "h": 4.86
+ },
+ "bbox_min": [
+  -2.295,
+  -2.16,
+  0.0
+ ],
+ "bbox_max": [
+  2.295,
+  2.43,
+  4.86
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": "X",
+ "symmetry_error": {
+  "X": 0.0
+ },
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.135,
+    0.0
+   ],
+   "tris": 28,
+   "dims": [
+    1.89,
+    1.89,
+    1.08
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    0.135,
+    1.08
+   ],
+   "tris": 940,
+   "dims": [
+    3.51,
+    3.51,
+    4.05
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFL",
+   "joint": [
+    0.54,
+    -0.81,
+    0.81
+   ],
+   "tris": 72,
+   "dims": [
+    0.81,
+    1.62,
+    1.08
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFR",
+   "joint": [
+    -0.54,
+    -0.81,
+    0.81
+   ],
+   "tris": 72,
+   "dims": [
+    0.81,
+    1.62,
+    1.08
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBL",
+   "joint": [
+    0.54,
+    1.08,
+    0.81
+   ],
+   "tris": 72,
+   "dims": [
+    0.81,
+    1.62,
+    1.08
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBR",
+   "joint": [
+    -0.54,
+    1.08,
+    0.81
+   ],
+   "tris": 72,
+   "dims": [
+    0.81,
+    1.62,
+    1.08
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "ArmL",
+   "joint": [
+    0.945,
+    0.135,
+    0.81
+   ],
+   "tris": 134,
+   "dims": [
+    1.62,
+    1.89,
+    1.35
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "ArmR",
+   "joint": [
+    -0.945,
+    0.135,
+    0.81
+   ],
+   "tris": 134,
+   "dims": [
+    1.62,
+    1.89,
+    1.35
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body",
+   "Arm": "Body"
+  },
+  "body_colour": "#F54D8A",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegFL": "Body",
+  "LegFR": "Body",
+  "LegBL": "Body",
+  "LegBR": "Body",
+  "ArmL": "Body",
+  "ArmR": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 676,
+  "CutBack": 642
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0,
+ "glb": "Exports/GLB/Animals/Animal_Ocean_Octopus.glb",
+ "render": "Exports/Renders/Animals/Animal_Ocean_Octopus.png",
+ "compare": "BlenderScripts/_review/Animal_Ocean_Octopus_compare.png",
+ "seconds": 8.4
+}

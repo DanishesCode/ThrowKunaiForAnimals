@@ -1,0 +1,160 @@
+{
+ "id": "Animal_Ocean_SeaTurtle",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.2,
+ "tris": 1316,
+ "size_studs": {
+  "w": 4.2,
+  "d": 3.8,
+  "h": 3.2
+ },
+ "bbox_min": [
+  -2.1,
+  -1.8,
+  0.0
+ ],
+ "bbox_max": [
+  2.1,
+  2.0,
+  3.2
+ ],
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.2,
+    0.0
+   ],
+   "tris": 592,
+   "dims": [
+    2.6,
+    2.6,
+    2.8
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -1.0,
+    1.2
+   ],
+   "tris": 188,
+   "dims": [
+    1.0,
+    1.2,
+    1.2
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFL",
+   "joint": [
+    0.9,
+    -0.5,
+    0.7
+   ],
+   "tris": 148,
+   "dims": [
+    1.4,
+    1.0,
+    1.0
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFR",
+   "joint": [
+    -0.9,
+    -0.5,
+    0.7
+   ],
+   "tris": 148,
+   "dims": [
+    1.4,
+    1.0,
+    1.0
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBL",
+   "joint": [
+    0.9,
+    1.0,
+    0.7
+   ],
+   "tris": 92,
+   "dims": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBR",
+   "joint": [
+    -0.9,
+    1.0,
+    0.7
+   ],
+   "tris": 92,
+   "dims": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    1.4,
+    0.6
+   ],
+   "tris": 56,
+   "dims": [
+    0.6,
+    0.8,
+    0.4
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body"
+  },
+  "body_colour": "#3DB384",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegFL": "Body",
+  "LegFR": "Body",
+  "LegBL": "Body",
+  "LegBR": "Body",
+  "Tail": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 580,
+  "CutBack": 532
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0
+}

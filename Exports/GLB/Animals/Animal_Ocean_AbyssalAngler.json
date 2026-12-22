@@ -1,0 +1,128 @@
+{
+ "id": "Animal_Ocean_AbyssalAngler",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.24,
+ "tris": 1846,
+ "size_studs": {
+  "w": 5.28,
+  "d": 5.28,
+  "h": 5.04
+ },
+ "bbox_min": [
+  -2.64,
+  -2.64,
+  0.0
+ ],
+ "bbox_max": [
+  2.64,
+  2.64,
+  5.04
+ ],
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.12,
+    0.0
+   ],
+   "tris": 748,
+   "dims": [
+    3.84,
+    2.16,
+    4.56
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -0.24,
+    1.92
+   ],
+   "tris": 862,
+   "dims": [
+    3.84,
+    2.64,
+    5.04
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    1.92,
+    1.8
+   ],
+   "tris": 116,
+   "dims": [
+    0.48,
+    0.96,
+    1.92
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "WingL",
+   "joint": [
+    1.92,
+    0.24,
+    1.44
+   ],
+   "tris": 60,
+   "dims": [
+    0.96,
+    1.2,
+    1.2
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "WingR",
+   "joint": [
+    -1.92,
+    0.24,
+    1.44
+   ],
+   "tris": 60,
+   "dims": [
+    0.96,
+    1.2,
+    1.2
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "rig": "Swim",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body"
+  },
+  "body_colour": "#2D326C",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Swim",
+ "parents": {
+  "Head": "Body",
+  "Tail": "Body",
+  "WingL": "Body",
+  "WingR": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 774,
+  "CutBack": 768
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0
+}

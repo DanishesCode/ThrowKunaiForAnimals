@@ -186,3 +186,57 @@ def snake(r, neck):
     m = r.model()
     m.meta["parents"]["Head"] = "Neck"
     return m
+
+
+def blob(v, x0, y0, z0, x1, y1, z1, col, p=2.6):
+    """A rounded lump that fills the box: p = 2 is an ellipsoid, higher is boxier. col may be a function."""
+    cx, cy, cz = (x0 + x1 + 1) / 2, (y0 + y1 + 1) / 2, (z0 + z1 + 1) / 2
+    rx, ry, rz = (x1 - x0 + 1) / 2, (y1 - y0 + 1) / 2, (z1 - z0 + 1) / 2
+    v.fill_if(lambda x, y, z: (abs(x + .5 - cx) / rx) ** p + (abs(y + .5 - cy) / ry) ** p
+              + (abs(z + .5 - cz) / rz) ** p <= 1.0, x0, y0, z0, x1, y1, z1, col)
+    v.fix_diagonals()
+    return v
+
+
+def _xs(v, x, sym):
+    return {x, v._mirror_x(x)} if sym else {x}
+
+
+def front(v, x, z, col, sym=True):
+    """Paint the frontmost cell of column (x, z), and of its mirror column."""
+    for xx in _xs(v, x, sym):
+        ys = [k[1] for k in v.c if k[0] == xx and k[2] == z]
+        if ys:
+            v.c[(xx, min(ys), z)] = col
+
+
+def back(v, x, z, col, sym=True):
+    for xx in _xs(v, x, sym):
+        ys = [k[1] for k in v.c if k[0] == xx and k[2] == z]
+        if ys:
+            v.c[(xx, max(ys), z)] = col
+
+
+def side(v, y, z, col):
+    """Paint the outermost cell of row (y, z) on both sides."""
+    xs = [k[0] for k in v.c if k[1] == y and k[2] == z]
+    if xs:
+        v.c[(min(xs), y, z)] = col
+        v.c[(max(xs), y, z)] = col
+
+
+def top(v, x, y, col, sym=True):
+    for xx in _xs(v, x, sym):
+        zs = [k[2] for k in v.c if k[0] == xx and k[1] == y]
+        if zs:
+            v.c[(xx, y, max(zs))] = col
+
+
+def topz(v, x, y):
+    return max(k[2] for k in v.c if k[0] == x and k[1] == y)
+
+
+def split(src, head, body, y_head):
+    """Cells of `src` with y <= y_head go to the head, the rest to the body."""
+    for k, c in src.c.items():
+        (head if k[1] <= y_head else body).c[k] = c

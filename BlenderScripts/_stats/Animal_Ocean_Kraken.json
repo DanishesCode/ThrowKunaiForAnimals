@@ -1,0 +1,189 @@
+{
+ "id": "Animal_Ocean_Kraken",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.26,
+ "tris": 1044,
+ "budget": 4000,
+ "size_studs": {
+  "w": 5.46,
+  "d": 4.42,
+  "h": 8.06
+ },
+ "bbox_min": [
+  -2.73,
+  -2.08,
+  0.0
+ ],
+ "bbox_max": [
+  2.73,
+  2.34,
+  8.06
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": "X",
+ "symmetry_error": {
+  "X": 0.0
+ },
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.13,
+    0.0
+   ],
+   "tris": 108,
+   "dims": [
+    4.94,
+    2.34,
+    2.08
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    0.13,
+    2.08
+   ],
+   "tris": 520,
+   "dims": [
+    3.9,
+    2.86,
+    6.24
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFL",
+   "joint": [
+    0.78,
+    -1.04,
+    0.78
+   ],
+   "tris": 48,
+   "dims": [
+    0.78,
+    1.3,
+    1.04
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFR",
+   "joint": [
+    -0.78,
+    -1.04,
+    0.78
+   ],
+   "tris": 48,
+   "dims": [
+    0.78,
+    1.3,
+    1.04
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBL",
+   "joint": [
+    0.78,
+    1.3,
+    0.78
+   ],
+   "tris": 50,
+   "dims": [
+    0.78,
+    1.3,
+    1.04
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBR",
+   "joint": [
+    -0.78,
+    1.3,
+    0.78
+   ],
+   "tris": 50,
+   "dims": [
+    0.78,
+    1.3,
+    1.04
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "ArmL",
+   "joint": [
+    1.17,
+    0.13,
+    1.56
+   ],
+   "tris": 110,
+   "dims": [
+    1.82,
+    0.78,
+    2.6
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "ArmR",
+   "joint": [
+    -1.17,
+    0.13,
+    1.56
+   ],
+   "tris": 110,
+   "dims": [
+    1.82,
+    0.78,
+    2.6
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body",
+   "Arm": "Body"
+  },
+  "body_colour": "#7C35BC",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegFL": "Body",
+  "LegFR": "Body",
+  "LegBL": "Body",
+  "LegBR": "Body",
+  "ArmL": "Body",
+  "ArmR": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 546,
+  "CutBack": 498
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0,
+ "glb": "Exports/GLB/Animals/Animal_Ocean_Kraken.glb",
+ "render": "Exports/Renders/Animals/Animal_Ocean_Kraken.png",
+ "compare": "BlenderScripts/_review/Animal_Ocean_Kraken_compare.png",
+ "seconds": 23.0
+}
