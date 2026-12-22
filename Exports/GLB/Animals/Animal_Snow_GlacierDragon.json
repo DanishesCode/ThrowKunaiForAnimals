@@ -1,0 +1,192 @@
+{
+ "id": "Animal_Snow_GlacierDragon",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.26,
+ "tris": 1632,
+ "size_studs": {
+  "w": 6.5,
+  "d": 8.32,
+  "h": 8.58
+ },
+ "bbox_min": [
+  -3.25,
+  -4.16,
+  0.0
+ ],
+ "bbox_max": [
+  3.25,
+  4.16,
+  8.58
+ ],
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    -0.26,
+    0.0
+   ],
+   "tris": 292,
+   "dims": [
+    2.34,
+    3.38,
+    2.08
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -1.82,
+    3.38
+   ],
+   "tris": 564,
+   "dims": [
+    2.34,
+    3.12,
+    5.72
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFL",
+   "joint": [
+    0.78,
+    -1.17,
+    1.82
+   ],
+   "tris": 40,
+   "dims": [
+    0.78,
+    0.78,
+    2.08
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFR",
+   "joint": [
+    -0.78,
+    -1.17,
+    1.82
+   ],
+   "tris": 40,
+   "dims": [
+    0.78,
+    0.78,
+    2.08
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBL",
+   "joint": [
+    0.78,
+    0.91,
+    1.82
+   ],
+   "tris": 40,
+   "dims": [
+    0.78,
+    0.78,
+    2.08
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBR",
+   "joint": [
+    -0.78,
+    0.91,
+    1.82
+   ],
+   "tris": 40,
+   "dims": [
+    0.78,
+    0.78,
+    2.08
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    1.56,
+    2.86
+   ],
+   "tris": 144,
+   "dims": [
+    1.3,
+    2.86,
+    1.56
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "WingL",
+   "joint": [
+    1.17,
+    -0.78,
+    3.38
+   ],
+   "tris": 236,
+   "dims": [
+    2.34,
+    2.34,
+    4.16
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "WingR",
+   "joint": [
+    -1.17,
+    -0.78,
+    3.38
+   ],
+   "tris": 236,
+   "dims": [
+    2.34,
+    2.34,
+    4.16
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body"
+  },
+  "body_colour": "#7ADBFD",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegFL": "Body",
+  "LegFR": "Body",
+  "LegBL": "Body",
+  "LegBR": "Body",
+  "Tail": "Body",
+  "WingL": "Body",
+  "WingR": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 730,
+  "CutBack": 556
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0
+}

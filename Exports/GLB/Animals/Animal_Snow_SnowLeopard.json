@@ -1,0 +1,160 @@
+{
+ "id": "Animal_Snow_SnowLeopard",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.24,
+ "tris": 912,
+ "size_studs": {
+  "w": 2.16,
+  "d": 4.32,
+  "h": 5.52
+ },
+ "bbox_min": [
+  -1.08,
+  -2.16,
+  0.0
+ ],
+ "bbox_max": [
+  1.08,
+  2.16,
+  5.52
+ ],
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.12,
+    0.0
+   ],
+   "tris": 312,
+   "dims": [
+    2.16,
+    2.4,
+    2.16
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -0.72,
+    3.12
+   ],
+   "tris": 252,
+   "dims": [
+    1.68,
+    1.68,
+    2.16
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFL",
+   "joint": [
+    0.48,
+    -0.6,
+    1.68
+   ],
+   "tris": 52,
+   "dims": [
+    0.72,
+    0.72,
+    1.92
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFR",
+   "joint": [
+    -0.48,
+    -0.6,
+    1.68
+   ],
+   "tris": 52,
+   "dims": [
+    0.72,
+    0.72,
+    1.92
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBL",
+   "joint": [
+    0.48,
+    1.08,
+    1.68
+   ],
+   "tris": 54,
+   "dims": [
+    0.72,
+    0.72,
+    1.92
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBR",
+   "joint": [
+    -0.48,
+    1.08,
+    1.68
+   ],
+   "tris": 54,
+   "dims": [
+    0.72,
+    0.72,
+    1.92
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    1.44,
+    2.4
+   ],
+   "tris": 136,
+   "dims": [
+    0.72,
+    0.96,
+    3.36
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body"
+  },
+  "body_colour": "#E1E4EE",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegFL": "Body",
+  "LegFR": "Body",
+  "LegBL": "Body",
+  "LegBR": "Body",
+  "Tail": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 408,
+  "CutBack": 320
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0
+}

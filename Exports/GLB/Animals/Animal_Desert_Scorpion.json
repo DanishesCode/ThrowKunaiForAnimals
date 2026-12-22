@@ -1,0 +1,195 @@
+{
+ "id": "Animal_Desert_Scorpion",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.27,
+ "tris": 716,
+ "size_studs": {
+  "w": 3.51,
+  "d": 4.32,
+  "h": 3.78
+ },
+ "bbox_min": [
+  -1.755,
+  -2.16,
+  0.0
+ ],
+ "bbox_max": [
+  1.755,
+  2.16,
+  3.78
+ ],
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.675,
+    0.0
+   ],
+   "tris": 168,
+   "dims": [
+    2.97,
+    2.16,
+    1.62
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -0.54,
+    1.08
+   ],
+   "tris": 140,
+   "dims": [
+    1.89,
+    1.08,
+    1.35
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegL",
+   "joint": [
+    1.485,
+    0.675,
+    0.675
+   ],
+   "tris": 84,
+   "dims": [
+    0.27,
+    1.35,
+    0.81
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegR",
+   "joint": [
+    -1.485,
+    0.675,
+    0.675
+   ],
+   "tris": 84,
+   "dims": [
+    0.27,
+    1.35,
+    0.81
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    1.755,
+    1.62
+   ],
+   "tris": 44,
+   "dims": [
+    0.81,
+    0.54,
+    1.08
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "ArmL",
+   "joint": [
+    1.215,
+    -0.405,
+    0.54
+   ],
+   "tris": 50,
+   "dims": [
+    1.08,
+    1.89,
+    0.81
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "ArmR",
+   "joint": [
+    -1.215,
+    -0.405,
+    0.54
+   ],
+   "tris": 50,
+   "dims": [
+    1.08,
+    1.89,
+    0.81
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail2",
+   "joint": [
+    0.0,
+    1.755,
+    2.7
+   ],
+   "tris": 44,
+   "dims": [
+    0.81,
+    0.54,
+    1.08
+   ],
+   "parent": "Tail"
+  },
+  {
+   "name": "Tail3",
+   "joint": [
+    0.0,
+    1.62,
+    3.51
+   ],
+   "tris": 52,
+   "dims": [
+    0.81,
+    1.35,
+    0.81
+   ],
+   "parent": "Tail2"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body",
+   "Arm": "Body",
+   "Tail2": "Tail",
+   "Tail3": "Tail2"
+  },
+  "body_colour": "#FB9B2D",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegL": "Body",
+  "LegR": "Body",
+  "Tail": "Body",
+  "ArmL": "Body",
+  "ArmR": "Body",
+  "Tail2": "Tail",
+  "Tail3": "Tail2"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 256,
+  "CutBack": 332
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0
+}

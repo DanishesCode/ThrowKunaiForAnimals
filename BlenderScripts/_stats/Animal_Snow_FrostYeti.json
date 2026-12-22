@@ -1,0 +1,173 @@
+{
+ "id": "Animal_Snow_FrostYeti",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.28,
+ "tris": 872,
+ "budget": 4000,
+ "size_studs": {
+  "w": 5.32,
+  "d": 3.64,
+  "h": 8.12
+ },
+ "bbox_min": [
+  -2.66,
+  -1.68,
+  0.0
+ ],
+ "bbox_max": [
+  2.66,
+  1.96,
+  8.12
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": "X",
+ "symmetry_error": {
+  "X": 0.0
+ },
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    -0.14,
+    0.0
+   ],
+   "tris": 308,
+   "dims": [
+    4.2,
+    2.8,
+    4.76
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -0.28,
+    5.6
+   ],
+   "tris": 304,
+   "dims": [
+    4.2,
+    2.8,
+    2.8
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegL",
+   "joint": [
+    0.7,
+    -0.28,
+    1.68
+   ],
+   "tris": 72,
+   "dims": [
+    1.4,
+    2.24,
+    1.96
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegR",
+   "joint": [
+    -0.7,
+    -0.28,
+    1.68
+   ],
+   "tris": 72,
+   "dims": [
+    1.4,
+    2.24,
+    1.96
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    1.4,
+    2.66
+   ],
+   "tris": 28,
+   "dims": [
+    0.84,
+    0.84,
+    0.84
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "ArmL",
+   "joint": [
+    2.38,
+    -0.28,
+    5.04
+   ],
+   "tris": 44,
+   "dims": [
+    0.84,
+    1.68,
+    4.48
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "ArmR",
+   "joint": [
+    -2.38,
+    -0.28,
+    5.04
+   ],
+   "tris": 44,
+   "dims": [
+    0.84,
+    1.68,
+    4.48
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body",
+   "Arm": "Body"
+  },
+  "body_colour": "#E4F1FD",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegL": "Body",
+  "LegR": "Body",
+  "Tail": "Body",
+  "ArmL": "Body",
+  "ArmR": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 592,
+  "CutBack": 352
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0,
+ "glb": "Exports/GLB/Animals/Animal_Snow_FrostYeti.glb",
+ "render": "Exports/Renders/Animals/Animal_Snow_FrostYeti.png",
+ "compare": "BlenderScripts/_review/Animal_Snow_FrostYeti_compare.png",
+ "seconds": 9.6
+}

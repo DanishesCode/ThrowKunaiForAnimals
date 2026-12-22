@@ -1,0 +1,172 @@
+{
+ "id": "Animal_Desert_AnubisJackal",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.26,
+ "tris": 720,
+ "budget": 4000,
+ "size_studs": {
+  "w": 1.82,
+  "d": 5.2,
+  "h": 6.76
+ },
+ "bbox_min": [
+  -0.91,
+  -2.6,
+  0.0
+ ],
+ "bbox_max": [
+  0.91,
+  2.6,
+  6.76
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": "X",
+ "symmetry_error": {
+  "X": 0.0
+ },
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.26,
+    0.0
+   ],
+   "tris": 184,
+   "dims": [
+    1.82,
+    2.86,
+    2.08
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -0.78,
+    3.9
+   ],
+   "tris": 268,
+   "dims": [
+    1.82,
+    2.6,
+    3.12
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFL",
+   "joint": [
+    0.39,
+    -0.52,
+    1.82
+   ],
+   "tris": 46,
+   "dims": [
+    0.52,
+    0.52,
+    2.08
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFR",
+   "joint": [
+    -0.39,
+    -0.52,
+    1.82
+   ],
+   "tris": 46,
+   "dims": [
+    0.52,
+    0.52,
+    2.08
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBL",
+   "joint": [
+    0.39,
+    1.3,
+    1.82
+   ],
+   "tris": 46,
+   "dims": [
+    0.52,
+    0.52,
+    2.08
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBR",
+   "joint": [
+    -0.39,
+    1.3,
+    1.82
+   ],
+   "tris": 46,
+   "dims": [
+    0.52,
+    0.52,
+    2.08
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    1.56,
+    2.6
+   ],
+   "tris": 84,
+   "dims": [
+    0.26,
+    1.3,
+    2.08
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body"
+  },
+  "body_colour": "#2B2A3D",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegFL": "Body",
+  "LegFR": "Body",
+  "LegBL": "Body",
+  "LegBR": "Body",
+  "Tail": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 362,
+  "CutBack": 240
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0,
+ "glb": "Exports/GLB/Animals/Animal_Desert_AnubisJackal.glb",
+ "render": "Exports/Renders/Animals/Animal_Desert_AnubisJackal.png",
+ "compare": "BlenderScripts/_review/Animal_Desert_AnubisJackal_compare.png",
+ "seconds": 21.9
+}

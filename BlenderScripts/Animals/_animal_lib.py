@@ -168,11 +168,21 @@ def dust(fn, hexcol):
     return build
 
 
-def rbox(v, x0, y0, z0, x1, y1, z1, col):
-    """A box without its 12 edges (one row off each): reads rounder than a plain box, stays manifold."""
+def rbox(v, x0, y0, z0, x1, y1, z1, col, top=True, bottom=True):
+    """A box without its 12 edges (one row off each): reads rounder than a plain box, stays manifold.
+    top=False / bottom=False keeps the 4 edges of that face (a flat end that meets another box)."""
     for x in range(x0, x1 + 1):
         for y in range(y0, y1 + 1):
             for z in range(z0, z1 + 1):
-                if (x in (x0, x1)) + (y in (y0, y1)) + (z in (z0, z1)) < 2:
+                if (x in (x0, x1)) + (y in (y0, y1)) + ((z == z0 and bottom) or (z == z1 and top)) < 2:
                     v.set(x, y, z, col(x, y, z) if callable(col) else col)
     return v
+
+
+def snake(r, neck):
+    """Finish a legless animal with Body, Neck, Head: the head plugs into the neck, Head hangs on Neck, rig Snake."""
+    plug(r.head, neck)
+    r.rig = "Snake"
+    m = r.model()
+    m.meta["parents"]["Head"] = "Neck"
+    return m

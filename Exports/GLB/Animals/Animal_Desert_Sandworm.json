@@ -1,0 +1,113 @@
+{
+ "id": "Animal_Desert_Sandworm",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.33,
+ "tris": 1028,
+ "size_studs": {
+  "w": 3.63,
+  "d": 4.62,
+  "h": 7.59
+ },
+ "bbox_min": [
+  -1.815,
+  -2.31,
+  0.0
+ ],
+ "bbox_max": [
+  1.815,
+  2.31,
+  7.59
+ ],
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 172,
+   "dims": [
+    3.63,
+    3.63,
+    1.32
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    0.33,
+    4.95
+   ],
+   "tris": 340,
+   "dims": [
+    2.97,
+    3.3,
+    2.97
+   ],
+   "parent": "Neck"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    1.65,
+    0.66
+   ],
+   "tris": 80,
+   "dims": [
+    0.99,
+    0.99,
+    1.32
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Neck",
+   "joint": [
+    0.0,
+    0.0,
+    1.32
+   ],
+   "tris": 436,
+   "dims": [
+    2.31,
+    3.3,
+    4.95
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "rig": "Snake",
+  "parents": {
+   "Head": "Neck",
+   "Tail": "Body",
+   "Neck": "Body"
+  },
+  "body_colour": "#D3853E",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Snake",
+ "parents": {
+  "Head": "Neck",
+  "Tail": "Body",
+  "Neck": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 456,
+  "CutBack": 444
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0
+}

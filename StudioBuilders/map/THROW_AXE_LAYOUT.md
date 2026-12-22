@@ -57,7 +57,7 @@ Offsets from the plot centre (cx, 90):
 | What | X | Z | |
 |---|---|---|---|
 | Training ring (dashed) | cx + 13 | 54 | 9 across, white, glowing dashes flat on the ground |
-| `DummyAnchor` | cx + 20 | 47 | the dummy on its square base, facing the ring |
+| `DummyAnchor` | cx + 17.5 | 49.5 | the dummy at rest, beside the ring and facing it; in training it hops 4 studs back, to (cx + 20, 47) |
 | `SignDummy` pad | cx + 22 | 58 | |
 "+90 (target) / shot" floats large above the dummy.
 

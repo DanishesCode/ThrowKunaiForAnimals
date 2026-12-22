@@ -1,0 +1,172 @@
+{
+ "id": "Animal_Snow_WoolyMammoth",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.3,
+ "tris": 1512,
+ "budget": 4000,
+ "size_studs": {
+  "w": 3.9,
+  "d": 7.8,
+  "h": 7.2
+ },
+ "bbox_min": [
+  -1.95,
+  -3.9,
+  0.0
+ ],
+ "bbox_max": [
+  1.95,
+  3.9,
+  7.2
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": "X",
+ "symmetry_error": {
+  "X": 0.0
+ },
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    1.2,
+    0.0
+   ],
+   "tris": 464,
+   "dims": [
+    3.9,
+    4.5,
+    3.9
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -0.6,
+    4.8
+   ],
+   "tris": 732,
+   "dims": [
+    3.9,
+    3.9,
+    6.9
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFL",
+   "joint": [
+    1.05,
+    0.0,
+    2.4
+   ],
+   "tris": 72,
+   "dims": [
+    1.2,
+    1.2,
+    2.7
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFR",
+   "joint": [
+    -1.05,
+    0.0,
+    2.4
+   ],
+   "tris": 72,
+   "dims": [
+    1.2,
+    1.2,
+    2.7
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBL",
+   "joint": [
+    1.05,
+    2.7,
+    2.4
+   ],
+   "tris": 72,
+   "dims": [
+    1.2,
+    1.2,
+    2.7
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBR",
+   "joint": [
+    -1.05,
+    2.7,
+    2.4
+   ],
+   "tris": 72,
+   "dims": [
+    1.2,
+    1.2,
+    2.7
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    3.6,
+    4.8
+   ],
+   "tris": 28,
+   "dims": [
+    0.9,
+    0.6,
+    1.5
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body"
+  },
+  "body_colour": "#A5592C",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegFL": "Body",
+  "LegFR": "Body",
+  "LegBL": "Body",
+  "LegBR": "Body",
+  "Tail": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 694,
+  "CutBack": 510
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0,
+ "glb": "Exports/GLB/Animals/Animal_Snow_WoolyMammoth.glb",
+ "render": "Exports/Renders/Animals/Animal_Snow_WoolyMammoth.png",
+ "compare": "BlenderScripts/_review/Animal_Snow_WoolyMammoth_compare.png",
+ "seconds": 7.1
+}

@@ -1,0 +1,128 @@
+{
+ "id": "Animal_Snow_Walrus",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.29,
+ "tris": 608,
+ "size_studs": {
+  "w": 3.77,
+  "d": 4.35,
+  "h": 4.93
+ },
+ "bbox_min": [
+  -1.885,
+  -2.03,
+  0.0
+ ],
+ "bbox_max": [
+  1.885,
+  2.32,
+  4.93
+ ],
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 120,
+   "dims": [
+    3.19,
+    3.19,
+    3.19
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -0.87,
+    2.32
+   ],
+   "tris": 368,
+   "dims": [
+    2.61,
+    2.03,
+    4.93
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    1.74,
+    0.145
+   ],
+   "tris": 36,
+   "dims": [
+    2.03,
+    0.58,
+    0.29
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "WingL",
+   "joint": [
+    1.45,
+    -1.16,
+    0.29
+   ],
+   "tris": 42,
+   "dims": [
+    0.87,
+    1.16,
+    0.58
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "WingR",
+   "joint": [
+    -1.45,
+    -1.16,
+    0.29
+   ],
+   "tris": 42,
+   "dims": [
+    0.87,
+    1.16,
+    0.58
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "rig": "Slide",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body"
+  },
+  "body_colour": "#A56344",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Slide",
+ "parents": {
+  "Head": "Body",
+  "Tail": "Body",
+  "WingL": "Body",
+  "WingR": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 354,
+  "CutBack": 100
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0
+}

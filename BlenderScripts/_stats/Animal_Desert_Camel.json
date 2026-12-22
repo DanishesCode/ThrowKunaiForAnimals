@@ -1,0 +1,172 @@
+{
+ "id": "Animal_Desert_Camel",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.35,
+ "tris": 862,
+ "budget": 4000,
+ "size_studs": {
+  "w": 2.8,
+  "d": 5.95,
+  "h": 7.35
+ },
+ "bbox_min": [
+  -1.4,
+  -2.8,
+  0.0
+ ],
+ "bbox_max": [
+  1.4,
+  3.15,
+  7.35
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": "X",
+ "symmetry_error": {
+  "X": 0.0
+ },
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.7,
+    0.0
+   ],
+   "tris": 300,
+   "dims": [
+    2.8,
+    3.15,
+    2.8
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -0.875,
+    3.5
+   ],
+   "tris": 270,
+   "dims": [
+    2.1,
+    2.8,
+    3.85
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFL",
+   "joint": [
+    0.7,
+    -0.35,
+    2.45
+   ],
+   "tris": 62,
+   "dims": [
+    0.7,
+    1.4,
+    2.8
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFR",
+   "joint": [
+    -0.7,
+    -0.35,
+    2.45
+   ],
+   "tris": 62,
+   "dims": [
+    0.7,
+    1.4,
+    2.8
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBL",
+   "joint": [
+    0.7,
+    2.1,
+    2.45
+   ],
+   "tris": 62,
+   "dims": [
+    0.7,
+    1.4,
+    2.8
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBR",
+   "joint": [
+    -0.7,
+    2.1,
+    2.45
+   ],
+   "tris": 62,
+   "dims": [
+    0.7,
+    1.4,
+    2.8
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    2.45,
+    3.5
+   ],
+   "tris": 44,
+   "dims": [
+    0.7,
+    1.05,
+    1.75
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body"
+  },
+  "body_colour": "#DBAE73",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegFL": "Body",
+  "LegFR": "Body",
+  "LegBL": "Body",
+  "LegBR": "Body",
+  "Tail": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 378,
+  "CutBack": 340
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0,
+ "glb": "Exports/GLB/Animals/Animal_Desert_Camel.glb",
+ "render": "Exports/Renders/Animals/Animal_Desert_Camel.png",
+ "compare": "BlenderScripts/_review/Animal_Desert_Camel_compare.png",
+ "seconds": 16.4
+}

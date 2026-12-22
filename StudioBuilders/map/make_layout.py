@@ -219,7 +219,7 @@ group("Plots/Plot%d", PLOTS, [
     # outside the fence, on the hub lawn: training ring, dummy and its pad
     it(RING, (13, 0.05, -36), name="TrainingRing", decor=True),
     it("Hub_PlotSign_Dummy", (22, 0, -32), yaw=180, name="SignDummy"),
-    marker("part", "DummyAnchor", (20, 0.5, -43), yaw=135, size=(6, 0.2, 6)),         # the dummy faces the ring
+    marker("part", "DummyAnchor", (17.5, 0.5, -40.5), yaw=135, size=(6, 0.2, 6)),         # at rest beside the ring; it hops 4 studs back in training
     marker("part", "AnimalArea", (0, 0.1, 0), size=(42, 0.2, 42)),
     marker("part", "OwnerAnchor", (0, 9, -24), size=(1, 1, 1)),
     marker("part", "SpawnAnchor", (0, 3, -16), size=(1, 1, 1)),
