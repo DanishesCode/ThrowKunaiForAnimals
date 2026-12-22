@@ -1,0 +1,160 @@
+{
+ "id": "Animal_Jungle_Panther",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.25,
+ "tris": 804,
+ "size_studs": {
+  "w": 2.25,
+  "d": 4.75,
+  "h": 4.75
+ },
+ "bbox_min": [
+  -1.125,
+  -2.25,
+  0.0
+ ],
+ "bbox_max": [
+  1.125,
+  2.5,
+  4.75
+ ],
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 308,
+   "dims": [
+    1.75,
+    3.25,
+    1.25
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -1.25,
+    3.0
+   ],
+   "tris": 276,
+   "dims": [
+    2.25,
+    1.5,
+    2.25
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFL",
+   "joint": [
+    0.625,
+    -1.125,
+    1.5
+   ],
+   "tris": 46,
+   "dims": [
+    0.5,
+    0.75,
+    1.75
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFR",
+   "joint": [
+    -0.625,
+    -1.125,
+    1.5
+   ],
+   "tris": 46,
+   "dims": [
+    0.5,
+    0.75,
+    1.75
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBL",
+   "joint": [
+    0.625,
+    1.375,
+    1.5
+   ],
+   "tris": 46,
+   "dims": [
+    0.5,
+    0.75,
+    1.75
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBR",
+   "joint": [
+    -0.625,
+    1.375,
+    1.5
+   ],
+   "tris": 46,
+   "dims": [
+    0.5,
+    0.75,
+    1.75
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    1.75,
+    2.25
+   ],
+   "tris": 36,
+   "dims": [
+    0.25,
+    1.0,
+    2.0
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body"
+  },
+  "body_colour": "#2F2344",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegFL": "Body",
+  "LegFR": "Body",
+  "LegBL": "Body",
+  "LegBR": "Body",
+  "Tail": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 420,
+  "CutBack": 274
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0
+}

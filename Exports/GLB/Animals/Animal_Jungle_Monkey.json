@@ -1,0 +1,161 @@
+{
+ "id": "Animal_Jungle_Monkey",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.27,
+ "tris": 652,
+ "size_studs": {
+  "w": 2.97,
+  "d": 2.43,
+  "h": 5.13
+ },
+ "bbox_min": [
+  -1.485,
+  -1.08,
+  0.0
+ ],
+ "bbox_max": [
+  1.485,
+  1.35,
+  5.13
+ ],
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    -0.405,
+    0.0
+   ],
+   "tris": 56,
+   "dims": [
+    1.35,
+    1.08,
+    1.08
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -0.405,
+    2.16
+   ],
+   "tris": 388,
+   "dims": [
+    2.97,
+    1.62,
+    3.24
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegL",
+   "joint": [
+    0.405,
+    -0.27,
+    1.08
+   ],
+   "tris": 36,
+   "dims": [
+    0.54,
+    1.08,
+    1.35
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegR",
+   "joint": [
+    -0.405,
+    -0.27,
+    1.08
+   ],
+   "tris": 36,
+   "dims": [
+    0.54,
+    1.08,
+    1.35
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    0.27,
+    1.485
+   ],
+   "tris": 48,
+   "dims": [
+    0.27,
+    1.35,
+    1.35
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "ArmL",
+   "joint": [
+    0.81,
+    -0.27,
+    2.025
+   ],
+   "tris": 44,
+   "dims": [
+    0.54,
+    0.54,
+    1.62
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "ArmR",
+   "joint": [
+    -0.81,
+    -0.27,
+    2.025
+   ],
+   "tris": 44,
+   "dims": [
+    0.54,
+    0.54,
+    1.62
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body",
+   "Arm": "Body"
+  },
+  "body_colour": "#84421D",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegL": "Body",
+  "LegR": "Body",
+  "Tail": "Body",
+  "ArmL": "Body",
+  "ArmR": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 376,
+  "CutBack": 132
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0
+}

@@ -1,0 +1,145 @@
+{
+ "id": "Animal_Jungle_Gorilla",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.29,
+ "tris": 772,
+ "size_studs": {
+  "w": 4.35,
+  "d": 4.06,
+  "h": 5.8
+ },
+ "bbox_min": [
+  -2.175,
+  -2.03,
+  0.0
+ ],
+ "bbox_max": [
+  2.175,
+  2.03,
+  5.8
+ ],
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.58,
+    0.0
+   ],
+   "tris": 260,
+   "dims": [
+    2.61,
+    2.9,
+    3.19
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -0.87,
+    3.48
+   ],
+   "tris": 292,
+   "dims": [
+    2.03,
+    2.03,
+    2.9
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegL",
+   "joint": [
+    0.87,
+    1.305,
+    1.45
+   ],
+   "tris": 36,
+   "dims": [
+    0.87,
+    1.16,
+    1.74
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegR",
+   "joint": [
+    -0.87,
+    1.305,
+    1.45
+   ],
+   "tris": 36,
+   "dims": [
+    0.87,
+    1.16,
+    1.74
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "ArmL",
+   "joint": [
+    1.74,
+    -0.58,
+    3.77
+   ],
+   "tris": 74,
+   "dims": [
+    1.16,
+    1.45,
+    4.35
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "ArmR",
+   "joint": [
+    -1.74,
+    -0.58,
+    3.77
+   ],
+   "tris": 74,
+   "dims": [
+    1.16,
+    1.45,
+    4.35
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body",
+   "Arm": "Body"
+  },
+  "body_colour": "#36364B",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegL": "Body",
+  "LegR": "Body",
+  "ArmL": "Body",
+  "ArmR": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 438,
+  "CutBack": 160
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0
+}

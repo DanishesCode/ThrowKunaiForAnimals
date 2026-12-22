@@ -1,0 +1,113 @@
+{
+ "id": "Animal_Jungle_JadeAnaconda",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.22,
+ "tris": 1316,
+ "size_studs": {
+  "w": 3.08,
+  "d": 3.96,
+  "h": 5.06
+ },
+ "bbox_min": [
+  -1.54,
+  -1.98,
+  0.0
+ ],
+ "bbox_max": [
+  1.54,
+  1.98,
+  5.06
+ ],
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.44,
+    0.0
+   ],
+   "tris": 744,
+   "dims": [
+    3.08,
+    3.08,
+    1.76
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -0.22,
+    3.96
+   ],
+   "tris": 308,
+   "dims": [
+    1.76,
+    2.42,
+    1.54
+   ],
+   "parent": "Neck"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    1.54,
+    1.76
+   ],
+   "tris": 60,
+   "dims": [
+    0.44,
+    0.44,
+    1.32
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Neck",
+   "joint": [
+    0.0,
+    -0.22,
+    1.76
+   ],
+   "tris": 204,
+   "dims": [
+    0.88,
+    0.88,
+    2.42
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "rig": "Snake",
+  "parents": {
+   "Head": "Neck",
+   "Tail": "Body",
+   "Neck": "Body"
+  },
+  "body_colour": "#44CB8C",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Snake",
+ "parents": {
+  "Head": "Neck",
+  "Tail": "Body",
+  "Neck": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 588,
+  "CutBack": 656
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0
+}

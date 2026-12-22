@@ -1,0 +1,157 @@
+{
+ "id": "Animal_Jungle_FeatheredSerpent",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.31,
+ "tris": 1540,
+ "budget": 4000,
+ "size_studs": {
+  "w": 5.27,
+  "d": 4.34,
+  "h": 8.68
+ },
+ "bbox_min": [
+  -2.635,
+  -2.17,
+  0.0
+ ],
+ "bbox_max": [
+  2.635,
+  2.17,
+  8.68
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": "X",
+ "symmetry_error": {
+  "X": 0.0
+ },
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.155,
+    0.0
+   ],
+   "tris": 496,
+   "dims": [
+    4.03,
+    4.03,
+    0.93
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    0.0,
+    5.27
+   ],
+   "tris": 428,
+   "dims": [
+    4.03,
+    3.1,
+    3.72
+   ],
+   "parent": "Neck"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    1.86,
+    0.93
+   ],
+   "tris": 120,
+   "dims": [
+    1.55,
+    0.62,
+    2.48
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "WingL",
+   "joint": [
+    0.775,
+    0.62,
+    3.565
+   ],
+   "tris": 140,
+   "dims": [
+    1.86,
+    0.62,
+    2.48
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "WingR",
+   "joint": [
+    -0.775,
+    0.62,
+    3.565
+   ],
+   "tris": 140,
+   "dims": [
+    1.86,
+    0.62,
+    2.48
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Neck",
+   "joint": [
+    0.0,
+    0.775,
+    0.31
+   ],
+   "tris": 216,
+   "dims": [
+    1.55,
+    2.48,
+    4.96
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "rig": "Snake",
+  "parents": {
+   "Head": "Neck",
+   "Tail": "Body",
+   "Neck": "Body"
+  },
+  "body_colour": "#049B86",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Snake",
+ "parents": {
+  "Head": "Neck",
+  "Tail": "Body",
+  "WingL": "Body",
+  "WingR": "Body",
+  "Neck": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 630,
+  "CutBack": 876
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0,
+ "glb": "Exports/GLB/Animals/Animal_Jungle_FeatheredSerpent.glb",
+ "render": "Exports/Renders/Animals/Animal_Jungle_FeatheredSerpent.png",
+ "compare": "BlenderScripts/_review/Animal_Jungle_FeatheredSerpent_compare.png",
+ "seconds": 11.2
+}

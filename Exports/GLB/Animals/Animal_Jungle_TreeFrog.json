@@ -1,0 +1,144 @@
+{
+ "id": "Animal_Jungle_TreeFrog",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.21,
+ "tris": 612,
+ "size_studs": {
+  "w": 2.73,
+  "d": 2.52,
+  "h": 3.36
+ },
+ "bbox_min": [
+  -1.365,
+  -1.26,
+  0.0
+ ],
+ "bbox_max": [
+  1.365,
+  1.26,
+  3.36
+ ],
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.21,
+    0.0
+   ],
+   "tris": 200,
+   "dims": [
+    1.47,
+    1.89,
+    1.68
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    0.0,
+    1.89
+   ],
+   "tris": 220,
+   "dims": [
+    2.31,
+    1.68,
+    1.68
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFL",
+   "joint": [
+    0.42,
+    -0.63,
+    1.26
+   ],
+   "tris": 32,
+   "dims": [
+    0.63,
+    0.63,
+    1.26
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFR",
+   "joint": [
+    -0.42,
+    -0.63,
+    1.26
+   ],
+   "tris": 32,
+   "dims": [
+    0.63,
+    0.63,
+    1.26
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBL",
+   "joint": [
+    0.945,
+    0.63,
+    0.84
+   ],
+   "tris": 64,
+   "dims": [
+    0.84,
+    1.68,
+    1.47
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBR",
+   "joint": [
+    -0.945,
+    0.63,
+    0.84
+   ],
+   "tris": 64,
+   "dims": [
+    0.84,
+    1.68,
+    1.47
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body"
+  },
+  "body_colour": "#5CCD11",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegFL": "Body",
+  "LegFR": "Body",
+  "LegBL": "Body",
+  "LegBR": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 348,
+  "CutBack": 168
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0
+}
