@@ -1,0 +1,58 @@
+[
+ {
+  "name": "speedline",
+  "type": "Image",
+  "file": "Exports/Images/VFX/speedline.png",
+  "usedBy": "ReplicatedStorage.VFX.Textures",
+  "owner": "SA-5",
+  "id": "rbxassetid://0"
+ },
+ {
+  "name": "sunburst_ray",
+  "type": "Image",
+  "file": "Exports/Images/VFX/sunburst_ray.png",
+  "usedBy": "ReplicatedStorage.VFX.Textures",
+  "owner": "SA-5",
+  "id": "rbxassetid://0"
+ },
+ {
+  "name": "slash_ribbon",
+  "type": "Image",
+  "file": "Exports/Images/VFX/slash_ribbon.png",
+  "usedBy": "ReplicatedStorage.VFX.Textures",
+  "owner": "SA-5",
+  "id": "rbxassetid://0"
+ },
+ {
+  "name": "star_glint",
+  "type": "Image",
+  "file": "Exports/Images/VFX/star_glint.png",
+  "usedBy": "ReplicatedStorage.VFX.Textures",
+  "owner": "SA-5",
+  "id": "rbxassetid://0"
+ },
+ {
+  "name": "smoke_puff",
+  "type": "Image",
+  "file": "Exports/Images/VFX/smoke_puff.png",
+  "usedBy": "ReplicatedStorage.VFX.Textures",
+  "owner": "SA-5",
+  "id": "rbxassetid://0"
+ },
+ {
+  "name": "spark",
+  "type": "Image",
+  "file": "Exports/Images/VFX/spark.png",
+  "usedBy": "ReplicatedStorage.VFX.Textures",
+  "owner": "SA-5",
+  "id": "rbxassetid://0"
+ },
+ {
+  "name": "snowflake",
+  "type": "Image",
+  "file": "Exports/Images/VFX/snowflake.png",
+  "usedBy": "ReplicatedStorage.VFX.Textures",
+  "owner": "SA-5",
+  "id": "rbxassetid://0"
+ }
+]

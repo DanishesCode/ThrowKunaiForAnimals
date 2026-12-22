@@ -1,0 +1,33 @@
+{
+  "id": "Animal_Savanna_Hippo",
+  "category": "Animals",
+  "size_studs": {
+    "w": 3.8,
+    "d": 3.95,
+    "h": 4.8
+  },
+  "voxel_studs": 0.29,
+  "palette": [
+    "#89739D",
+    "#5D4D72",
+    "#F293C3",
+    "#F7EAD1",
+    "#55A51D",
+    "#261E2F"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "Very round purple body on 4 short legs",
+    "Huge pink muzzle, wider than the head, mouth open in a smile: dark red inside, 2 cream square lower teeth",
+    "2 raised square nostrils on top of the muzzle",
+    "Black square eyes high on the head with a white glint, small ears, pink inside",
+    "Green lily pad on the head with one pink flower",
+    "Tail is a small 1 x 2 stub",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png",
+    "AnimalReferences/13_Animal_Index_Savanna_Full_8_Icons.png",
+    "AnimalReferences/03_Animal_Pink_Elephant_Big_Reveal.png"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "Hub_ExclusivePedestal_Kunai",
+  "category": "Hub",
+  "size_studs": {
+    "w": 5.55,
+    "d": 4.3,
+    "h": 9.0
+  },
+  "voxel_studs": 0.43,
+  "palette": [
+    "#3D3B4D",
+    "#525465",
+    "#FCBD04",
+    "#DD9403",
+    "#7FFBFA",
+    "#322B3A"
+  ],
+  "features": [
+    "Square 3-tier plinth: near-black foot, dark blue-grey body, smaller top tier",
+    "4 gold corner posts on the foot and thin gold trim on every tier",
+    "Glowing cyan line round all 4 sides of the body, 1 block high, straight",
+    "Tall upright gold ring standing on 2 short gold feet, with 4 plain bronze cubes 2 x 2 x 2 blocks at the top, bottom, left and right (never plus or cross shapes)",
+    "The ring is empty: the spinning exclusive kunai floats in its centre",
+    "Ring is only 1 to 2 blocks deep"
+  ],
+  "references": [
+    "MapReferences/ThrowAxe_02_Hub_WeaponShop_WeatherBoard_ExclusivePedestal.png",
+    "MapReferences/Snipe_04_Hub_FrostMachine_Portal_And_TrainingRange.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

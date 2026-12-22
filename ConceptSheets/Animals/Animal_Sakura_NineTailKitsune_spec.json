@@ -1,0 +1,29 @@
+{
+  "id": "Animal_Sakura_NineTailKitsune",
+  "category": "Animals",
+  "size_studs": {
+    "w": 5.75,
+    "d": 6.05,
+    "h": 7.0
+  },
+  "voxel_studs": 0.27,
+  "palette": [
+    "#FDEBDA",
+    "#FB6A2C",
+    "#DB2C26",
+    "#FDBC1D",
+    "#9CE6FA"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail1, Tail2, Tail3, Tail4, Tail5, Tail6, Tail7, Tail8, Tail9",
+    "Slim cream fox, orange-red paws and ear tips",
+    "2 red stripe marks on each cheek, glowing gold square eyes with a white glint: Neon-ready, brown nose, open smile",
+    "Red and gold beaded rope round the neck, round light blue gem in front",
+    "Exactly 9 tails in a half-circle fan behind the body: 1 in the middle, 4 on each side, the lowest pair almost level",
+    "Every tail is 2 to 3 blocks thick with an orange-red tip; Tail1 is the middle one, Tail2 to Tail5 left from top to bottom, Tail6 to Tail9 right",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

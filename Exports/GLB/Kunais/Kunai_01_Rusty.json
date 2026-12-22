@@ -1,0 +1,88 @@
+{
+ "id": "Kunai_01_Rusty",
+ "category": "Kunais",
+ "class": "kunai",
+ "voxel_studs": 0.105,
+ "tris": 748,
+ "size_studs": {
+  "w": 1.155,
+  "d": 3.675,
+  "h": 0.525
+ },
+ "bbox_min": [
+  -0.577,
+  0.0,
+  -0.105
+ ],
+ "bbox_max": [
+  0.577,
+  3.675,
+  0.42
+ ],
+ "parts": [
+  {
+   "name": "Blade",
+   "joint": [
+    0.0,
+    1.26,
+    0.1575
+   ],
+   "tris": 356,
+   "dims": [
+    1.155,
+    1.68,
+    0.105
+   ]
+  },
+  {
+   "name": "Collar",
+   "joint": [
+    0.0,
+    1.26,
+    0.1575
+   ],
+   "tris": 132,
+   "dims": [
+    0.945,
+    0.315,
+    0.525
+   ]
+  },
+  {
+   "name": "Handle",
+   "joint": [
+    0.0,
+    1.26,
+    0.1575
+   ],
+   "tris": 168,
+   "dims": [
+    0.945,
+    1.05,
+    0.525
+   ]
+  },
+  {
+   "name": "Ring",
+   "joint": [
+    0.0,
+    1.26,
+    0.1575
+   ],
+   "tris": 92,
+   "dims": [
+    0.735,
+    0.735,
+    0.315
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "grip_centre": "origin",
+  "blade_axis": "+Y in Blender",
+  "length_studs": 3.675
+ },
+ "uv": "voxel",
+ "tints": {}
+}

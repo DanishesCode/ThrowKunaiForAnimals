@@ -1,0 +1,29 @@
+{
+  "id": "Hub_ExclusivePedestal_Egg",
+  "category": "Hub",
+  "size_studs": {
+    "w": 7.25,
+    "d": 6.05,
+    "h": 8.0
+  },
+  "voxel_studs": 0.4,
+  "palette": [
+    "#6A4D9C",
+    "#7454AC",
+    "#FBBB0D",
+    "#FB8CF4",
+    "#4E3567"
+  ],
+  "features": [
+    "Octagon base in 2 tiers, dark purple below and lighter purple above, with gold trim at every edge",
+    "Glowing pink stepped line round the lower tier",
+    "Round gold cushion cup in the middle of the top: empty, the egg model sits in it",
+    "4 thick gold claws at the corners of the top tier, stepped, leaning inward like a nest",
+    "Follow the 3/4 view for the claws: the RIGHT view only shows one of them. Build 4 identical claws, 90 degrees apart"
+  ],
+  "references": [
+    "MapReferences/ThrowAxe_02_Hub_WeaponShop_WeatherBoard_ExclusivePedestal.png",
+    "MapReferences/Snipe_04_Hub_FrostMachine_Portal_And_TrainingRange.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

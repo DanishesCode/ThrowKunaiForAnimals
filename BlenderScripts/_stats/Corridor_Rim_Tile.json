@@ -1,0 +1,74 @@
+{
+ "id": "Corridor_Rim_Tile",
+ "category": "Corridor",
+ "class": "tile",
+ "voxel_studs": 1.0,
+ "tris": 1516,
+ "budget": 2000,
+ "size_studs": {
+  "w": 34.0,
+  "d": 30.0,
+  "h": 4.0
+ },
+ "bbox_min": [
+  -17.0,
+  -15.0,
+  -4.0
+ ],
+ "bbox_max": [
+  17.0,
+  15.0,
+  0.0
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": "X",
+ "symmetry_error": {
+  "X": 0.0
+ },
+ "parts": [
+  {
+   "name": "Grass",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 948,
+   "dims": [
+    34.0,
+    30.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Dirt",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 568,
+   "dims": [
+    34.0,
+    30.0,
+    3.0
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "origin": "top centre",
+  "use": "centre X = +-68, top Y = 0, 4 per biome side"
+ },
+ "uv": "stud",
+ "tints": {
+  "Grass": "#5CC61E",
+  "Dirt": "#854D33"
+ },
+ "glb": "Exports/GLB/Corridor/Corridor_Rim_Tile.glb",
+ "render": "Exports/Renders/Corridor/Corridor_Rim_Tile.png",
+ "compare": "BlenderScripts/_review/Corridor_Rim_Tile_compare.png",
+ "seconds": 5.4
+}

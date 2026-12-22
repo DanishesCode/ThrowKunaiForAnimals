@@ -1,0 +1,29 @@
+{
+  "id": "Prop_Jungle_PalmTree",
+  "category": "Props",
+  "size_studs": {
+    "w": 9.9,
+    "d": 7.85,
+    "h": 15.0
+  },
+  "voxel_studs": 0.65,
+  "palette": [
+    "#3AB54D",
+    "#1B8535",
+    "#8CEF6B",
+    "#BB7734",
+    "#7A491D",
+    "#3B2311"
+  ],
+  "features": [
+    "Trunk of tan and brown bands, 2 blocks high each, 2 blocks wide, that shifts sideways by 1 block two thirds of the way up",
+    "Stepped root foot, plus-shaped",
+    "Crown of 8 wide stepped fronds that bend down, dark green in the middle, lime tips",
+    "3 dark brown square coconuts under the crown"
+  ],
+  "references": [
+    "MapReferences/Snipe_13_Biome_Jungle_TealGrid_Palms.png",
+    "MapReferences/ThrowAxe_06_Corridor_WallArches_BiomeStrips.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

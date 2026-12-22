@@ -1,0 +1,32 @@
+{
+  "id": "Hub_NPC_MasterYeti",
+  "category": "Hub",
+  "size_studs": {
+    "w": 7.6,
+    "d": 3.95,
+    "h": 10.0
+  },
+  "voxel_studs": 0.35,
+  "palette": [
+    "#DDE9FB",
+    "#3C5EAC",
+    "#FDC225",
+    "#232336",
+    "#43DAF5"
+  ],
+  "features": [
+    "Parts: Body, Head, ArmL, ArmR, LegL, LegR",
+    "Very wide white shaggy body in stepped layers, pale blue in the shaded steps, 4 to 5 layers from the head to the wrists",
+    "Blue square face set into the fur: thick white V brows, cyan square eyes, wide jaw that sticks out 2 blocks, 2 white upward fangs",
+    "2 short ice-blue horns, stepped, one on each side of the head top",
+    "Big blue fists 4 x 4 x 4 blocks, blue flat feet",
+    "Near-black blacksmith apron: straps over the shoulders, wide belt with a hollow gold square buckle, short skirt; blue chest above it",
+    "About twice the height of a player: scale so H is 10 studs",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "MapReferences/Snipe_02_Hub_NPCs_Yeti_And_BountyHunter.png",
+    "MapReferences/Snipe_04_Hub_FrostMachine_Portal_And_TrainingRange.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "Animal_Swamp_SnappingTurtle",
+  "category": "Animals",
+  "size_studs": {
+    "w": 3.45,
+    "d": 4.95,
+    "h": 4.4
+  },
+  "voxel_studs": 0.24,
+  "palette": [
+    "#577624",
+    "#744422",
+    "#DCA952",
+    "#EE651C",
+    "#1C1F23"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "High domed brown shell in 6 steps, 3 rows of tan square knobs 2 x 2",
+    "Green moss patches on the shell with short drips",
+    "2 tiny orange mushrooms with cream stems on top of the shell",
+    "Big green head low at the front, stern brow, tan hooked beak, black eyes with a white glint",
+    "4 thick green legs, 3 cream claws each",
+    "Thick green tail in steps, a few small ridges",
+    "Left and right sides mirror each other apart from the moss and mushrooms"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

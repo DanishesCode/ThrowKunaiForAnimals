@@ -1,0 +1,28 @@
+{
+  "id": "Hub_PlotSign_Expand",
+  "category": "Hub",
+  "size_studs": {
+    "w": 6.8,
+    "d": 1.45,
+    "h": 9.0
+  },
+  "voxel_studs": 0.5,
+  "palette": [
+    "#B5764C",
+    "#7B401D",
+    "#E3942A",
+    "#AD6226",
+    "#82D344"
+  ],
+  "features": [
+    "Parts: Sign, Panel",
+    "2 square posts, dark wood frame 1 block wide, blank golden panel 5 x 3 studs for a SurfaceGui (keep the panel free of studs so text reads)",
+    "Stepped roof strip on top, 3 steps per side",
+    "Green plus emblem, 1 block thick arms, centred on top",
+    "Front and back look the same"
+  ],
+  "references": [
+    "MapReferences/Snipe_01_Hub_Spawn_Plots_And_FirstGoal.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

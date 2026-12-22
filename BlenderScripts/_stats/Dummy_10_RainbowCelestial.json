@@ -1,0 +1,107 @@
+{
+ "id": "Dummy_10_RainbowCelestial",
+ "category": "Dummies",
+ "class": "dummy",
+ "voxel_studs": 0.31,
+ "tris": 1180,
+ "budget": 3000,
+ "size_studs": {
+  "w": 4.65,
+  "d": 2.48,
+  "h": 9.92
+ },
+ "bbox_min": [
+  -2.325,
+  -1.24,
+  0.0
+ ],
+ "bbox_max": [
+  2.325,
+  1.24,
+  9.92
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": "X",
+ "symmetry_error": {
+  "X": 0.0
+ },
+ "parts": [
+  {
+   "name": "Base",
+   "joint": [
+    0.0,
+    0.155,
+    0.0
+   ],
+   "tris": 220,
+   "dims": [
+    4.03,
+    2.17,
+    1.24
+   ]
+  },
+  {
+   "name": "Post",
+   "joint": [
+    0.0,
+    0.155,
+    0.93
+   ],
+   "tris": 28,
+   "dims": [
+    0.93,
+    0.93,
+    1.86
+   ]
+  },
+  {
+   "name": "Torso",
+   "joint": [
+    0.0,
+    0.155,
+    2.48
+   ],
+   "tris": 420,
+   "dims": [
+    4.65,
+    2.48,
+    4.34
+   ]
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    0.155,
+    6.2
+   ],
+   "tris": 512,
+   "dims": [
+    4.03,
+    1.55,
+    3.72
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "target": {
+   "centre": [
+    0,
+    -1.24,
+    4.495
+   ],
+   "size": 2.17
+  },
+  "front": "-Y",
+  "joints": "Post on Base, Torso on Post (wobble pivot), Head on Torso"
+ },
+ "uv": "voxel",
+ "tints": {},
+ "glb": "Exports/GLB/Dummies/Dummy_10_RainbowCelestial.glb",
+ "render": "Exports/Renders/Dummies/Dummy_10_RainbowCelestial.png",
+ "compare": "BlenderScripts/_review/Dummy_10_RainbowCelestial_compare.png",
+ "seconds": 6.8
+}

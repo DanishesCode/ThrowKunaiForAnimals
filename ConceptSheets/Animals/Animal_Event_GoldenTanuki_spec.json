@@ -1,0 +1,31 @@
+{
+  "id": "Animal_Event_GoldenTanuki",
+  "category": "Animals",
+  "size_studs": {
+    "w": 3.7,
+    "d": 3.7,
+    "h": 5.6
+  },
+  "voxel_studs": 0.25,
+  "palette": [
+    "#FDB20D",
+    "#D48504",
+    "#FDE5A3",
+    "#8B4B12",
+    "#C41B16",
+    "#1B9E37"
+  ],
+  "features": [
+    "Parts: Body, Head, ArmL, ArmR, LegL, LegR, Tail",
+    "Round golden body on 2 short legs, big pale gold belly",
+    "Brown patches round black eyes with a white glint, cream muzzle, black nose, wide open smile",
+    "Round ears, cream inside, green leaf on top of the head",
+    "Red cord round the neck with a big plain gold coin",
+    "2 short arms, darker gold hands and feet",
+    "Very thick upright tail with bands of gold and brown",
+    "Left and right sides mirror each other apart from the leaf"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

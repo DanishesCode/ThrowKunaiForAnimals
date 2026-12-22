@@ -1,0 +1,80 @@
+{
+ "id": "Corridor_Edge_Hill",
+ "category": "Corridor",
+ "class": "wall",
+ "voxel_studs": 1.0,
+ "tris": 152,
+ "budget": 2000,
+ "size_studs": {
+  "w": 30.0,
+  "d": 10.0,
+  "h": 9.0
+ },
+ "bbox_min": [
+  -15.0,
+  -5.0,
+  0.0
+ ],
+ "bbox_max": [
+  15.0,
+  5.0,
+  9.0
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": "X",
+ "symmetry_error": {
+  "X": 0.0
+ },
+ "parts": [
+  {
+   "name": "Wall",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 36,
+   "dims": [
+    30.0,
+    7.0,
+    4.0
+   ]
+  },
+  {
+   "name": "Grass",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 116,
+   "dims": [
+    30.0,
+    10.0,
+    9.0
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "tinted parts: Wall, Grass (stored light)",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y (the low step)",
+  "size": [
+   30,
+   10,
+   9
+  ],
+  "use": "outer rim edge: X = +/-90, yaw 90 on the right and 270 on the left, every 30 studs"
+ },
+ "uv": "stud",
+ "tints": {
+  "Wall": "#854D33",
+  "Grass": "#5CC61E"
+ },
+ "glb": "Exports/GLB/Corridor/Corridor_Edge_Hill.glb",
+ "render": "Exports/Renders/Corridor/Corridor_Edge_Hill.png",
+ "compare": "BlenderScripts/_review/Corridor_Edge_Hill_compare.png",
+ "seconds": 5.0
+}

@@ -1,0 +1,33 @@
+{
+  "id": "Animal_Spooky_GhostPirateParrot",
+  "category": "Animals",
+  "size_studs": {
+    "w": 2.75,
+    "d": 2.7,
+    "h": 5.6
+  },
+  "voxel_studs": 0.24,
+  "palette": [
+    "#6BF4BB",
+    "#1B957C",
+    "#D3FBEB",
+    "#292C53",
+    "#FCC423",
+    "#DB2E2B"
+  ],
+  "features": [
+    "Parts: Body, Head, WingL, WingR, LegL, LegR, Tail",
+    "Upright mint green parrot, pale mint chest",
+    "Big hooked golden beak, open smile, red inside",
+    "Black eye patch with a strap over one eye, one big glowing white square eye: Neon-ready",
+    "Dark navy pirate hat with gold edges, round gold button in front, red feather that leans to one side",
+    "Red sash round the belly with one hanging end",
+    "2 folded darker green wings in feather steps",
+    "Short golden legs with toes",
+    "Long tail of 3 stepped feathers down to the ground, pale mint in the middle",
+    "Left and right sides mirror each other apart from the patch, feather and sash end"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

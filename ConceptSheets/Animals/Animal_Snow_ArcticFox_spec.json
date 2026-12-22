@@ -1,0 +1,30 @@
+{
+  "id": "Animal_Snow_ArcticFox",
+  "category": "Animals",
+  "size_studs": {
+    "w": 2.55,
+    "d": 3.75,
+    "h": 4.2
+  },
+  "voxel_studs": 0.22,
+  "palette": [
+    "#EAF1FC",
+    "#7CA1D5",
+    "#5CCAFB",
+    "#373B55",
+    "#FAA2BC"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "Puffy white body with pale blue shade blocks",
+    "Black square eyes with a white glint, black nose, small pink tongue",
+    "Upright ears, pink inside",
+    "Light blue collar 1 block high, round silver bell 3 x 3 on the chest",
+    "4 short legs with grey-blue paws",
+    "Huge tail as thick as the body rises behind, blue tip",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

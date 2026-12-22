@@ -1,0 +1,28 @@
+{
+  "id": "Animal_Alien_AstroSlime",
+  "category": "Animals",
+  "size_studs": {
+    "w": 4.4,
+    "d": 4.4,
+    "h": 5.5
+  },
+  "voxel_studs": 0.23,
+  "palette": [
+    "#05DAC4",
+    "#02B2A3",
+    "#FD6BC4",
+    "#734DE5",
+    "#F5F3F3"
+  ],
+  "features": [
+    "Parts: Body, Planet",
+    "No legs. Turquoise jelly blob in steps, wide at the bottom, pink band round the foot",
+    "Single violet and pink squares spread over all sides, 1 block deep",
+    "2 black square eyes with a white glint, open smile with a pink tongue",
+    "Small violet planet with a flat pink ring on a short stalk on top: separate part Planet, can turn slowly",
+    "No tail"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

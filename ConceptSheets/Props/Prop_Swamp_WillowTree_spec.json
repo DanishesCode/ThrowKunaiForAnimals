@@ -1,0 +1,25 @@
+{
+  "id": "Prop_Swamp_WillowTree",
+  "category": "Props",
+  "size_studs": {
+    "w": 12.0,
+    "d": 12.0,
+    "h": 13.0
+  },
+  "voxel_studs": 0.8,
+  "palette": [
+    "#72922E",
+    "#435D1B",
+    "#BBD64D",
+    "#734B2D",
+    "#4B3222"
+  ],
+  "features": [
+    "Crooked dark brown trunk in steps, 2 to 3 blocks thick, 3 stepped roots",
+    "Flat square canopy in 3 layers, olive, dark olive, light green on top",
+    "Hanging leaf strands 1 block wide on all 4 sides, 3 to 7 blocks long, lighter green, about 1 block apart"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "Kunai_03_IronShinobi",
+  "category": "Kunais",
+  "size_studs": {
+    "w": 1.15,
+    "d": 0.35,
+    "h": 4.0
+  },
+  "voxel_studs": 0.105,
+  "palette": [
+    "#CCDAE7",
+    "#8191A3",
+    "#4A5363",
+    "#D53B33",
+    "#932022",
+    "#39343F"
+  ],
+  "features": [
+    "Parts: Blade, Collar, Handle, Ring; origin at the grip centre, blade points up in the sheet",
+    "Leaf-shaped blade, 11 blocks across at the widest point and about 20 high, narrowing in steps to a 1-block tip",
+    "Dark centre ridge 1.5 blocks wide the full length of the blade, raised 1 block on both faces",
+    "Light steel border 1 block wide around the whole blade edge, mid-grey steel inside it",
+    "Dark steel collar 5 blocks wide and 1.5 high",
+    "Red cloth handle 4 blocks wide with darker red diagonal stepped bands",
+    "Dark ring 8 wide x 8 high with a 4 x 4 open hole, bottom bar wrapped in red",
+    "Blade is 3 blocks thick, handle 2 to 3, so the side view is thin",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png",
+    "AnimationAndImpactReferences/10_Flight_Spinning_Weapon_3DDice_Tumble.png"
+  ]
+}

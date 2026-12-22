@@ -1,0 +1,30 @@
+{
+  "id": "Animal_Event_GlitchAxolotl",
+  "category": "Animals",
+  "size_studs": {
+    "w": 3.65,
+    "d": 4.35,
+    "h": 3.8
+  },
+  "voxel_studs": 0.23,
+  "palette": [
+    "#FC84C9",
+    "#BC2A7C",
+    "#2BF5EB",
+    "#862BCC",
+    "#F5F5F5",
+    "#19121C"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "Pink axolotl, darker pink underneath and on the feet",
+    "Wide square head with a big smile, black square eyes with a white glint block",
+    "3 cyan gill stalks with cube ends on each side of the head",
+    "Glitch look: short white, violet and cyan strips 1 block high, a few rows shifted by 1 block",
+    "4 short legs",
+    "Flat tail with a tall cyan fin on top that breaks up into 4 loose cubes at the end: keep the cubes touching at the corners or on one thin block"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

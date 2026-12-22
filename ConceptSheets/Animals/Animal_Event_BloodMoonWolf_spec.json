@@ -1,0 +1,31 @@
+{
+  "id": "Animal_Event_BloodMoonWolf",
+  "category": "Animals",
+  "size_studs": {
+    "w": 2.75,
+    "d": 5.35,
+    "h": 5.8
+  },
+  "voxel_studs": 0.25,
+  "palette": [
+    "#74192E",
+    "#AC3D4F",
+    "#FE655A",
+    "#FBCCB4",
+    "#261523",
+    "#FCBB32"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "Wine-red body, rose neck ruff, cream-pink muzzle and chest, black nose, mouth closed",
+    "Glowing coral square eyes with a white glint: Neon-ready",
+    "Round coral full-moon disc on each side of the body, 5 blocks wide: Neon-ready",
+    "One coral zigzag line on each leg, dark paws",
+    "Gold collar with a round coral gem",
+    "Bushy tail curves up behind, coral tip",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "Animal_Ocean_Orca",
+  "category": "Animals",
+  "size_studs": {
+    "w": 4.85,
+    "d": 5.4,
+    "h": 5.2
+  },
+  "voxel_studs": 0.24,
+  "palette": [
+    "#242B46",
+    "#5B6286",
+    "#EEEEF1",
+    "#4CC2EC",
+    "#FBC33C",
+    "#131214"
+  ],
+  "features": [
+    "Parts: Body, Head, FinL, FinR, Tail",
+    "Round dark navy body, white belly and chin",
+    "White square patch behind each eye, grey saddle on the back",
+    "Light blue stepped wave stripe on each side",
+    "Open smile with a pink tongue, black square eyes with a white glint block",
+    "Very tall top fin, 2 to 3 blocks thick",
+    "Small gold crown with 3 points",
+    "Wide paddle fin on each side",
+    "Tail bends up, flat 2-part fin",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

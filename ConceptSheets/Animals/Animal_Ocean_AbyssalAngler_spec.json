@@ -1,0 +1,31 @@
+{
+  "id": "Animal_Ocean_AbyssalAngler",
+  "category": "Animals",
+  "size_studs": {
+    "w": 5.25,
+    "d": 5.15,
+    "h": 5.4
+  },
+  "voxel_studs": 0.24,
+  "palette": [
+    "#2D326C",
+    "#696CC5",
+    "#FEE443",
+    "#64F8F5",
+    "#F9F5F5"
+  ],
+  "features": [
+    "Parts: Body, Head, FinL, FinR, Tail, Lure",
+    "Round dark indigo body",
+    "Huge open mouth with a lighter blue rim, 4 square white teeth above and 3 below: goofy, not scary",
+    "Black eyes with a white glint",
+    "Dark rod from the forehead bends forward and holds a glowing yellow lantern cube, 4 blocks wide, in front of the face: part Lure, Neon-ready",
+    "5 glowing cyan squares on each side and 3 down the back",
+    "Small light indigo side fins and a top fin",
+    "Tail fin in steps with cyan tips",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "Animal_Sakura_ShibaInu",
+  "category": "Animals",
+  "size_studs": {
+    "w": 2.45,
+    "d": 3.65,
+    "h": 4.6
+  },
+  "voxel_studs": 0.23,
+  "palette": [
+    "#F29234",
+    "#D47423",
+    "#FBE9D2",
+    "#FE95BC",
+    "#C52420",
+    "#2A222A"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "Golden orange body, cream belly, chest, cheeks and paws",
+    "Black square eyes with a white glint, cream eyebrow squares, black nose, open smile with a pink tongue",
+    "Upright ears, cream inside",
+    "Red collar with a round gold bell",
+    "Pink 5-petal blossom with a yellow middle beside the ear on his left side",
+    "Tail curled up over the back in a flat square spiral, orange and cream",
+    "Left and right sides mirror each other apart from the blossom"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

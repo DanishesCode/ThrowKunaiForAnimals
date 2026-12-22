@@ -1,0 +1,99 @@
+{
+ "id": "Kunai_06_ViperVenom",
+ "category": "Kunais",
+ "class": "kunai",
+ "voxel_studs": 0.12,
+ "tris": 768,
+ "budget": 2500,
+ "size_studs": {
+  "w": 1.32,
+  "d": 4.08,
+  "h": 0.6
+ },
+ "bbox_min": [
+  -0.66,
+  0.0,
+  -0.12
+ ],
+ "bbox_max": [
+  0.66,
+  4.08,
+  0.48
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": null,
+ "symmetry_error": null,
+ "parts": [
+  {
+   "name": "Prongs",
+   "joint": [
+    0.0,
+    1.26,
+    0.18
+   ],
+   "tris": 320,
+   "dims": [
+    1.32,
+    1.56,
+    0.6
+   ]
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    1.26,
+    0.18
+   ],
+   "tris": 148,
+   "dims": [
+    0.84,
+    0.72,
+    0.48
+   ]
+  },
+  {
+   "name": "Handle",
+   "joint": [
+    0.0,
+    1.26,
+    0.18
+   ],
+   "tris": 172,
+   "dims": [
+    0.6,
+    1.08,
+    0.6
+   ]
+  },
+  {
+   "name": "Ring",
+   "joint": [
+    0.0,
+    1.26,
+    0.18
+   ],
+   "tris": 128,
+   "dims": [
+    0.84,
+    0.72,
+    0.36
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "grip_centre": "origin",
+  "blade_axis": "+Y in Blender",
+  "front": "+Z in Blender",
+  "length_studs": 4.08
+ },
+ "uv": "voxel",
+ "tints": {},
+ "glb": "Exports/GLB/Kunais/Kunai_06_ViperVenom.glb",
+ "render": "Exports/Renders/Kunais/Kunai_06_ViperVenom.png",
+ "compare": "BlenderScripts/_review/Kunai_06_ViperVenom_compare.png",
+ "seconds": 10.5
+}

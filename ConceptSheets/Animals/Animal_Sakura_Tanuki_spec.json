@@ -1,0 +1,30 @@
+{
+  "id": "Animal_Sakura_Tanuki",
+  "category": "Animals",
+  "size_studs": {
+    "w": 3.55,
+    "d": 3.25,
+    "h": 5.2
+  },
+  "voxel_studs": 0.24,
+  "palette": [
+    "#A26338",
+    "#F3D6AA",
+    "#412A26",
+    "#4BA32F",
+    "#F5C355"
+  ],
+  "features": [
+    "Parts: Body, Head, ArmL, ArmR, LegL, LegR, Tail",
+    "Round brown body, big cream belly",
+    "Dark patches round black eyes with a white glint, cream muzzle, black nose, open smile",
+    "Wide straw hat with a stepped brim, ears stick out through it, green leaf on the front",
+    "Blue shoulder strap and a small blue bag on the belly",
+    "Short arms with dark hands, 2 short dark legs",
+    "Thick tail 6 blocks wide, brown with 3 dark bands: it covers the middle of the BACK view",
+    "Left and right sides mirror each other apart from the strap and bag"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "Animal_Volcano_MagmaDragon",
+  "category": "Animals",
+  "size_studs": {
+    "w": 7.2,
+    "d": 9.45,
+    "h": 8.5
+  },
+  "voxel_studs": 0.26,
+  "palette": [
+    "#BB2B1C",
+    "#8D160C",
+    "#FD8404",
+    "#FEDE5C",
+    "#422C3C",
+    "#FCDB9B"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail, WingL, WingR",
+    "Crimson body, yellow and orange belly plates",
+    "Dark rock plates down the neck, back and tail with yellow glow between them",
+    "Square snout, glowing yellow square eyes, 2 big dark horns that curve out and up",
+    "2 wings with dark frames and orange panels, up and outward",
+    "4 strong legs, 3 dark claws each",
+    "Long tail curves down and up, flame at the end: build it as a drop shape",
+    "Glowing parts are Neon-ready",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/04_Animal_Feathered_Serpent_Legendary_Reveal.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

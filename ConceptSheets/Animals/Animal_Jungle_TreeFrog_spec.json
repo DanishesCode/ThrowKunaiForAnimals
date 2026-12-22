@@ -1,0 +1,33 @@
+{
+  "id": "Animal_Jungle_TreeFrog",
+  "category": "Animals",
+  "size_studs": {
+    "w": 2.75,
+    "d": 2.55,
+    "h": 3.0
+  },
+  "voxel_studs": 0.21,
+  "palette": [
+    "#5CCD11",
+    "#3D9F0B",
+    "#F6E684",
+    "#F2540C",
+    "#1364CC",
+    "#1A1A1C"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR",
+    "Sits low: wide green body leaning up, big folded back legs in a darker green",
+    "Pale yellow chin and belly, blue stripes down the flanks",
+    "Very wide flat head, open smiling mouth, dark inside with a short orange-red tongue",
+    "2 huge red-orange cube eyes on top of the head, black square pupils with a white glint",
+    "2 thin straight front legs",
+    "Orange-red feet with 3 round toe blocks each",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png",
+    "MapReferences/Snipe_13_Biome_Jungle_TealGrid_Palms.png",
+    "AnimalReferences/04_Animal_Feathered_Serpent_Legendary_Reveal.png"
+  ]
+}

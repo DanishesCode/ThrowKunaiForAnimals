@@ -1,0 +1,33 @@
+{
+  "id": "Animal_Jungle_Monkey",
+  "category": "Animals",
+  "size_studs": {
+    "w": 2.7,
+    "d": 1.95,
+    "h": 4.8
+  },
+  "voxel_studs": 0.27,
+  "palette": [
+    "#84421D",
+    "#FABD76",
+    "#FDCB05",
+    "#4B9D0C",
+    "#241E28"
+  ],
+  "features": [
+    "Parts: Body, Head, ArmL, ArmR, LegL, LegR, Tail",
+    "Stands upright on 2 legs with long arms that hang to the knees",
+    "Large round brown head with a tan heart-shaped face, wide grin with one row of white teeth, small dark nose",
+    "Black square eyes with a white glint block",
+    "Big round ears that stick out sideways, tan inside",
+    "Tan belly panel, tan hands and feet",
+    "Crown of 3 green leaf tufts on a yellow band",
+    "Tail comes from the lower back and curls up in a square spiral",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png",
+    "MapReferences/Snipe_13_Biome_Jungle_TealGrid_Palms.png",
+    "AnimalReferences/04_Animal_Feathered_Serpent_Legendary_Reveal.png"
+  ]
+}

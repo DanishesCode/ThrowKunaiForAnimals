@@ -1,0 +1,27 @@
+{
+  "id": "Prop_Volcano_LavaGeyser",
+  "category": "Props",
+  "size_studs": {
+    "w": 6.0,
+    "d": 6.0,
+    "h": 8.0
+  },
+  "voxel_studs": 0.4,
+  "palette": [
+    "#3C2C3C",
+    "#533C4E",
+    "#FC6414",
+    "#FDB324",
+    "#FEF2AB"
+  ],
+  "features": [
+    "Parts: Rock, Lava",
+    "Dark volcanic cone in 5 uneven steps, 2 purple-greys, open at the top",
+    "Orange lava cracks 1 block wide run down every side",
+    "5 to 7 square lava jets in the crater, the middle one tallest, shorter ones all round",
+    "Jets fade from orange at the bottom to pale yellow at the tips: Neon-ready, separate part Lava, so it can pulse"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

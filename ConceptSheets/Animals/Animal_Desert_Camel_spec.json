@@ -1,0 +1,33 @@
+{
+  "id": "Animal_Desert_Camel",
+  "category": "Animals",
+  "size_studs": {
+    "w": 2.7,
+    "d": 5.4,
+    "h": 7.0
+  },
+  "voxel_studs": 0.35,
+  "palette": [
+    "#DBAE73",
+    "#DE8D3B",
+    "#F8D39A",
+    "#D42928",
+    "#FEC11B",
+    "#28262A"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "Tan body with one tall stepped hump",
+    "Upright neck, cream muzzle that sticks out 3 blocks, thin brown smile line",
+    "Black square eyes with a white glint block",
+    "Small square ears, cream inside, dark brown hair tuft 2 blocks high",
+    "Red blanket with a gold border 1 block wide over the hump, 3 gold tassels on each side",
+    "4 long legs with a cream band above the foot and wide cream feet",
+    "Thin tail with a dark brown tuft",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png",
+    "AnimalReferences/06_Animal_Plot_Collection_Giraffe_Bull_Elephant_Rhino.png"
+  ]
+}

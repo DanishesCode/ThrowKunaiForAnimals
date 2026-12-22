@@ -1,0 +1,135 @@
+{
+ "id": "Hub_NPC_BountyHunter",
+ "category": "Hub",
+ "class": "npc",
+ "voxel_studs": 0.25,
+ "tris": 978,
+ "size_studs": {
+  "w": 4.0,
+  "d": 3.5,
+  "h": 6.75
+ },
+ "bbox_min": [
+  -2.0,
+  -1.75,
+  0.0
+ ],
+ "bbox_max": [
+  2.0,
+  1.75,
+  6.75
+ ],
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.0,
+    2.5
+   ],
+   "tris": 398,
+   "dims": [
+    4.0,
+    2.5,
+    3.0
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -0.125,
+    4.5
+   ],
+   "tris": 300,
+   "dims": [
+    3.5,
+    3.5,
+    2.5
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "ArmL",
+   "joint": [
+    1.0,
+    -0.25,
+    4.25
+   ],
+   "tris": 112,
+   "dims": [
+    1.0,
+    0.75,
+    2.25
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "ArmR",
+   "joint": [
+    -1.0,
+    -0.25,
+    4.25
+   ],
+   "tris": 112,
+   "dims": [
+    1.0,
+    0.75,
+    2.25
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegL",
+   "joint": [
+    0.375,
+    -0.125,
+    2.5
+   ],
+   "tris": 28,
+   "dims": [
+    1.0,
+    1.25,
+    2.25
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegR",
+   "joint": [
+    -0.375,
+    -0.125,
+    2.5
+   ],
+   "tris": 28,
+   "dims": [
+    1.0,
+    1.25,
+    2.25
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "rig": "Npc",
+  "parents": {
+   "Head": "Body",
+   "ArmL": "Body",
+   "ArmR": "Body",
+   "LegL": "Body",
+   "LegR": "Body"
+  }
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Npc",
+ "parents": {
+  "Head": "Body",
+  "ArmL": "Body",
+  "ArmR": "Body",
+  "LegL": "Body",
+  "LegR": "Body"
+ }
+}

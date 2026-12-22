@@ -1,0 +1,29 @@
+{
+  "id": "Prop_Snow_Snowman",
+  "category": "Props",
+  "size_studs": {
+    "w": 5.45,
+    "d": 3.85,
+    "h": 8.0
+  },
+  "voxel_studs": 0.5,
+  "palette": [
+    "#EBEBF2",
+    "#C5D8F1",
+    "#F47E33",
+    "#C43431",
+    "#323953",
+    "#7B452B"
+  ],
+  "features": [
+    "3 white snow blocks, wide to narrow, pale blue corners",
+    "Black hat with a red band and a wide brim",
+    "Orange carrot nose 1 x 1, sticks out 2 blocks; 2 black square eyes; smile of 6 small black blocks",
+    "Red scarf, one end hangs on the chest",
+    "4 black buttons in a row",
+    "2 brown stick arms bend up, each with 2 twigs"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

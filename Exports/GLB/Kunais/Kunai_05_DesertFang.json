@@ -1,0 +1,89 @@
+{
+ "id": "Kunai_05_DesertFang",
+ "category": "Kunais",
+ "class": "kunai",
+ "voxel_studs": 0.115,
+ "tris": 868,
+ "size_studs": {
+  "w": 1.265,
+  "d": 4.025,
+  "h": 0.575
+ },
+ "bbox_min": [
+  -0.632,
+  0.0,
+  -0.115
+ ],
+ "bbox_max": [
+  0.632,
+  4.025,
+  0.46
+ ],
+ "parts": [
+  {
+   "name": "Blade",
+   "joint": [
+    0.0,
+    0.92,
+    0.1725
+   ],
+   "tris": 492,
+   "dims": [
+    1.265,
+    2.185,
+    0.345
+   ]
+  },
+  {
+   "name": "Collar",
+   "joint": [
+    0.0,
+    0.92,
+    0.1725
+   ],
+   "tris": 140,
+   "dims": [
+    1.035,
+    0.575,
+    0.575
+   ]
+  },
+  {
+   "name": "Handle",
+   "joint": [
+    0.0,
+    0.92,
+    0.1725
+   ],
+   "tris": 156,
+   "dims": [
+    0.345,
+    0.69,
+    0.575
+   ]
+  },
+  {
+   "name": "Ring",
+   "joint": [
+    0.0,
+    0.92,
+    0.1725
+   ],
+   "tris": 80,
+   "dims": [
+    0.575,
+    0.575,
+    0.345
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "grip_centre": "origin",
+  "blade_axis": "+Y in Blender",
+  "front": "+Z in Blender",
+  "length_studs": 4.025
+ },
+ "uv": "voxel",
+ "tints": {}
+}

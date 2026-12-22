@@ -1,0 +1,171 @@
+{
+ "id": "Animal_Forest_Bunny",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.22,
+ "tris": 538,
+ "budget": 4000,
+ "size_studs": {
+  "w": 1.76,
+  "d": 2.42,
+  "h": 3.96
+ },
+ "bbox_min": [
+  -0.88,
+  -1.1,
+  0.0
+ ],
+ "bbox_max": [
+  0.88,
+  1.32,
+  3.96
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": "X",
+ "symmetry_error": {
+  "X": 0.0
+ },
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 122,
+   "dims": [
+    1.76,
+    1.54,
+    1.32
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -0.22,
+    1.54
+   ],
+   "tris": 316,
+   "dims": [
+    1.76,
+    1.54,
+    2.64
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFL",
+   "joint": [
+    0.44,
+    -0.66,
+    0.44
+   ],
+   "tris": 20,
+   "dims": [
+    0.44,
+    0.44,
+    0.44
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFR",
+   "joint": [
+    -0.44,
+    -0.66,
+    0.44
+   ],
+   "tris": 20,
+   "dims": [
+    0.44,
+    0.44,
+    0.44
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBL",
+   "joint": [
+    0.44,
+    0.44,
+    0.44
+   ],
+   "tris": 20,
+   "dims": [
+    0.44,
+    0.44,
+    0.66
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBR",
+   "joint": [
+    -0.44,
+    0.44,
+    0.44
+   ],
+   "tris": 20,
+   "dims": [
+    0.44,
+    0.44,
+    0.66
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    0.88,
+    0.77
+   ],
+   "tris": 20,
+   "dims": [
+    0.44,
+    0.66,
+    0.44
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body"
+  },
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegFL": "Body",
+  "LegFR": "Body",
+  "LegBL": "Body",
+  "LegBR": "Body",
+  "Tail": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 360,
+  "CutBack": 178
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0,
+ "glb": "Exports/GLB/Animals/Animal_Forest_Bunny.glb",
+ "render": "Exports/Renders/Animals/Animal_Forest_Bunny.png",
+ "compare": "BlenderScripts/_review/Animal_Forest_Bunny_compare.png",
+ "seconds": 8.7
+}

@@ -1,0 +1,29 @@
+{
+  "id": "Egg_Frost_Event",
+  "category": "Eggs",
+  "size_studs": {
+    "w": 3.8,
+    "d": 3.8,
+    "h": 5.0
+  },
+  "voxel_studs": 0.2,
+  "palette": [
+    "#7BDCF9",
+    "#34ACED",
+    "#F4F3F7",
+    "#1B63C4",
+    "#D1BDF9"
+  ],
+  "features": [
+    "Parts: Egg",
+    "Round egg shape: as deep as it is wide, 16 to 17 blocks round, widest a third of the way up",
+    "Light blue shell that fades to deep blue at the bottom",
+    "White snow cap with stepped drips, 1 block thicker than the shell",
+    "Big white 8-armed snowflake on the front and back, 1 block thick: keep the diagonal arms as long as the straight ones",
+    "3 lilac ice crystals at each side of the foot"
+  ],
+  "references": [
+    "AnimalReferences/21_Animal_Egg_Voxel_Pattern_01.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

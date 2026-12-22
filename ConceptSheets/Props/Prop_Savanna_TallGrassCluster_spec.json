@@ -1,0 +1,26 @@
+{
+  "id": "Prop_Savanna_TallGrassCluster",
+  "category": "Props",
+  "size_studs": {
+    "w": 2.75,
+    "d": 1.15,
+    "h": 4.0
+  },
+  "voxel_studs": 0.3,
+  "palette": [
+    "#F8C324",
+    "#DB9B13",
+    "#FDDD62",
+    "#B2781D"
+  ],
+  "features": [
+    "About 9 square blades 1 block thick, tallest in the middle, tips step outward by 1 to 2 blocks",
+    "3 golden yellows: pale in front, mid in the middle, dark at the back",
+    "Low brown-gold foot 2 blocks high",
+    "Shallow: about half as deep as it is wide"
+  ],
+  "references": [
+    "MapReferences/Snipe_12_Biome_Savanna_YellowGrass_AcaciaTrees.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

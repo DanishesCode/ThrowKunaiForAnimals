@@ -1,0 +1,45 @@
+{
+ "id": "Prop_Forest_MossLog",
+ "category": "Props",
+ "class": "prop",
+ "voxel_studs": 0.5,
+ "tris": 388,
+ "size_studs": {
+  "w": 4.0,
+  "d": 5.0,
+  "h": 4.5
+ },
+ "bbox_min": [
+  -2.0,
+  -2.5,
+  0.0
+ ],
+ "bbox_max": [
+  2.0,
+  2.5,
+  4.5
+ ],
+ "parts": [
+  {
+   "name": "Prop_Forest_MossLog",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 388,
+   "dims": [
+    4.0,
+    5.0,
+    4.5
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y"
+ },
+ "uv": "stud",
+ "tints": {}
+}

@@ -1,0 +1,27 @@
+{
+  "id": "Prop_Desert_SaguaroCactus",
+  "category": "Props",
+  "size_studs": {
+    "w": 6.25,
+    "d": 3.45,
+    "h": 11.0
+  },
+  "voxel_studs": 0.45,
+  "palette": [
+    "#5CB32C",
+    "#308333",
+    "#9BE44B",
+    "#FC628D",
+    "#FEF585"
+  ],
+  "features": [
+    "Square green trunk with darker green vertical grooves and corners",
+    "2 arms bend out and up, the left one lower with a pink flower, the right one higher without",
+    "Pale yellow square bumps in regular rows on all sides",
+    "Pink flower with a yellow middle on top: 5 blocks wide",
+    "Uneven ring of yellow sand blocks at the foot, 1 to 2 blocks high"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

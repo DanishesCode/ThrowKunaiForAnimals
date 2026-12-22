@@ -1,0 +1,31 @@
+{
+  "id": "Corridor_Wall_Straight",
+  "category": "Corridor",
+  "size_studs": {
+    "w": 30.0,
+    "d": 8.0,
+    "h": 28.0
+  },
+  "voxel_studs": 1.45,
+  "palette": [
+    "#633823",
+    "#94522F",
+    "#65CD1C",
+    "#3BAD10",
+    "#8DCBFB"
+  ],
+  "features": [
+    "Tiling wall module: must be exactly 30 wide, same height and depth as Corridor_Wall_SpawnArch",
+    "2-tone brown checkerboard, squares about 4.5 studs",
+    "5 ledges on the front, each about 6 wide x 2.5 high, sticking out 1.5 studs",
+    "1 row of pale ice-blue stone along the bottom, 2 studs high",
+    "Grass lip 3 studs high on top with 6 drips hanging 1 to 3 studs further",
+    "Back and side edges are flat so modules join",
+    "Neutral base: SA-4 recolours it per biome"
+  ],
+  "references": [
+    "MapReferences/ThrowAxe_06_Corridor_WallArches_BiomeStrips.png",
+    "MapReferences/Snipe_10_Biome_Farm_GreenStuds_Trees_Fences.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

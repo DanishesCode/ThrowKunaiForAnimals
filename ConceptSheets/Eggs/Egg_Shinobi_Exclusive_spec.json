@@ -1,0 +1,28 @@
+{
+  "id": "Egg_Shinobi_Exclusive",
+  "category": "Eggs",
+  "size_studs": {
+    "w": 3.7,
+    "d": 3.7,
+    "h": 5.0
+  },
+  "voxel_studs": 0.24,
+  "palette": [
+    "#25233D",
+    "#D32C2A",
+    "#F9B31A",
+    "#E3E3E5"
+  ],
+  "features": [
+    "Parts: Egg",
+    "Round egg shape: as deep as it is wide, 16 to 17 blocks round, widest a third of the way up",
+    "Dark navy shell",
+    "White eye band on the front only, 2 black square eyes",
+    "Red headband 2 blocks high all round, plain gold plate in front, knot with 2 short ends at the back",
+    "Gold band 1 block high near the bottom"
+  ],
+  "references": [
+    "AnimalReferences/21_Animal_Egg_Voxel_Pattern_01.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

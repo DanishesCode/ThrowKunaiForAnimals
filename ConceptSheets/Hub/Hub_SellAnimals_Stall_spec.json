@@ -1,0 +1,32 @@
+{
+  "id": "Hub_SellAnimals_Stall",
+  "category": "Hub",
+  "size_studs": {
+    "w": 11.1,
+    "d": 6.15,
+    "h": 14.0
+  },
+  "voxel_studs": 0.6,
+  "palette": [
+    "#A35E2B",
+    "#733C18",
+    "#DD2B24",
+    "#F6F3F2",
+    "#FBBC17",
+    "#569512"
+  ],
+  "features": [
+    "Low plank deck, 4 dark square posts",
+    "3-step red roof with a white trim row on the front edge only",
+    "Round gold paw medallion on top, on 2 short dark posts: 5 brown paw blocks on the front, plain gold on the back",
+    "Front counter in the middle with a gold weighing scale: base box, short stem, flat pan",
+    "3 wood crates of straw stacked on the left of the counter (2 below, 1 on top)",
+    "Green 2-rail gate on the right side and front right: the animals walk in here",
+    "Open sides, so the seller NPC is visible from the front"
+  ],
+  "references": [
+    "MapReferences/Snipe_05_Hub_WeaponShop_Stall_And_FreeGiftChest.png",
+    "MapReferences/Snipe_01_Hub_Spawn_Plots_And_FirstGoal.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

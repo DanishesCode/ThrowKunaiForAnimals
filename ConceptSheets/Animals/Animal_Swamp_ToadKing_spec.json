@@ -1,0 +1,31 @@
+{
+  "id": "Animal_Swamp_ToadKing",
+  "category": "Animals",
+  "size_studs": {
+    "w": 4.55,
+    "d": 3.5,
+    "h": 4.4
+  },
+  "voxel_studs": 0.33,
+  "palette": [
+    "#82A426",
+    "#5D7D14",
+    "#F3E18D",
+    "#FDC134",
+    "#A44EBC",
+    "#24232A"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR",
+    "Very wide low olive body, darker green square warts on the back and sides",
+    "Pale yellow chin band and belly, very wide closed mouth",
+    "2 black cube eyes with a white glint on top of the head",
+    "Gold crown with 3 points, purple square gem in each",
+    "2 short front legs, 2 big folded back legs flat at the sides",
+    "No tail",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

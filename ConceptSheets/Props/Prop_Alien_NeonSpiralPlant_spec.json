@@ -1,0 +1,27 @@
+{
+  "id": "Prop_Alien_NeonSpiralPlant",
+  "category": "Props",
+  "size_studs": {
+    "w": 7.0,
+    "d": 6.0,
+    "h": 11.0
+  },
+  "voxel_studs": 0.6,
+  "palette": [
+    "#0CD5C1",
+    "#028A84",
+    "#FD59B9",
+    "#C2FC75",
+    "#5E2D94"
+  ],
+  "features": [
+    "Turquoise stem 2 blocks thick that ends in a square loop 6 blocks wide, open at the lower side",
+    "Glowing pink ball in the middle of the loop, touches nothing: hold it with one thin block at the back. Neon-ready",
+    "4 broad leaves, one per side, turquoise on top with a lime edge, flat on the ground",
+    "Small purple mound at the foot",
+    "The loop is flat: 2 blocks thick"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

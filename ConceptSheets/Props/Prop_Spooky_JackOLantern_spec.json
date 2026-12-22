@@ -1,0 +1,25 @@
+{
+  "id": "Prop_Spooky_JackOLantern",
+  "category": "Props",
+  "size_studs": {
+    "w": 5.0,
+    "d": 5.0,
+    "h": 6.4
+  },
+  "voxel_studs": 0.25,
+  "palette": [
+    "#F67B03",
+    "#B44605",
+    "#FEE83B",
+    "#65AB16",
+    "#355C1B"
+  ],
+  "features": [
+    "Round pumpkin in steps, orange with darker vertical grooves",
+    "Happy face on the front: 2 stepped triangle eyes, wide smile with 2 square teeth, warm yellow glow, Neon-ready",
+    "Crooked dark green stem, light green curly vine with one leaf"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "Animal_Swamp_SlimeBehemoth",
+  "category": "Animals",
+  "size_studs": {
+    "w": 5.7,
+    "d": 4.8,
+    "h": 6.2
+  },
+  "voxel_studs": 0.33,
+  "palette": [
+    "#7BDC1E",
+    "#449B0B",
+    "#CDFA6C",
+    "#1C5409",
+    "#F3F3F2",
+    "#F68D9F"
+  ],
+  "features": [
+    "Parts: Body, ArmL, ArmR",
+    "No legs. Big stepped jelly dome, bright green, square drips along the lower edge",
+    "Black eyes with a white glint, wide open smile with a pink tongue",
+    "2 short square arm stubs at the sides",
+    "Pale green shine patch on the upper left",
+    "A few darker green blotches: build them as squares with cut corners",
+    "Sprout with a 3-block stem and 2 leaves on top",
+    "Round shape: build the body as deep as it is wide, even where the RIGHT view is drawn narrower"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

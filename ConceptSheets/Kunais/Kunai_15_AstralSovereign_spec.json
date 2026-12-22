@@ -1,0 +1,33 @@
+{
+  "id": "Kunai_15_AstralSovereign",
+  "category": "Kunais",
+  "size_studs": {
+    "w": 1.85,
+    "d": 0.55,
+    "h": 4.8
+  },
+  "voxel_studs": 0.13,
+  "palette": [
+    "#2F2FA3",
+    "#7452F2",
+    "#2CC4FD",
+    "#FD7EDC",
+    "#FDC61B",
+    "#F3F3F3"
+  ],
+  "features": [
+    "Parts: Blade, Wings, Collar, Handle, Ring",
+    "Origin at the grip centre, point up in the sheet",
+    "Broad crystal blade, 8 blocks wide, that fades in steps from deep indigo at the base through violet to cyan at the tip",
+    "3 white stars on each side of the blade, each ONE single square block raised a little (never a plus or cross shape)",
+    "2 stepped crystal wings from the collar, cyan on top and at the ends, pink in the middle, 5 blocks long",
+    "Gold crown collar with a raised point at each side and a plain white square gem on both sides",
+    "Handle 3 to 4 blocks wide with violet and white spiral bands",
+    "Gold ring 6 x 7 blocks with an open hole and 1 plain white square block on each side",
+    "Left and right sides mirror each other apart from the small stars and spiral"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png",
+    "AnimationAndImpactReferences/10_Flight_Spinning_Weapon_3DDice_Tumble.png"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+ "id": "Hub_PlotFence_Modular",
+ "category": "Hub",
+ "class": "prop",
+ "voxel_studs": 0.25,
+ "tris": 336,
+ "budget": 1500,
+ "size_studs": {
+  "w": 8.25,
+  "d": 2.0,
+  "h": 4.5
+ },
+ "bbox_min": [
+  -1.0,
+  -1.0,
+  0.0
+ ],
+ "bbox_max": [
+  7.25,
+  1.0,
+  4.5
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": null,
+ "symmetry_error": null,
+ "parts": [
+  {
+   "name": "Fence",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 336,
+   "dims": [
+    8.25,
+    2.0,
+    4.5
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "untinted: colours are baked",
+ "meta": {
+  "origin": "bottom centre of the post",
+  "pitch": 8,
+  "run": "+X in Blender = Roblox -X at yaw 0",
+  "outer_side": "-Y (Roblox -Z at yaw 0)"
+ },
+ "uv": "stud",
+ "tints": {},
+ "glb": "Exports/GLB/Hub/Hub_PlotFence_Modular.glb",
+ "render": "Exports/Renders/Hub/Hub_PlotFence_Modular.png",
+ "compare": "BlenderScripts/_review/Hub_PlotFence_Modular_compare.png",
+ "seconds": 3.0
+}

@@ -1,0 +1,171 @@
+{
+ "id": "Animal_Forest_GrizzlyBear",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.33,
+ "tris": 652,
+ "budget": 4000,
+ "size_studs": {
+  "w": 4.29,
+  "d": 5.94,
+  "h": 5.61
+ },
+ "bbox_min": [
+  -2.145,
+  -2.97,
+  0.0
+ ],
+ "bbox_max": [
+  2.145,
+  2.97,
+  5.61
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": "X",
+ "symmetry_error": {
+  "X": 0.0
+ },
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.66,
+    0.0
+   ],
+   "tris": 196,
+   "dims": [
+    4.29,
+    3.63,
+    3.63
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -0.99,
+    3.63
+   ],
+   "tris": 204,
+   "dims": [
+    2.97,
+    2.64,
+    2.97
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFL",
+   "joint": [
+    1.32,
+    -0.495,
+    1.32
+   ],
+   "tris": 56,
+   "dims": [
+    0.99,
+    0.99,
+    1.65
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFR",
+   "joint": [
+    -1.32,
+    -0.495,
+    1.32
+   ],
+   "tris": 56,
+   "dims": [
+    0.99,
+    0.99,
+    1.65
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBL",
+   "joint": [
+    1.32,
+    2.145,
+    1.32
+   ],
+   "tris": 56,
+   "dims": [
+    0.99,
+    0.99,
+    1.65
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBR",
+   "joint": [
+    -1.32,
+    2.145,
+    1.32
+   ],
+   "tris": 56,
+   "dims": [
+    0.99,
+    0.99,
+    1.65
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    2.64,
+    2.97
+   ],
+   "tris": 28,
+   "dims": [
+    0.99,
+    0.66,
+    0.66
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body"
+  },
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegFL": "Body",
+  "LegFR": "Body",
+  "LegBL": "Body",
+  "LegBR": "Body",
+  "Tail": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 346,
+  "CutBack": 196
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0,
+ "glb": "Exports/GLB/Animals/Animal_Forest_GrizzlyBear.glb",
+ "render": "Exports/Renders/Animals/Animal_Forest_GrizzlyBear.png",
+ "compare": "BlenderScripts/_review/Animal_Forest_GrizzlyBear_compare.png",
+ "seconds": 4.7
+}

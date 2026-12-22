@@ -1,0 +1,36 @@
+{
+  "id": "Animal_Savanna_Giraffe",
+  "category": "Animals",
+  "size_studs": {
+    "w": 2.7,
+    "d": 3.7,
+    "h": 11.0
+  },
+  "voxel_studs": 0.28,
+  "palette": [
+    "#FEC53B",
+    "#BD632E",
+    "#FDE8B6",
+    "#723B26",
+    "#3ABFAB",
+    "#232934"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "Very long straight neck, about 40 percent of the total height, 4 blocks wide",
+    "Golden yellow body and neck with square brown patches",
+    "Small head, cream muzzle with 2 pink-tan nostrils, sideways ears",
+    "Black square eyes with a white glint block",
+    "2 short horns with brown tips",
+    "Brown mane down the back of the neck, notched every 2 blocks",
+    "Teal ribbon bow in the middle of the neck, 2 loops and 2 ends in front",
+    "4 long thin legs with cream socks and brown hooves",
+    "Thin tail with a brown tuft",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png",
+    "AnimalReferences/06_Animal_Plot_Collection_Giraffe_Bull_Elephant_Rhino.png",
+    "AnimalReferences/13_Animal_Index_Savanna_Full_8_Icons.png"
+  ]
+}

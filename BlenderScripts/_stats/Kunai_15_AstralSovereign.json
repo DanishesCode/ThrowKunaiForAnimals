@@ -1,0 +1,113 @@
+{
+ "id": "Kunai_15_AstralSovereign",
+ "category": "Kunais",
+ "class": "kunai",
+ "voxel_studs": 0.125,
+ "tris": 850,
+ "budget": 2500,
+ "size_studs": {
+  "w": 1.875,
+  "d": 4.875,
+  "h": 0.625
+ },
+ "bbox_min": [
+  -0.938,
+  0.0,
+  -0.125
+ ],
+ "bbox_max": [
+  0.938,
+  4.875,
+  0.5
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": null,
+ "symmetry_error": null,
+ "parts": [
+  {
+   "name": "Blade",
+   "joint": [
+    0.0,
+    1.25,
+    0.1875
+   ],
+   "tris": 346,
+   "dims": [
+    0.875,
+    2.625,
+    0.625
+   ]
+  },
+  {
+   "name": "Wings",
+   "joint": [
+    0.0,
+    1.25,
+    0.1875
+   ],
+   "tris": 128,
+   "dims": [
+    1.875,
+    0.5,
+    0.375
+   ]
+  },
+  {
+   "name": "Collar",
+   "joint": [
+    0.0,
+    1.25,
+    0.1875
+   ],
+   "tris": 100,
+   "dims": [
+    0.875,
+    0.625,
+    0.625
+   ]
+  },
+  {
+   "name": "Handle",
+   "joint": [
+    0.0,
+    1.25,
+    0.1875
+   ],
+   "tris": 196,
+   "dims": [
+    0.375,
+    1.0,
+    0.375
+   ]
+  },
+  {
+   "name": "Ring",
+   "joint": [
+    0.0,
+    1.25,
+    0.1875
+   ],
+   "tris": 80,
+   "dims": [
+    0.875,
+    0.75,
+    0.375
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "grip_centre": "origin",
+  "blade_axis": "+Y in Blender",
+  "front": "+Z in Blender",
+  "length_studs": 4.875
+ },
+ "uv": "voxel",
+ "tints": {},
+ "glb": "Exports/GLB/Kunais/Kunai_15_AstralSovereign.glb",
+ "render": "Exports/Renders/Kunais/Kunai_15_AstralSovereign.png",
+ "compare": "BlenderScripts/_review/Kunai_15_AstralSovereign_compare.png",
+ "seconds": 5.7
+}

@@ -1,0 +1,35 @@
+{
+  "id": "Animal_Savanna_Hyena",
+  "category": "Animals",
+  "size_studs": {
+    "w": 2.35,
+    "d": 4.65,
+    "h": 4.8
+  },
+  "voxel_studs": 0.28,
+  "palette": [
+    "#D29A5C",
+    "#7B4E32",
+    "#4C3229",
+    "#34282A",
+    "#EDD2A4",
+    "#F2F2F3"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "Sandy body that slopes down from tall shoulders to low hips",
+    "Square brown spots on the body and legs, cream chest and belly",
+    "Dark brown bristly mane from the forehead to the middle of the back",
+    "Dark muzzle with a wide friendly grin: one row of white square teeth",
+    "Black square eyes with a white glint block",
+    "Large rounded ears, darker inside",
+    "4 legs with dark paws",
+    "Short tail with a dark tuft",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png",
+    "AnimalReferences/13_Animal_Index_Savanna_Full_8_Icons.png",
+    "AnimalReferences/03_Animal_Pink_Elephant_Big_Reveal.png"
+  ]
+}

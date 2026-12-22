@@ -1,0 +1,33 @@
+{
+  "id": "Kunai_09_StormCaller",
+  "category": "Kunais",
+  "size_studs": {
+    "w": 1.35,
+    "d": 0.45,
+    "h": 4.2
+  },
+  "voxel_studs": 0.13,
+  "palette": [
+    "#CB7C2A",
+    "#8C4E19",
+    "#14CCDC",
+    "#9FFCFD",
+    "#FEDD23",
+    "#2B3549"
+  ],
+  "features": [
+    "Parts: Blade, Collar, Handle, Ring",
+    "Origin at the grip centre, point up in the sheet",
+    "Bronze blade shaped like a zigzag lightning bolt, about 11 blocks at its widest",
+    "Glowing cyan stripe 2 to 3 blocks wide along the whole bolt: Neon-ready, on both sides",
+    "2 short yellow lightning forks at the collar, stepped, pointing up and out",
+    "Bronze collar with 1 square cyan gem on the front and back",
+    "Navy handle 4 blocks wide with 2 cyan bands",
+    "Bronze ring 9 x 9 with a square hole and 4 square cyan lights at the top, bottom, left and right, front and back",
+    "The blade is not symmetrical on purpose: the back view is the front mirrored"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png",
+    "AnimationAndImpactReferences/10_Flight_Spinning_Weapon_3DDice_Tumble.png"
+  ]
+}

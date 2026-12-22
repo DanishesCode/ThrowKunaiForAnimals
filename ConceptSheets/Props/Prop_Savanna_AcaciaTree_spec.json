@@ -1,0 +1,27 @@
+{
+  "id": "Prop_Savanna_AcaciaTree",
+  "category": "Props",
+  "size_studs": {
+    "w": 9.1,
+    "d": 4.85,
+    "h": 12.0
+  },
+  "voxel_studs": 0.6,
+  "palette": [
+    "#83AB23",
+    "#6C9219",
+    "#CAD943",
+    "#B2611E",
+    "#8B4A19"
+  ],
+  "features": [
+    "Thick orange-brown trunk in 5 steps, widest at the ground",
+    "Splits into 2 stepped branches, one to each side, the left one taller",
+    "2 flat square leaf slabs 2 blocks thick, yellow-green with a lighter top: the higher one on the tall branch, the lower one on the other",
+    "The slabs overlap a little in the middle"
+  ],
+  "references": [
+    "MapReferences/Snipe_12_Biome_Savanna_YellowGrass_AcaciaTrees.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

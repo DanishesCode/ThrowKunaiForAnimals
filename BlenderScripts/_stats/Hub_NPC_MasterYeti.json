@@ -1,0 +1,147 @@
+{
+ "id": "Hub_NPC_MasterYeti",
+ "category": "Hub",
+ "class": "npc",
+ "voxel_studs": 0.35,
+ "tris": 2852,
+ "budget": 4000,
+ "size_studs": {
+  "w": 7.7,
+  "d": 4.9,
+  "h": 10.15
+ },
+ "bbox_min": [
+  -3.85,
+  -2.45,
+  0.0
+ ],
+ "bbox_max": [
+  3.85,
+  2.45,
+  10.15
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": "X",
+ "symmetry_error": {
+  "X": 0.0
+ },
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.35,
+    2.1
+   ],
+   "tris": 928,
+   "dims": [
+    4.9,
+    4.55,
+    6.3
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -0.35,
+    6.3
+   ],
+   "tris": 760,
+   "dims": [
+    4.2,
+    3.5,
+    4.2
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "ArmL",
+   "joint": [
+    2.45,
+    0.175,
+    7.0
+   ],
+   "tris": 458,
+   "dims": [
+    1.75,
+    2.8,
+    5.95
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "ArmR",
+   "joint": [
+    -2.45,
+    0.175,
+    7.0
+   ],
+   "tris": 458,
+   "dims": [
+    1.75,
+    2.8,
+    5.95
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegL",
+   "joint": [
+    1.225,
+    0.0,
+    2.1
+   ],
+   "tris": 124,
+   "dims": [
+    2.1,
+    2.45,
+    2.1
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegR",
+   "joint": [
+    -1.225,
+    0.0,
+    2.1
+   ],
+   "tris": 124,
+   "dims": [
+    2.1,
+    2.45,
+    2.1
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "rig": "Npc",
+  "parents": {
+   "Head": "Body",
+   "ArmL": "Body",
+   "ArmR": "Body",
+   "LegL": "Body",
+   "LegR": "Body"
+  }
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Npc",
+ "parents": {
+  "Head": "Body",
+  "ArmL": "Body",
+  "ArmR": "Body",
+  "LegL": "Body",
+  "LegR": "Body"
+ },
+ "glb": "Exports/GLB/Hub/Hub_NPC_MasterYeti.glb",
+ "render": "Exports/Renders/Hub/Hub_NPC_MasterYeti.png",
+ "compare": "BlenderScripts/_review/Hub_NPC_MasterYeti_compare.png",
+ "seconds": 6.4
+}

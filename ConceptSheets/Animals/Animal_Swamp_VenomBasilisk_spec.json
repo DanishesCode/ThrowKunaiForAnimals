@@ -1,0 +1,32 @@
+{
+  "id": "Animal_Swamp_VenomBasilisk",
+  "category": "Animals",
+  "size_studs": {
+    "w": 3.5,
+    "d": 7.15,
+    "h": 6.4
+  },
+  "voxel_studs": 0.25,
+  "palette": [
+    "#8A35CC",
+    "#5E2293",
+    "#ABEC25",
+    "#E2BBF9",
+    "#FAC325",
+    "#241A32"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "Purple body, pale lilac belly plates",
+    "Lime green sail in steps, 9 blocks high behind the head, lower toward the tail, 3 to 4 blocks wide: Neon-ready",
+    "Crest of gold points on the head",
+    "Glowing lime square eyes, long square snout with a wide smile",
+    "Lime squares on all 4 legs, dark feet",
+    "Tail goes back, up, then hooks forward, lime square tip",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/04_Animal_Feathered_Serpent_Legendary_Reveal.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

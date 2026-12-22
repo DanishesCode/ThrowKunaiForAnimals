@@ -1,0 +1,31 @@
+{
+  "id": "Dummy_04_MagmaCore",
+  "category": "Dummies",
+  "size_studs": {
+    "w": 4.9,
+    "d": 3.15,
+    "h": 8.0
+  },
+  "voxel_studs": 0.27,
+  "palette": [
+    "#2D1E26",
+    "#542E35",
+    "#FD6D05",
+    "#FEB60C",
+    "#C22C1D"
+  ],
+  "features": [
+    "Parts: Base, Post, Torso, Head",
+    "Jagged dark volcanic rock head, 2 square glowing yellow eyes 2 x 2, orange zigzag grin, 2 short rock horns",
+    "Black-brown rock torso with glowing orange lava veins 1 to 2 blocks wide, stepped, front and back: Neon-ready",
+    "Chunky rock arm stubs, 4 x 4 x 4 blocks",
+    "Target on the chest: square rings, sticks out 1 block, red, orange and yellow",
+    "Dark rock post in a square lava pool on the top step of a 2-step black rock base with redder corner blocks",
+    "Left and right sides mirror each other apart from the veins"
+  ],
+  "references": [
+    "CoreLoopAndFeatureReferences/07_Progression_Training_Dummies_Knight.png",
+    "MapReferences/Snipe_02_Hub_NPCs_Yeti_And_BountyHunter.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

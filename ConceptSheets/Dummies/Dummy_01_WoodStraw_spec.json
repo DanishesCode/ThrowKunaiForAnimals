@@ -1,0 +1,33 @@
+{
+  "id": "Dummy_01_WoodStraw",
+  "category": "Dummies",
+  "size_studs": {
+    "w": 3.9,
+    "d": 2.1,
+    "h": 7.0
+  },
+  "voxel_studs": 0.25,
+  "palette": [
+    "#DE9B2F",
+    "#A56B1D",
+    "#A35C2C",
+    "#653319",
+    "#B5351D",
+    "#F4D38D"
+  ],
+  "features": [
+    "Parts: Base, Post, Torso, Head",
+    "Tan burlap block head with stitched brown X X eyes and a stitched mouth line",
+    "Straw topknot of 6 to 7 short tufts tied with a brown band",
+    "Golden straw torso tapering down to the post, 2 brown rope bands round it",
+    "Short stub arms with pale straw tufts at the ends, no hands",
+    "Target on the chest: square rings, sticks out 1 block, red and cream",
+    "Brown square post on a 2-step brown wood base",
+    "X eyes are drawn as diagonal strips: build them as stepped 1-block diagonals",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "MapReferences/Snipe_02_Hub_NPCs_Yeti_And_BountyHunter.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

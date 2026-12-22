@@ -1,0 +1,45 @@
+{
+ "id": "Prop_Farm_Silo",
+ "category": "Props",
+ "class": "building",
+ "voxel_studs": 0.5,
+ "tris": 732,
+ "size_studs": {
+  "w": 6.0,
+  "d": 6.0,
+  "h": 15.5
+ },
+ "bbox_min": [
+  -3.0,
+  -3.0,
+  0.0
+ ],
+ "bbox_max": [
+  3.0,
+  3.0,
+  15.5
+ ],
+ "parts": [
+  {
+   "name": "Prop_Farm_Silo",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 732,
+   "dims": [
+    6.0,
+    6.0,
+    15.5
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y"
+ },
+ "uv": "stud",
+ "tints": {}
+}

@@ -1,0 +1,106 @@
+{
+ "id": "Kunai_11_OverdriveMecha",
+ "category": "Kunais",
+ "class": "kunai",
+ "voxel_studs": 0.115,
+ "tris": 1180,
+ "size_studs": {
+  "w": 1.265,
+  "d": 4.485,
+  "h": 0.575
+ },
+ "bbox_min": [
+  -0.632,
+  0.0,
+  -0.115
+ ],
+ "bbox_max": [
+  0.632,
+  4.485,
+  0.46
+ ],
+ "parts": [
+  {
+   "name": "Blade",
+   "joint": [
+    0.0,
+    1.3225,
+    0.1725
+   ],
+   "tris": 468,
+   "dims": [
+    1.265,
+    2.3,
+    0.345
+   ]
+  },
+  {
+   "name": "Collar",
+   "joint": [
+    0.0,
+    1.3225,
+    0.1725
+   ],
+   "tris": 180,
+   "dims": [
+    1.265,
+    0.345,
+    0.575
+   ]
+  },
+  {
+   "name": "Handle",
+   "joint": [
+    0.0,
+    1.3225,
+    0.1725
+   ],
+   "tris": 284,
+   "dims": [
+    0.345,
+    1.035,
+    0.575
+   ]
+  },
+  {
+   "name": "Ring",
+   "joint": [
+    0.0,
+    1.3225,
+    0.1725
+   ],
+   "tris": 176,
+   "dims": [
+    0.805,
+    0.805,
+    0.345
+   ]
+  },
+  {
+   "name": "Glow",
+   "joint": [
+    0.0,
+    1.3225,
+    0.1725
+   ],
+   "tris": 72,
+   "dims": [
+    0.805,
+    2.53,
+    0.345
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "neon": [
+   "Glow"
+  ],
+  "grip_centre": "origin",
+  "blade_axis": "+Y in Blender",
+  "front": "+Z in Blender",
+  "length_studs": 4.485
+ },
+ "uv": "voxel",
+ "tints": {}
+}

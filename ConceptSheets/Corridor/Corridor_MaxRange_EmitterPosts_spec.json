@@ -1,0 +1,32 @@
+{
+  "id": "Corridor_MaxRange_EmitterPosts",
+  "category": "Corridor",
+  "size_studs": {
+    "w": 6.45,
+    "d": 6.4,
+    "h": 30.0
+  },
+  "voxel_studs": 0.7,
+  "palette": [
+    "#34354B",
+    "#4D5473",
+    "#FE4B3F",
+    "#FE6C5C",
+    "#F6B221",
+    "#252333"
+  ],
+  "features": [
+    "One post: place one on each side of the corridor, facing each other",
+    "Dark steel foot 2 steps high with 4 yellow corner blocks",
+    "Square dark column with a glowing red strip down the front only and 3 lighter steel bands",
+    "Head: dark stepped cube with a round glowing red lens on the front that sticks out 1.5 blocks, small side plates",
+    "2 pink-red fins on top, stepped",
+    "Red parts are separate Neon-ready faces"
+  ],
+  "references": [
+    "MapReferences/ThrowAxe_06_Corridor_WallArches_BiomeStrips.png",
+    "MapReferences/Snipe_10_Biome_Farm_GreenStuds_Trees_Fences.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png",
+    "AnimationAndImpactReferences/10_Flight_Spinning_Weapon_3DDice_Tumble.png"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "Animal_Farm_Pig",
+  "category": "Animals",
+  "size_studs": {
+    "w": 2.75,
+    "d": 3.9,
+    "h": 4.0
+  },
+  "voxel_studs": 0.35,
+  "palette": [
+    "#FD8AB9",
+    "#EB4D85",
+    "#A3345D",
+    "#653A27",
+    "#211B29",
+    "#EFEEEF"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "4 legs, 2 x 2 blocks each; the lower half of every leg is mud brown",
+    "Barrel body about 9 blocks wide, head flush with the front of the body",
+    "Snout 5 wide x 3 high, darker pink, sticks out 1.5 blocks, 2 square black nostrils",
+    "Stepped darker-pink ears on the top corners, folding outward",
+    "Square curled tail, a flat spiral, high on the back",
+    "Mud splash along the belly with a stepped edge, same on both sides",
+    "Black eyes 2 wide x 2 high with 1 white block at the inner top corner",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "MapReferences/Snipe_11_Biome_Forest_PinkTrees_Mushrooms.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png",
+    "AnimalReferences/12_Animal_Index_Farm_Chick_Bull_Silhouettes.png"
+  ]
+}

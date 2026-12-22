@@ -1,0 +1,31 @@
+{
+  "id": "Animal_Event_SnowCrystalDeer",
+  "category": "Animals",
+  "size_studs": {
+    "w": 3.35,
+    "d": 4.85,
+    "h": 8.0
+  },
+  "voxel_studs": 0.32,
+  "palette": [
+    "#E9F2FD",
+    "#95CCFA",
+    "#4DCDFD",
+    "#93AEFD",
+    "#2B2931"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "Snow-white body with a few pale blue squares, light blue chest strip",
+    "Y-shaped crystal antlers: a blue stem that forks into 2 points, white snow cube on each tip: Neon-ready blue",
+    "Ears out to the sides, light blue inside",
+    "Black square eyes with a white glint, black nose, open smile with a pink tongue",
+    "Plain violet-blue scarf 2 blocks high round the neck, nothing hangs from it",
+    "4 slim legs with bright blue hooves",
+    "Short white tail in steps, light blue underneath",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

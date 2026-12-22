@@ -1,0 +1,107 @@
+{
+ "id": "Dummy_06_SamuraiShogun",
+ "category": "Dummies",
+ "class": "dummy",
+ "voxel_studs": 0.27,
+ "tris": 1144,
+ "budget": 3000,
+ "size_studs": {
+  "w": 4.59,
+  "d": 2.7,
+  "h": 9.18
+ },
+ "bbox_min": [
+  -2.295,
+  -1.35,
+  0.0
+ ],
+ "bbox_max": [
+  2.295,
+  1.35,
+  9.18
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": "X",
+ "symmetry_error": {
+  "X": 0.0
+ },
+ "parts": [
+  {
+   "name": "Base",
+   "joint": [
+    0.0,
+    0.135,
+    0.0
+   ],
+   "tris": 148,
+   "dims": [
+    3.51,
+    2.43,
+    1.08
+   ]
+  },
+  {
+   "name": "Post",
+   "joint": [
+    0.0,
+    0.135,
+    0.54
+   ],
+   "tris": 28,
+   "dims": [
+    0.81,
+    0.81,
+    2.16
+   ]
+  },
+  {
+   "name": "Torso",
+   "joint": [
+    0.0,
+    0.135,
+    2.43
+   ],
+   "tris": 528,
+   "dims": [
+    4.59,
+    2.16,
+    3.24
+   ]
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    0.135,
+    5.67
+   ],
+   "tris": 440,
+   "dims": [
+    2.97,
+    2.7,
+    3.51
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "target": {
+   "centre": [
+    0,
+    -1.08,
+    4.725
+   ],
+   "size": 1.89
+  },
+  "front": "-Y",
+  "joints": "Post on Base, Torso on Post (wobble pivot), Head on Torso"
+ },
+ "uv": "voxel",
+ "tints": {},
+ "glb": "Exports/GLB/Dummies/Dummy_06_SamuraiShogun.glb",
+ "render": "Exports/Renders/Dummies/Dummy_06_SamuraiShogun.png",
+ "compare": "BlenderScripts/_review/Dummy_06_SamuraiShogun_compare.png",
+ "seconds": 10.6
+}

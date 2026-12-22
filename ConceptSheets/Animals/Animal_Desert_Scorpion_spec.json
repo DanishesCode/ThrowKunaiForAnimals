@@ -1,0 +1,30 @@
+{
+  "id": "Animal_Desert_Scorpion",
+  "category": "Animals",
+  "size_studs": {
+    "w": 3.5,
+    "d": 3.85,
+    "h": 4.2
+  },
+  "voxel_studs": 0.27,
+  "palette": [
+    "#FB9B2D",
+    "#E47C1C",
+    "#FBBD5B",
+    "#7C3A1A",
+    "#5BE6CD",
+    "#352B33"
+  ],
+  "features": [
+    "Parts: Body, Head, ClawL, ClawR, LegL, LegR, Tail",
+    "Wide low orange body in stepped plates with dark brown bands",
+    "Friendly face at the front: black square eyes with a white glint block, small open smile, paler face plate",
+    "2 big round pincers held low in front, each with a square notch",
+    "3 short legs on each side, 6 in total, black feet",
+    "Tail of 5 to 6 square segments, orange and brown in turn, curves up over the back and forward, ends in a glowing turquoise bulb: Neon-ready",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

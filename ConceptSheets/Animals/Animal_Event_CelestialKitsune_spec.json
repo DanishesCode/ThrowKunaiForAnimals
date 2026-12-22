@@ -1,0 +1,32 @@
+{
+  "id": "Animal_Event_CelestialKitsune",
+  "category": "Animals",
+  "size_studs": {
+    "w": 2.8,
+    "d": 5.3,
+    "h": 6.6
+  },
+  "voxel_studs": 0.25,
+  "palette": [
+    "#34367C",
+    "#5357AA",
+    "#FCECBC",
+    "#F9BD1C",
+    "#CDABFC"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail1, Tail2, Tail3",
+    "Night-blue fox, cream muzzle, chest and belly, lilac paws",
+    "Single small golden squares on the body and legs",
+    "Tall ears, cream inside, golden tips",
+    "Glowing golden square eyes with a white glint: Neon-ready",
+    "One golden square on the forehead",
+    "Gold collar with a square lilac gem",
+    "3 thick tails stacked in a fan behind: Tail1 in the middle and highest, Tail2 left, Tail3 right, each with a cream band and a golden tip",
+    "Nothing above the head",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "Hub_Leaderboard_Frame",
+  "category": "Hub",
+  "size_studs": {
+    "w": 14.4,
+    "d": 3.15,
+    "h": 20.0
+  },
+  "voxel_studs": 0.9,
+  "palette": [
+    "#FEDC54",
+    "#F8AC06",
+    "#7C3F1E",
+    "#5C2C15",
+    "#2A314A",
+    "#E32324",
+    "#8C8DA3"
+  ],
+  "features": [
+    "Parts: Frame, Header, Panel",
+    "2 dark wood posts on 2-step grey stone feet, gold caps",
+    "Board with a thick gold frame, sticks out 1 block in front of the posts",
+    "Blank gold header strip across the top quarter and a blank dark navy panel below: both are SurfaceGui faces, keep them free of studs",
+    "Gold 3-point crown with a bronze base, centred on top",
+    "1 small red pennant on a dark pole above each post, both pointing inward",
+    "Back: plain wood planks with one darker crossbeam",
+    "Panel is about 11 wide x 9 high"
+  ],
+  "references": [
+    "MapReferences/Snipe_06_Hub_Leaderboards_And_GunShop.png",
+    "MapReferences/Snipe_01_Hub_Spawn_Plots_And_FirstGoal.png",
+    "MapReferences/ThrowAxe_02_Hub_WeaponShop_WeatherBoard_ExclusivePedestal.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

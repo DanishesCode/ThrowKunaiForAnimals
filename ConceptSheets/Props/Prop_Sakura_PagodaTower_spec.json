@@ -1,0 +1,29 @@
+{
+  "id": "Prop_Sakura_PagodaTower",
+  "category": "Props",
+  "size_studs": {
+    "w": 11.5,
+    "d": 11.5,
+    "h": 18.0
+  },
+  "voxel_studs": 0.75,
+  "palette": [
+    "#CC2B20",
+    "#9C1B15",
+    "#35435C",
+    "#FCEBCA",
+    "#F9BC1B",
+    "#FBD059"
+  ],
+  "features": [
+    "3 floors, each smaller than the one below",
+    "Red posts and beams, cream walls, yellow windows, Neon-ready",
+    "Dark blue-grey roof on every floor, raised corner blocks",
+    "Dark blue double door with gold handles on the front, bottom floor",
+    "Gold tip, 2-step grey stone base",
+    "The back has plain walls without windows"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

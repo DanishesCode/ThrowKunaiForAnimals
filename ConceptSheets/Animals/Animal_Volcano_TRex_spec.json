@@ -1,0 +1,33 @@
+{
+  "id": "Animal_Volcano_TRex",
+  "category": "Animals",
+  "size_studs": {
+    "w": 3.55,
+    "d": 5.85,
+    "h": 7.6
+  },
+  "voxel_studs": 0.29,
+  "palette": [
+    "#5AB32D",
+    "#1B6325",
+    "#F5E0A5",
+    "#C42D22",
+    "#F4F4F4",
+    "#20222A"
+  ],
+  "features": [
+    "Parts: Body, Head, ArmL, ArmR, LegL, LegR, Tail",
+    "Strong green body, cream belly",
+    "Huge square head, wide grin with one row of white square teeth, cream lower jaw, 2 dark nostrils",
+    "Black square eyes with a white glint block",
+    "Dark green plates from the head down the back to the tail",
+    "Red bandana: triangle in front, knot with 2 ends at the back",
+    "2 tiny arms with cream claws",
+    "2 big legs with 3 cream claws each",
+    "Thick tail straight back with dark green bands",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

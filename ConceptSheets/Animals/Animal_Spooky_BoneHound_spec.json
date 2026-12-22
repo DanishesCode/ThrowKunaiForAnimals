@@ -1,0 +1,32 @@
+{
+  "id": "Animal_Spooky_BoneHound",
+  "category": "Animals",
+  "size_studs": {
+    "w": 3.1,
+    "d": 3.9,
+    "h": 4.6
+  },
+  "voxel_studs": 0.22,
+  "palette": [
+    "#F9E8CA",
+    "#CBB693",
+    "#54435C",
+    "#7BF0C9",
+    "#D44939",
+    "#352D3B"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "Playful cream-white toy puppy",
+    "Big head with floppy ears, black square nose, wide open smile with a pink tongue",
+    "Mint square eyes in black frames: Neon-ready",
+    "4 wide cream rib bands round a dark purple middle",
+    "Red bandana, triangle in front",
+    "4 thick legs, tan paws",
+    "Tail of 4 loose-looking cream blocks that gets smaller, held up: keep the blocks touching",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

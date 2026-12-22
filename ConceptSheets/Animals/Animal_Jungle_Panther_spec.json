@@ -1,0 +1,32 @@
+{
+  "id": "Animal_Jungle_Panther",
+  "category": "Animals",
+  "size_studs": {
+    "w": 2.2,
+    "d": 5.1,
+    "h": 4.5
+  },
+  "voxel_studs": 0.25,
+  "palette": [
+    "#2F2344",
+    "#5D4D84",
+    "#55F1BA",
+    "#FDCC1E",
+    "#F5F5F5"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "Long low midnight-purple body with lighter purple square spots",
+    "Square head with short ears, black nose, 2 white whisker blocks on each side, 2 small white fangs",
+    "Glowing mint green square eyes: Neon-ready",
+    "Gold collar with a square mint gem in front",
+    "Gold band round each of the 4 ankles, lighter purple paws",
+    "Tail rises up behind and steps forward at the end",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png",
+    "MapReferences/Snipe_13_Biome_Jungle_TealGrid_Palms.png",
+    "AnimalReferences/04_Animal_Feathered_Serpent_Legendary_Reveal.png"
+  ]
+}

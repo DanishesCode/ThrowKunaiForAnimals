@@ -1,0 +1,45 @@
+{
+ "id": "Corridor_BiomeDivider_Pole",
+ "category": "Corridor",
+ "class": "prop",
+ "voxel_studs": 0.5,
+ "tris": 28,
+ "size_studs": {
+  "w": 1.5,
+  "d": 1.5,
+  "h": 43.0
+ },
+ "bbox_min": [
+  -0.75,
+  -0.5,
+  0.0
+ ],
+ "bbox_max": [
+  0.75,
+  1.0,
+  43.0
+ ],
+ "parts": [
+  {
+   "name": "Pole",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 28,
+   "dims": [
+    1.5,
+    1.5,
+    43.0
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "origin": "bottom centre",
+  "use": "X +-44.5 at every biome border, bottom Y -28"
+ },
+ "uv": "stud",
+ "tints": {}
+}

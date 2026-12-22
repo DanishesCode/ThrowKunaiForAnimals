@@ -1,0 +1,26 @@
+{
+  "id": "Prop_Desert_SandstonePillar",
+  "category": "Props",
+  "size_studs": {
+    "w": 5.8,
+    "d": 5.75,
+    "h": 13.0
+  },
+  "voxel_studs": 0.7,
+  "palette": [
+    "#E19944",
+    "#A4652D",
+    "#FEDD83",
+    "#855025",
+    "#39B1C3"
+  ],
+  "features": [
+    "Base of 2 square steps, dark below and pale above",
+    "Square column with 3 dark brown bands; the middle one has 3 turquoise tiles on the front and 1 on each side",
+    "Pale broken top, a staircase that climbs to the back corner, a few brown blocks showing",
+    "2 loose stone blocks on the base step at the front left, slightly turned: straight is fine"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

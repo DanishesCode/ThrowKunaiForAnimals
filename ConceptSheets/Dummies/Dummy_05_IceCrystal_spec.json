@@ -1,0 +1,33 @@
+{
+  "id": "Dummy_05_IceCrystal",
+  "category": "Dummies",
+  "size_studs": {
+    "w": 5.05,
+    "d": 2.3,
+    "h": 8.0
+  },
+  "voxel_studs": 0.27,
+  "palette": [
+    "#7DDCFC",
+    "#4BB6F4",
+    "#A5EDFD",
+    "#0C62D2",
+    "#E3F2FA"
+  ],
+  "features": [
+    "Parts: Base, Post, Torso, Head",
+    "Pale blue square ice head with 2 square deep blue eyes 2 x 2, no mouth",
+    "Crown of ice crystals: a tall pale one in the middle, 2 shorter blue ones on each side",
+    "White snow collar on the shoulders, dripping 1 to 2 blocks",
+    "Mid-blue ice torso in layers, narrowing to the post",
+    "Arms are clusters of bright blue crystals with 2 to 3 white icicles hanging under each",
+    "Target on the chest: square rings, sticks out 1 block, deep blue and white",
+    "Deep blue post on a 2-step ice base with snow on both steps",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "CoreLoopAndFeatureReferences/07_Progression_Training_Dummies_Knight.png",
+    "MapReferences/Snipe_02_Hub_NPCs_Yeti_And_BountyHunter.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

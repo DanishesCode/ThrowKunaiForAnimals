@@ -1,0 +1,33 @@
+{
+  "id": "Dummy_07_CyberMecha",
+  "category": "Dummies",
+  "size_studs": {
+    "w": 4.75,
+    "d": 3.2,
+    "h": 9.0
+  },
+  "voxel_studs": 0.27,
+  "palette": [
+    "#2353E3",
+    "#3CEAF6",
+    "#333E56",
+    "#D2DBF4",
+    "#ED349B"
+  ],
+  "features": [
+    "Parts: Base, Post, Torso, Head",
+    "Square steel head with blue side plates, one wide glowing cyan visor bar in a dark frame, 2 dark antennae with cyan tips",
+    "Blue and steel armoured torso with small glowing cyan light blocks on the chest and sides, 3 cyan bars down the back",
+    "Round blue shoulders with a grey bolt, short robot arm stubs with a cyan cuff",
+    "Target on the chest: square rings, sticks out 1 block, round stepped rings, cyan and hot pink",
+    "Steel piston post with a dark collar at the top and bottom",
+    "2-step base with cut corners, cyan light panels on the sides: build the slanted corners as steps",
+    "All cyan parts are Neon-ready",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "CoreLoopAndFeatureReferences/07_Progression_Training_Dummies_Knight.png",
+    "MapReferences/Snipe_02_Hub_NPCs_Yeti_And_BountyHunter.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

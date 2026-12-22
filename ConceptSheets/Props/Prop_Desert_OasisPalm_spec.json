@@ -1,0 +1,28 @@
+{
+  "id": "Prop_Desert_OasisPalm",
+  "category": "Props",
+  "size_studs": {
+    "w": 12.0,
+    "d": 12.0,
+    "h": 13.0
+  },
+  "voxel_studs": 0.75,
+  "palette": [
+    "#33AC2E",
+    "#126322",
+    "#A5E246",
+    "#C58B36",
+    "#6E451D",
+    "#0CBDED"
+  ],
+  "features": [
+    "Trunk of tan and brown bands that steps sideways twice, 3 blocks thick",
+    "Crown of 8 wide drooping fronds, dark green in the middle, lime tips",
+    "2 orange date bunches hang at the left and right of the trunk",
+    "Square sand rim 1 block high round a bright blue pond, trunk stands in the middle",
+    "Pairs of green reeds in the corners of the pond"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

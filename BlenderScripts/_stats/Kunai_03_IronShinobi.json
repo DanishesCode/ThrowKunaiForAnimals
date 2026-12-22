@@ -1,0 +1,100 @@
+{
+ "id": "Kunai_03_IronShinobi",
+ "category": "Kunais",
+ "class": "kunai",
+ "voxel_studs": 0.105,
+ "tris": 556,
+ "budget": 2500,
+ "size_studs": {
+  "w": 1.155,
+  "d": 3.99,
+  "h": 0.315
+ },
+ "bbox_min": [
+  -0.577,
+  0.0,
+  0.0
+ ],
+ "bbox_max": [
+  0.577,
+  3.99,
+  0.315
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": "X",
+ "symmetry_error": {
+  "X": 0.0
+ },
+ "parts": [
+  {
+   "name": "Blade",
+   "joint": [
+    0.0,
+    1.2075,
+    0.1575
+   ],
+   "tris": 244,
+   "dims": [
+    1.155,
+    2.205,
+    0.315
+   ]
+  },
+  {
+   "name": "Collar",
+   "joint": [
+    0.0,
+    1.2075,
+    0.1575
+   ],
+   "tris": 28,
+   "dims": [
+    0.525,
+    0.21,
+    0.315
+   ]
+  },
+  {
+   "name": "Handle",
+   "joint": [
+    0.0,
+    1.2075,
+    0.1575
+   ],
+   "tris": 172,
+   "dims": [
+    0.315,
+    0.735,
+    0.315
+   ]
+  },
+  {
+   "name": "Ring",
+   "joint": [
+    0.0,
+    1.2075,
+    0.1575
+   ],
+   "tris": 112,
+   "dims": [
+    0.735,
+    0.84,
+    0.315
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "grip_centre": "origin",
+  "blade_axis": "+Y in Blender",
+  "length_studs": 3.9899999999999998
+ },
+ "uv": "voxel",
+ "tints": {},
+ "glb": "Exports/GLB/Kunais/Kunai_03_IronShinobi.glb",
+ "render": "Exports/Renders/Kunais/Kunai_03_IronShinobi.png",
+ "compare": "BlenderScripts/_review/Kunai_03_IronShinobi_compare.png",
+ "seconds": 10.5
+}

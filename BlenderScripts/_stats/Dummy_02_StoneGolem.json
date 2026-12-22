@@ -1,0 +1,105 @@
+{
+ "id": "Dummy_02_StoneGolem",
+ "category": "Dummies",
+ "class": "dummy",
+ "voxel_studs": 0.28,
+ "tris": 840,
+ "budget": 3000,
+ "size_studs": {
+  "w": 4.76,
+  "d": 3.08,
+  "h": 7.56
+ },
+ "bbox_min": [
+  -2.38,
+  -1.4,
+  0.0
+ ],
+ "bbox_max": [
+  2.38,
+  1.68,
+  7.56
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": null,
+ "symmetry_error": null,
+ "parts": [
+  {
+   "name": "Base",
+   "joint": [
+    0.0,
+    0.14,
+    0.0
+   ],
+   "tris": 182,
+   "dims": [
+    4.76,
+    3.08,
+    1.4
+   ]
+  },
+  {
+   "name": "Post",
+   "joint": [
+    0.0,
+    0.14,
+    0.56
+   ],
+   "tris": 12,
+   "dims": [
+    0.84,
+    0.84,
+    1.96
+   ]
+  },
+  {
+   "name": "Torso",
+   "joint": [
+    0.0,
+    0.14,
+    2.24
+   ],
+   "tris": 470,
+   "dims": [
+    4.76,
+    2.24,
+    3.08
+   ]
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    0.14,
+    5.32
+   ],
+   "tris": 176,
+   "dims": [
+    2.52,
+    2.24,
+    2.24
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "target": {
+   "centre": [
+    0,
+    -1.12,
+    4.06
+   ],
+   "size": 1.96
+  },
+  "front": "-Y",
+  "joints": "Post on Base, Torso on Post (wobble pivot), Head on Torso"
+ },
+ "uv": "voxel",
+ "tints": {},
+ "glb": "Exports/GLB/Dummies/Dummy_02_StoneGolem.glb",
+ "render": "Exports/Renders/Dummies/Dummy_02_StoneGolem.png",
+ "compare": "BlenderScripts/_review/Dummy_02_StoneGolem_compare.png",
+ "seconds": 16.3
+}

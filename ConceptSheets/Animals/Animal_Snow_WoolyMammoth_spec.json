@@ -1,0 +1,34 @@
+{
+  "id": "Animal_Snow_WoolyMammoth",
+  "category": "Animals",
+  "size_studs": {
+    "w": 5.3,
+    "d": 7.45,
+    "h": 7.5
+  },
+  "voxel_studs": 0.3,
+  "palette": [
+    "#A5592C",
+    "#6D331A",
+    "#DC8C55",
+    "#FDE9C4",
+    "#95CCEE",
+    "#EDEBF5"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "Huge brown body in shaggy stepped fur layers, high domed head",
+    "White snow cap on the head and a snow patch on the back with drips",
+    "Long ringed trunk, curls forward and up at the tip",
+    "2 thick cream tusks: out, forward, then up",
+    "Black square eyes with a white glint block, ears flat on the sides with a tan middle",
+    "2 to 3 short pale blue icicles under the belly on each side",
+    "4 thick legs with cream toenails",
+    "Short shaggy tail hangs at the back",
+    "Left and right sides mirror each other apart from the trunk tip: build it straight"
+  ],
+  "references": [
+    "AnimalReferences/05_Animal_Wooly_Mammoth_Snow_Reveal.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

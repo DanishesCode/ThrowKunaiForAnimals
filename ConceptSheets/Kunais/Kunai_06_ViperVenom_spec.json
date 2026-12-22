@@ -1,0 +1,32 @@
+{
+  "id": "Kunai_06_ViperVenom",
+  "category": "Kunais",
+  "size_studs": {
+    "w": 1.1,
+    "d": 0.65,
+    "h": 4.2
+  },
+  "voxel_studs": 0.125,
+  "palette": [
+    "#44BB23",
+    "#146D29",
+    "#FCE10A",
+    "#A4E423",
+    "#7B35AB",
+    "#1E232C"
+  ],
+  "features": [
+    "Parts: Prongs, Head, Handle, Ring",
+    "Origin at the grip centre, prongs up in the sheet",
+    "2 lime green prongs, like a tuning fork, open gap between them, purple block tips, 3 yellow square scales on the front and back of each prong",
+    "Friendly green snake head at the collar: big yellow eyes with black pupils and a white glint, lime snout with 2 nostrils. Face on the front only",
+    "Near-black square handle, the green snake body winds round it 2 times as sloped bands: build them as steps",
+    "Plain yellow square scales along the body, each ONE square, never a plus or cross shape",
+    "Dark green ring with an open hole; the lime tail tip curls over the top of the hole",
+    "Left and right sides mirror each other apart from the winding body"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png",
+    "AnimationAndImpactReferences/10_Flight_Spinning_Weapon_3DDice_Tumble.png"
+  ]
+}

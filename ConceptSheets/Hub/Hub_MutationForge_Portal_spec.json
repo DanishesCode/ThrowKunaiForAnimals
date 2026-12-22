@@ -1,0 +1,32 @@
+{
+  "id": "Hub_MutationForge_Portal",
+  "category": "Hub",
+  "size_studs": {
+    "w": 17.55,
+    "d": 9.2,
+    "h": 24.0
+  },
+  "voxel_studs": 0.75,
+  "palette": [
+    "#1533AC",
+    "#0D2484",
+    "#FBC304",
+    "#E6A402",
+    "#7CF5FD",
+    "#D4ECFC"
+  ],
+  "features": [
+    "Tall dark blue arched shell, solid at the back, with a hollow alcove in front about 7 wide x 9 high x 4 deep",
+    "Thick gold stepped arch frame with 5 glowing cyan blocks set into it",
+    "Large octagon cyan gem in a gold ring above the arch, 1 smaller square cyan gem in gold on each side",
+    "Gold finial and 2 gold corner knobs, pale ice and snow blocks on every roof step",
+    "A cluster of 3 to 4 cyan ice crystals on each side, snow piles at the foot",
+    "Front platform with a glowing cyan ring on top (the animal stands here) and a small gold anvil emblem on its front",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "MapReferences/Snipe_04_Hub_FrostMachine_Portal_And_TrainingRange.png",
+    "MapReferences/Snipe_02_Hub_NPCs_Yeti_And_BountyHunter.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

@@ -1,0 +1,117 @@
+{
+ "id": "Corridor_BiomeDivider_Gate",
+ "category": "Corridor",
+ "class": "building",
+ "voxel_studs": 1.0,
+ "tris": 1404,
+ "budget": 10000,
+ "size_studs": {
+  "w": 90.0,
+  "d": 8.0,
+  "h": 34.0
+ },
+ "bbox_min": [
+  -45.0,
+  -4.0,
+  0.0
+ ],
+ "bbox_max": [
+  45.0,
+  4.0,
+  34.0
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": "X",
+ "symmetry_error": {
+  "X": 0.0
+ },
+ "parts": [
+  {
+   "name": "Pillars",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 1048,
+   "dims": [
+    90.0,
+    8.0,
+    26.0
+   ]
+  },
+  {
+   "name": "Beam",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 228,
+   "dims": [
+    90.0,
+    8.0,
+    12.0
+   ]
+  },
+  {
+   "name": "Plaque",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 40,
+   "dims": [
+    8.0,
+    8.0,
+    8.0
+   ]
+  },
+  {
+   "name": "Glow",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 88,
+   "dims": [
+    70.0,
+    4.0,
+    3.0
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "origin": "bottom centre, on the corridor floor",
+  "opening": {
+   "width": 68,
+   "height": 24
+  },
+  "plaque": {
+   "size": [
+    8,
+    8
+   ],
+   "centre": [
+    0,
+    0,
+    27
+   ],
+   "faces": "-Y and +Y, stud-free"
+  },
+  "neon": [
+   "Glow"
+  ]
+ },
+ "uv": "stud",
+ "tints": {},
+ "glb": "Exports/GLB/Corridor/Corridor_BiomeDivider_Gate.glb",
+ "render": "Exports/Renders/Corridor/Corridor_BiomeDivider_Gate.png",
+ "compare": "BlenderScripts/_review/Corridor_BiomeDivider_Gate_compare.png",
+ "seconds": 16.2
+}

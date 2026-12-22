@@ -1,0 +1,32 @@
+{
+  "id": "Kunai_10_HexShadow",
+  "category": "Kunais",
+  "size_studs": {
+    "w": 1.8,
+    "d": 0.5,
+    "h": 4.4
+  },
+  "voxel_studs": 0.13,
+  "palette": [
+    "#5A3E85",
+    "#34135D",
+    "#892AD2",
+    "#F1ABFE",
+    "#1E122C",
+    "#8C6EB9"
+  ],
+  "features": [
+    "Parts: Blades, Collar, Handle, Ring",
+    "Origin at the grip centre, point up in the sheet",
+    "3 dark purple blades from one collar: the middle one 6 blocks wide and tallest, the side ones half as tall and angled 40 degrees outward",
+    "1 glowing violet-pink rune line 1 block wide down the middle of each blade: Neon-ready",
+    "Paler purple hexagon collar with a glowing pink gem, front and back; build the slanted sides as steps",
+    "Near-black wrapped handle 4 blocks wide with 5 wrap ridges",
+    "Pale purple hexagon ring with an open hole",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png",
+    "AnimationAndImpactReferences/10_Flight_Spinning_Weapon_3DDice_Tumble.png"
+  ]
+}

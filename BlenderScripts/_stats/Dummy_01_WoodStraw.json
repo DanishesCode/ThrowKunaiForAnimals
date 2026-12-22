@@ -1,0 +1,107 @@
+{
+ "id": "Dummy_01_WoodStraw",
+ "category": "Dummies",
+ "class": "dummy",
+ "voxel_studs": 0.25,
+ "tris": 1080,
+ "budget": 3000,
+ "size_studs": {
+  "w": 4.25,
+  "d": 2.25,
+  "h": 7.75
+ },
+ "bbox_min": [
+  -2.125,
+  -1.0,
+  0.0
+ ],
+ "bbox_max": [
+  2.125,
+  1.25,
+  7.75
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": "X",
+ "symmetry_error": {
+  "X": 0.0
+ },
+ "parts": [
+  {
+   "name": "Base",
+   "joint": [
+    0.0,
+    0.125,
+    0.0
+   ],
+   "tris": 108,
+   "dims": [
+    3.25,
+    2.25,
+    0.75
+   ]
+  },
+  {
+   "name": "Post",
+   "joint": [
+    0.0,
+    0.125,
+    0.75
+   ],
+   "tris": 28,
+   "dims": [
+    0.75,
+    0.75,
+    1.25
+   ]
+  },
+  {
+   "name": "Torso",
+   "joint": [
+    0.0,
+    0.125,
+    1.5
+   ],
+   "tris": 580,
+   "dims": [
+    4.25,
+    1.75,
+    2.75
+   ]
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    0.125,
+    4.25
+   ],
+   "tris": 364,
+   "dims": [
+    2.25,
+    1.75,
+    3.75
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "front": "-Y",
+  "target": {
+   "centre": [
+    0,
+    -0.75,
+    3.125
+   ],
+   "size": 1.25
+  },
+  "joints": "Post on Base, Torso on Post (wobble pivot), Head on Torso"
+ },
+ "uv": "voxel",
+ "tints": {},
+ "glb": "Exports/GLB/Dummies/Dummy_01_WoodStraw.glb",
+ "render": "Exports/Renders/Dummies/Dummy_01_WoodStraw.png",
+ "compare": "BlenderScripts/_review/Dummy_01_WoodStraw_compare.png",
+ "seconds": 7.6
+}

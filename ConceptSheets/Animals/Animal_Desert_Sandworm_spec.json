@@ -1,0 +1,32 @@
+{
+  "id": "Animal_Desert_Sandworm",
+  "category": "Animals",
+  "size_studs": {
+    "w": 3.6,
+    "d": 4.7,
+    "h": 7.5
+  },
+  "voxel_studs": 0.33,
+  "palette": [
+    "#D3853E",
+    "#955425",
+    "#F3D293",
+    "#FDEBBC",
+    "#FC705A",
+    "#FDBC19"
+  ],
+  "features": [
+    "Parts: Body, Neck, Head, Tail",
+    "No legs. Thick ringed body rises out of a square ring of pale sand, 1 to 2 blocks high",
+    "Bands of tan and dark brown, body leans back and the head bends forward",
+    "Round open mouth, coral pink inside, one ring of 8 square cream teeth: a goofy yawn, not scary",
+    "2 black cube eyes with a white glint on top of the head",
+    "5 gold cube spikes in a row down the back",
+    "Small dark tail tip pokes out of the sand at the back",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/04_Animal_Feathered_Serpent_Legendary_Reveal.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

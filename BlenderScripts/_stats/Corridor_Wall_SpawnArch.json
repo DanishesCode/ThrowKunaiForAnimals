@@ -1,0 +1,121 @@
+{
+ "id": "Corridor_Wall_SpawnArch",
+ "category": "Corridor",
+ "class": "wall",
+ "voxel_studs": 1.0,
+ "tris": 636,
+ "budget": 2000,
+ "size_studs": {
+  "w": 30.0,
+  "d": 14.0,
+  "h": 44.0
+ },
+ "bbox_min": [
+  -15.0,
+  -2.0,
+  -1.0
+ ],
+ "bbox_max": [
+  15.0,
+  12.0,
+  43.0
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": null,
+ "symmetry_error": null,
+ "parts": [
+  {
+   "name": "Wall",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 116,
+   "dims": [
+    30.0,
+    12.0,
+    40.0
+   ]
+  },
+  {
+   "name": "Grass",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 12,
+   "dims": [
+    30.0,
+    13.0,
+    3.0
+   ]
+  },
+  {
+   "name": "Frame",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 344,
+   "dims": [
+    18.0,
+    2.0,
+    26.0
+   ]
+  },
+  {
+   "name": "Cave",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 164,
+   "dims": [
+    16.0,
+    5.0,
+    23.0
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "Wall and Grass are white: tint them, ColorMap = CheckerTile.png; Frame: tint, stud tile; Cave black",
+ "meta": {
+  "cave_anchor": [
+   0.0,
+   2.0,
+   0.0
+  ],
+  "doorway": {
+   "width": 14,
+   "height": 21,
+   "depth": 4
+  },
+  "tile_width": 30,
+  "face_plane": "y = 0",
+  "body_depth": 12,
+  "height": 43,
+  "checker": {
+   "parts": [
+    "Wall",
+    "Grass"
+   ],
+   "tile_studs": 6,
+   "square_studs": 3
+  }
+ },
+ "uv": "stud",
+ "tints": {
+  "Wall": "#854D33",
+  "Grass": "#5CC61E",
+  "Frame": "#75BCF3"
+ },
+ "glb": "Exports/GLB/Corridor/Corridor_Wall_SpawnArch.glb",
+ "render": "Exports/Renders/Corridor/Corridor_Wall_SpawnArch.png",
+ "compare": "BlenderScripts/_review/Corridor_Wall_SpawnArch_compare.png",
+ "seconds": 7.7
+}

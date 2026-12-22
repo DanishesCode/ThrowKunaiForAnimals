@@ -1,0 +1,45 @@
+{
+ "id": "Hub_Perimeter_Tree2",
+ "category": "Hub",
+ "class": "prop",
+ "voxel_studs": 1.0,
+ "tris": 324,
+ "size_studs": {
+  "w": 10.0,
+  "d": 10.0,
+  "h": 15.0
+ },
+ "bbox_min": [
+  -5.0,
+  -5.0,
+  0.0
+ ],
+ "bbox_max": [
+  5.0,
+  5.0,
+  15.0
+ ],
+ "parts": [
+  {
+   "name": "Hub_Perimeter_Tree2",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 324,
+   "dims": [
+    10.0,
+    10.0,
+    15.0
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "origin": "bottom centre",
+  "collision": "none; add a box collider only where players walk"
+ },
+ "uv": "stud",
+ "tints": {}
+}

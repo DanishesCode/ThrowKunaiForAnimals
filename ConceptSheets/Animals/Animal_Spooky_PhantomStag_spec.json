@@ -1,0 +1,32 @@
+{
+  "id": "Animal_Spooky_PhantomStag",
+  "category": "Animals",
+  "size_studs": {
+    "w": 3.75,
+    "d": 4.8,
+    "h": 8.0
+  },
+  "voxel_studs": 0.3,
+  "palette": [
+    "#A4C6FC",
+    "#839AF6",
+    "#E3F2FD",
+    "#8D63F3",
+    "#6BF9FD",
+    "#33226D"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "Pale blue body that fades to violet and dark violet at the legs",
+    "White chest ruff, white muzzle, dark nose",
+    "Glowing cyan square eyes: Neon-ready",
+    "Violet stepped mane over the neck and shoulders, like a small cape",
+    "Pale branching antlers, 3 points per side, each with a glowing cyan block group: build the tips as simple 2 x 2 cubes",
+    "4 long slim legs",
+    "Short white tail in steps",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

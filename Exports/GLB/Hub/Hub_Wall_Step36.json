@@ -1,0 +1,74 @@
+{
+ "id": "Hub_Wall_Step36",
+ "category": "Hub",
+ "class": "wall",
+ "voxel_studs": 1.0,
+ "tris": 122,
+ "size_studs": {
+  "w": 36.0,
+  "d": 13.0,
+  "h": 15.0
+ },
+ "bbox_min": [
+  -18.0,
+  -1.0,
+  0.0
+ ],
+ "bbox_max": [
+  18.0,
+  12.0,
+  15.0
+ ],
+ "parts": [
+  {
+   "name": "Wall",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 12,
+   "dims": [
+    36.0,
+    12.0,
+    12.0
+   ]
+  },
+  {
+   "name": "Grass",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 110,
+   "dims": [
+    36.0,
+    13.0,
+    9.0
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "origin": "bottom centre of the face",
+  "face": "-Y (Roblox -Z)",
+  "width": 36,
+  "height": 15,
+  "depth": 12,
+  "checker": {
+   "parts": [
+    "Wall",
+    "Grass"
+   ],
+   "tile_studs": 6,
+   "square_studs": 3
+  },
+  "use": "hub wall at Y 0, terraces at Y 13 and Y 26, each 12 further back"
+ },
+ "uv": "stud",
+ "tints": {
+  "Wall": "#4A3048",
+  "Grass": "#36AD17"
+ }
+}

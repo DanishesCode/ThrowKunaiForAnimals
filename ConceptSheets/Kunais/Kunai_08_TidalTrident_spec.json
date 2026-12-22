@@ -1,0 +1,32 @@
+{
+  "id": "Kunai_08_TidalTrident",
+  "category": "Kunais",
+  "size_studs": {
+    "w": 1.55,
+    "d": 0.45,
+    "h": 4.2
+  },
+  "voxel_studs": 0.12,
+  "palette": [
+    "#07A5DA",
+    "#046AB4",
+    "#FC7A65",
+    "#F4BEA2",
+    "#F2E8D2",
+    "#FCC634"
+  ],
+  "features": [
+    "Parts: Prongs, Collar, Handle, Ring",
+    "Origin at the grip centre, point up in the sheet",
+    "3 sea-blue prongs, lighter at the top and darker at the base: the middle one 4 blocks wide and tallest, the side ones curve up in steps",
+    "A cream wave stripe 2 blocks high across each prong",
+    "Cream scallop shell collar with stepped ribs and pink lower edges; 1 gold pearl on the front only",
+    "Coral-pink handle 3 to 4 blocks wide with 2 pairs of short upturned coral branches with pale tips",
+    "Round ring 9 x 8, light blue on top, cream band in the middle, dark blue below, open hole",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png",
+    "AnimationAndImpactReferences/10_Flight_Spinning_Weapon_3DDice_Tumble.png"
+  ]
+}

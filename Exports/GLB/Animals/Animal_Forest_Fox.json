@@ -1,0 +1,159 @@
+{
+ "id": "Animal_Forest_Fox",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.25,
+ "tris": 700,
+ "size_studs": {
+  "w": 2.25,
+  "d": 3.75,
+  "h": 4.25
+ },
+ "bbox_min": [
+  -1.125,
+  -1.75,
+  0.0
+ ],
+ "bbox_max": [
+  1.125,
+  2.0,
+  4.25
+ ],
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.5,
+    0.0
+   ],
+   "tris": 156,
+   "dims": [
+    2.25,
+    1.75,
+    1.75
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -0.25,
+    2.25
+   ],
+   "tris": 252,
+   "dims": [
+    2.25,
+    2.0,
+    2.25
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFL",
+   "joint": [
+    0.625,
+    0.0,
+    1.0
+   ],
+   "tris": 38,
+   "dims": [
+    0.5,
+    0.5,
+    1.25
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFR",
+   "joint": [
+    -0.625,
+    0.0,
+    1.0
+   ],
+   "tris": 38,
+   "dims": [
+    0.5,
+    0.5,
+    1.25
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBL",
+   "joint": [
+    0.625,
+    1.0,
+    1.0
+   ],
+   "tris": 38,
+   "dims": [
+    0.5,
+    0.5,
+    1.25
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBR",
+   "joint": [
+    -0.625,
+    1.0,
+    1.0
+   ],
+   "tris": 38,
+   "dims": [
+    0.5,
+    0.5,
+    1.25
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    1.25,
+    1.75
+   ],
+   "tris": 140,
+   "dims": [
+    1.25,
+    1.0,
+    2.75
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body"
+  },
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegFL": "Body",
+  "LegFR": "Body",
+  "LegBL": "Body",
+  "LegBR": "Body",
+  "Tail": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 260,
+  "CutBack": 252
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0
+}

@@ -1,0 +1,31 @@
+{
+  "id": "Animal_Alien_VoidWalker",
+  "category": "Animals",
+  "size_studs": {
+    "w": 2.6,
+    "d": 3.4,
+    "h": 9.0
+  },
+  "voxel_studs": 0.3,
+  "palette": [
+    "#32235D",
+    "#8952FB",
+    "#FD8CEB",
+    "#3CE8FA",
+    "#F8F9FA"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "Dark indigo round body high up on 4 very long thin legs, 1 to 1.5 blocks thick",
+    "Round head with one big glowing cyan square eye with a white glint, tiny smile with 2 small teeth: Neon-ready",
+    "2 violet horns that curve out and up",
+    "Violet square spiral on the chest, single white squares on the body",
+    "Glowing violet knee blocks, pink feet",
+    "The legs stand at the 4 corners: 2 in front, 2 behind; the FRONT view shows all 4 side by side",
+    "Thin violet tail in steps with a pink tip",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "Animal_Jungle_Toucan",
+  "category": "Animals",
+  "size_studs": {
+    "w": 2.25,
+    "d": 3.2,
+    "h": 4.5
+  },
+  "voxel_studs": 0.27,
+  "palette": [
+    "#23222D",
+    "#EBEBED",
+    "#F4760D",
+    "#FBC51B",
+    "#DC2F1E",
+    "#34B6F4"
+  ],
+  "features": [
+    "Parts: Body, Head, WingL, WingR, LegL, LegR, Tail",
+    "Stands upright: black body, white bib from the chin to the middle of the chest",
+    "Huge beak 4 blocks wide, sticks out 8 blocks: orange at the face, yellow in the middle, red tip",
+    "Sky-blue square ring round each eye, black eyes with a white glint",
+    "2 folded black wings with blue tips, flat on the sides",
+    "2 short blue legs, feet with toes in front",
+    "Short square tail, black on top and red underneath",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png",
+    "MapReferences/Snipe_13_Biome_Jungle_TealGrid_Palms.png",
+    "AnimalReferences/04_Animal_Feathered_Serpent_Legendary_Reveal.png"
+  ]
+}

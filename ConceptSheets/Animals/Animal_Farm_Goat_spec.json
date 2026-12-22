@@ -1,0 +1,35 @@
+{
+  "id": "Animal_Farm_Goat",
+  "category": "Animals",
+  "size_studs": {
+    "w": 2.7,
+    "d": 3.45,
+    "h": 5.5
+  },
+  "voxel_studs": 0.35,
+  "palette": [
+    "#F1DDC3",
+    "#D1A26C",
+    "#5D3A26",
+    "#FAF1E4",
+    "#5BA59D",
+    "#252027"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "4 tan legs, 2 x 2 blocks, black hooves 1 block high",
+    "Tan box body with a cream belly and cream chest panel",
+    "Tall square head, cream muzzle 4 wide x 3 high that sticks out 2 blocks, 2-step cream beard",
+    "2 dark brown horns, 2 blocks thick, curving up and back in 3 steps and leaning outward",
+    "Tan ears droop sideways in 2 steps",
+    "White eyes 2 x 2 with a black pupil on the outer side of the picture: mirror the pupils",
+    "Teal scarf 1.5 blocks high round the neck with one hanging tail: centre the tail on the chest",
+    "Short upright tail",
+    "Left and right sides mirror each other, apart from the scarf tail as drawn"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png",
+    "AnimalReferences/12_Animal_Index_Farm_Chick_Bull_Silhouettes.png",
+    "MapReferences/Snipe_10_Biome_Farm_GreenStuds_Trees_Fences.png"
+  ]
+}

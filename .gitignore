@@ -5,3 +5,6 @@
 __pycache__/
 *.rbxl.lock
 .agents/
+
+# Throwaway check renders, made again by the build scripts
+BlenderScripts/_review/

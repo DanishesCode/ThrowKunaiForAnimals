@@ -1,0 +1,31 @@
+{
+  "id": "Animal_Desert_FennecFox",
+  "category": "Animals",
+  "size_studs": {
+    "w": 2.45,
+    "d": 2.8,
+    "h": 3.8
+  },
+  "voxel_studs": 0.22,
+  "palette": [
+    "#FACA84",
+    "#E4AB63",
+    "#FDF0D3",
+    "#FC92A5",
+    "#2AC5C4",
+    "#3B2F3D"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "Small sandy body, cream chest strip",
+    "Huge upright ears, taller than the head, pink inside, stepped outer edge",
+    "Black square eyes with a white glint in dark patches, cream muzzle, black nose, small pink tongue",
+    "Turquoise scarf 1 block high round the neck, one end hangs on the chest",
+    "4 short legs with cream paws",
+    "Thick tail rises behind in steps, dark tip",
+    "Left and right sides mirror each other apart from the scarf end"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

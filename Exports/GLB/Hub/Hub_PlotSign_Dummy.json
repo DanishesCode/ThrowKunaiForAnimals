@@ -1,0 +1,45 @@
+{
+ "id": "Hub_PlotSign_Dummy",
+ "category": "Hub",
+ "class": "prop",
+ "voxel_studs": 0.5,
+ "tris": 148,
+ "size_studs": {
+  "w": 7.0,
+  "d": 7.0,
+  "h": 0.5
+ },
+ "bbox_min": [
+  -3.5,
+  -3.5,
+  0.0
+ ],
+ "bbox_max": [
+  3.5,
+  3.5,
+  0.5
+ ],
+ "parts": [
+  {
+   "name": "Pad",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 148,
+   "dims": [
+    7.0,
+    7.0,
+    0.5
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "origin": "bottom centre",
+  "use": "beside the dummy, outside the plot"
+ },
+ "uv": "stud",
+ "tints": {}
+}

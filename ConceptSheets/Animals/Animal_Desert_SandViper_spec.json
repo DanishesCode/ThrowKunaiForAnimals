@@ -1,0 +1,31 @@
+{
+  "id": "Animal_Desert_SandViper",
+  "category": "Animals",
+  "size_studs": {
+    "w": 2.3,
+    "d": 3.4,
+    "h": 3.6
+  },
+  "voxel_studs": 0.25,
+  "palette": [
+    "#F7BD62",
+    "#E2A34B",
+    "#FDE3B3",
+    "#7C461B",
+    "#5CC52D",
+    "#342A2E"
+  ],
+  "features": [
+    "Parts: Body, Neck, Head, Tail",
+    "No legs. Low body coil on the ground, 2 blocks high, longer than it is wide",
+    "Neck rises from the front of the coil, cream belly plates down the front",
+    "Wide flat head, 2 square horn blocks on top, bright green eyes with a black frame and white glint, cream jaw, pink forked tongue",
+    "Brown square patches on the coil, wide brown stripe down the back of the neck",
+    "Tail tip stands up at the back with 2 brown bands",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/04_Animal_Feathered_Serpent_Legendary_Reveal.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

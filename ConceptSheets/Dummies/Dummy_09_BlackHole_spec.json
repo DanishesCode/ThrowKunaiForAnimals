@@ -1,0 +1,35 @@
+{
+  "id": "Dummy_09_BlackHole",
+  "category": "Dummies",
+  "size_studs": {
+    "w": 5.3,
+    "d": 3.5,
+    "h": 9.5
+  },
+  "voxel_studs": 0.23,
+  "palette": [
+    "#1B1524",
+    "#2F2363",
+    "#FDFCFD",
+    "#FECC84",
+    "#8B52F2",
+    "#5B35B3",
+    "#826CC5"
+  ],
+  "features": [
+    "Parts: Base, Post, Torso, Head",
+    "Head is a big jet-black stepped sphere with 2 small white square eyes",
+    "1 glowing ring round the head, white with a pale orange edge, 2 to 3 blocks high, tilted: higher on the right of the FRONT view. Build it as one stepped ring: Neon-ready",
+    "Dark indigo torso with a few scattered white stars, each ONE single square block (never a plus or cross shape)",
+    "Purple swirl band: a sloped band low on the front and sides that ends in a big spiral on the back",
+    "Lilac rock arm stubs that touch the shoulders",
+    "Target on the chest: square rings, sticks out 1 block, round stepped rings, white and purple",
+    "Post with a purple stepped spiral",
+    "Round 3-step dark base with a glowing white band round the lowest step"
+  ],
+  "references": [
+    "CoreLoopAndFeatureReferences/07_Progression_Training_Dummies_Knight.png",
+    "MapReferences/Snipe_02_Hub_NPCs_Yeti_And_BountyHunter.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

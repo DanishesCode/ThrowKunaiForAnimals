@@ -1,0 +1,31 @@
+{
+  "id": "Animal_Volcano_Triceratops",
+  "category": "Animals",
+  "size_studs": {
+    "w": 4.0,
+    "d": 5.5,
+    "h": 5.2
+  },
+  "voxel_studs": 0.27,
+  "palette": [
+    "#4692B6",
+    "#2D6C93",
+    "#F1DCB2",
+    "#EE7C2B",
+    "#E5E3E1",
+    "#26242F"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "Heavy blue body, darker blue squares on the back",
+    "Big square frill standing up behind the head, orange stepped edge, 7 cream square spots, the same on the back of the frill",
+    "2 long cream horns above the eyes, 1 short cream horn on the nose",
+    "Cream beak with a small smile, black square eyes with a white glint block",
+    "4 thick legs with cream toenails",
+    "Thick darker blue tail, straight back in steps",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "Animal_Swamp_Alligator",
+  "category": "Animals",
+  "size_studs": {
+    "w": 2.9,
+    "d": 6.0,
+    "h": 3.4
+  },
+  "voxel_studs": 0.24,
+  "palette": [
+    "#619B2C",
+    "#2C5C20",
+    "#E3DB7D",
+    "#ECEBE9",
+    "#F3A523",
+    "#1E1925"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "Long low green body, pale yellow belly",
+    "Darker green ridge plates down the back and tail",
+    "Long wide flat snout, open grin: small square white teeth, orange inside, 2 dark nostrils",
+    "2 raised eyes on top of the head, black with a white glint",
+    "Light green water lily leaf 1 block thick on the back",
+    "4 short legs with pale feet",
+    "Tail tapers straight back, about a third of the length",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

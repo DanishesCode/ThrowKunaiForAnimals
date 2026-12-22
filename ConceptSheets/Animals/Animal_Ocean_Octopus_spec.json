@@ -1,0 +1,31 @@
+{
+  "id": "Animal_Ocean_Octopus",
+  "category": "Animals",
+  "size_studs": {
+    "w": 4.55,
+    "d": 4.55,
+    "h": 4.8
+  },
+  "voxel_studs": 0.27,
+  "palette": [
+    "#F54D8A",
+    "#C32E64",
+    "#FCC5DB",
+    "#FCCC36",
+    "#ECECEE",
+    "#23212A"
+  ],
+  "features": [
+    "Parts: Body, Arm1, Arm2, Arm3, Arm4, Arm5, Arm6, Arm7, Arm8",
+    "Big round pink head in steps, paler pink spots on top",
+    "Black square eyes with a white glint block, open happy smile",
+    "Small yellow cap with a white band",
+    "8 thick arms all round: 2 in front, 2 at the back, 2 on each side, tips turned up",
+    "Pale pink sucker blocks on the underside of each arm",
+    "Left and right sides mirror each other",
+    "Round shape: build the body as deep as it is wide, even where the RIGHT view is drawn narrower"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "Hub_PlotFence_Modular",
+  "category": "Hub",
+  "size_studs": {
+    "w": 8.05,
+    "d": 1.85,
+    "h": 6.4
+  },
+  "voxel_studs": 0.35,
+  "palette": [
+    "#A35626",
+    "#753716",
+    "#633018",
+    "#DA8845",
+    "#FEE93C"
+  ],
+  "features": [
+    "Parts: Post, Lantern, Fence",
+    "Module 8 wide: corner post on the left, 4-plank run to the right; 6 modules fill one 48-stud plot side",
+    "Post 2.3 wide, dark wood, with a glowing yellow lantern box (4 lit sides) and a 2-step wood cap",
+    "2 dark rails, 4 tan planks with stepped hexagon tops, a dark edge on top of each plank",
+    "The right end is flat: the next post or the gate closes it",
+    "Lantern glass is a separate Neon-ready part"
+  ],
+  "references": [
+    "MapReferences/ThrowAxe_04_Hub_FreeGift_Pedestal_And_PlotSign.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

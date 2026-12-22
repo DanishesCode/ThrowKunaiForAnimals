@@ -1,0 +1,147 @@
+{
+ "id": "Dummy_07_CyberMecha",
+ "category": "Dummies",
+ "class": "dummy",
+ "voxel_studs": 0.28,
+ "tris": 1652,
+ "size_studs": {
+  "w": 4.76,
+  "d": 2.52,
+  "h": 8.96
+ },
+ "bbox_min": [
+  -2.38,
+  -1.12,
+  0.0
+ ],
+ "bbox_max": [
+  2.38,
+  1.4,
+  8.96
+ ],
+ "parts": [
+  {
+   "name": "Base",
+   "joint": [
+    0.0,
+    0.14,
+    0.0
+   ],
+   "tris": 324,
+   "dims": [
+    4.2,
+    2.52,
+    1.12
+   ]
+  },
+  {
+   "name": "Post",
+   "joint": [
+    0.0,
+    0.14,
+    0.84
+   ],
+   "tris": 188,
+   "dims": [
+    1.4,
+    1.4,
+    2.24
+   ]
+  },
+  {
+   "name": "Torso",
+   "joint": [
+    0.0,
+    0.14,
+    2.8
+   ],
+   "tris": 576,
+   "dims": [
+    4.76,
+    2.24,
+    3.36
+   ]
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    0.14,
+    6.16
+   ],
+   "tris": 180,
+   "dims": [
+    2.52,
+    1.96,
+    2.52
+   ]
+  },
+  {
+   "name": "BaseGlow",
+   "joint": [
+    0.0,
+    0.14,
+    0.0
+   ],
+   "tris": 80,
+   "dims": [
+    4.2,
+    2.52,
+    0.28
+   ]
+  },
+  {
+   "name": "TorsoGlow",
+   "joint": [
+    0.0,
+    0.14,
+    2.8
+   ],
+   "tris": 252,
+   "dims": [
+    4.2,
+    2.24,
+    1.96
+   ]
+  },
+  {
+   "name": "HeadGlow",
+   "joint": [
+    0.0,
+    0.14,
+    6.16
+   ],
+   "tris": 52,
+   "dims": [
+    1.4,
+    1.12,
+    1.96
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "target": {
+   "centre": [
+    0,
+    -1.12,
+    4.62
+   ],
+   "size": 1.96
+  },
+  "front": "-Y",
+  "joints": "Post on Base, Torso on Post (wobble pivot), Head on Torso",
+  "neon": [
+   "BaseGlow",
+   "TorsoGlow",
+   "HeadGlow"
+  ],
+  "parents": {
+   "BaseGlow": "Base",
+   "TorsoGlow": "Torso",
+   "HeadGlow": "Head"
+  }
+ },
+ "uv": "voxel",
+ "tints": {}
+}

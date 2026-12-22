@@ -1,0 +1,32 @@
+{
+  "id": "Animal_Swamp_SwampHydra",
+  "category": "Animals",
+  "size_studs": {
+    "w": 4.6,
+    "d": 6.4,
+    "h": 7.2
+  },
+  "voxel_studs": 0.29,
+  "palette": [
+    "#329460",
+    "#155437",
+    "#D6E27D",
+    "#FA991B",
+    "#75F15B",
+    "#142223"
+  ],
+  "features": [
+    "Parts: Body, HeadL, HeadM, HeadR, LegFL, LegFR, LegBL, LegBR, Tail",
+    "Strong teal-green body, lighter green shoulder blocks, pale yellow belly",
+    "3 long necks in a fan, the middle one a little taller, each with pale belly plates",
+    "3 heads alike: square snout, small smile, yellow square eyes with a dark pupil, orange fins on the outer sides",
+    "Orange square plates down the back of each neck and along the back and tail",
+    "4 thick legs with dark green feet",
+    "Thick tail with orange plates",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/04_Animal_Feathered_Serpent_Legendary_Reveal.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

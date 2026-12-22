@@ -1,0 +1,35 @@
+{
+  "id": "Animal_Forest_Moose",
+  "category": "Animals",
+  "size_studs": {
+    "w": 4.25,
+    "d": 5.65,
+    "h": 8.0
+  },
+  "voxel_studs": 0.35,
+  "palette": [
+    "#743F25",
+    "#4B291A",
+    "#DFA76C",
+    "#F3D39C",
+    "#BD8653",
+    "#539423"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "Tall dark brown body with a stepped shoulder hump, highest behind the head",
+    "Long square tan muzzle that sticks out 5 blocks, 2 large brown nostrils",
+    "Stepped tan chin beard hanging 3 blocks",
+    "Black square eyes with a white glint block",
+    "Wide cream antlers, one flat piece per side with 3 to 4 points up, 2 blocks thick",
+    "Green moss hanging from the outer end of each antler",
+    "4 long legs with cream socks and dark hooves",
+    "No tail shows in the sheet: add a dark stub 2 x 2 blocks at the back",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png",
+    "MapReferences/Snipe_11_Biome_Forest_PinkTrees_Mushrooms.png",
+    "AnimalReferences/12_Animal_Index_Farm_Chick_Bull_Silhouettes.png"
+  ]
+}

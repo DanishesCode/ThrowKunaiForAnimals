@@ -1,0 +1,36 @@
+{
+  "id": "Animal_Jungle_JadeAnaconda",
+  "category": "Animals",
+  "size_studs": {
+    "w": 3.05,
+    "d": 3.2,
+    "h": 5.0
+  },
+  "voxel_studs": 0.22,
+  "palette": [
+    "#44CB8C",
+    "#178A59",
+    "#C2F4C5",
+    "#FCC414",
+    "#0A533C",
+    "#FA443D"
+  ],
+  "features": [
+    "Parts: Body, Neck, Head, Tail",
+    "No legs. 2 stacked rings of body lie flat on the ground, the lower one wider",
+    "Neck rises straight up from the front of the coil, 4 blocks wide",
+    "Wedge-shaped head that sticks out 5 blocks, widest at the back, with a small gold crest on top",
+    "Glowing red square eyes with a paler glint: friendly cartoon look",
+    "Short forked red tongue",
+    "Dark green plus-shaped patches along the coil and a dark stripe up the back of the neck",
+    "Gold bands: 3 on the neck, and one every 5 to 6 blocks on the coil",
+    "Pale mint belly on the front of the neck and coil",
+    "Tail tip sticks up at the back of the coil with a gold band",
+    "Left and right sides mirror each other apart from the coil overlap"
+  ],
+  "references": [
+    "AnimalReferences/04_Animal_Feathered_Serpent_Legendary_Reveal.png",
+    "MapReferences/Snipe_13_Biome_Jungle_TealGrid_Palms.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

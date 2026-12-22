@@ -1,0 +1,75 @@
+{
+ "id": "Hub_WeatherForecast_Board",
+ "category": "Hub",
+ "class": "building",
+ "voxel_studs": 0.5,
+ "tris": 184,
+ "budget": 10000,
+ "size_studs": {
+  "w": 13.0,
+  "d": 3.0,
+  "h": 10.5
+ },
+ "bbox_min": [
+  -6.5,
+  -1.5,
+  0.0
+ ],
+ "bbox_max": [
+  6.5,
+  1.5,
+  10.5
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": "X",
+ "symmetry_error": {
+  "X": 0.0
+ },
+ "parts": [
+  {
+   "name": "Board",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 164,
+   "dims": [
+    13.0,
+    3.0,
+    10.5
+   ]
+  },
+  {
+   "name": "Panel",
+   "joint": [
+    0.0,
+    -0.75,
+    5.75
+   ],
+   "tris": 20,
+   "dims": [
+    11.0,
+    0.5,
+    7.0
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "untinted; Panel is one flat part for header and screen, front face -Z",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y",
+  "panel": {
+   "width": 11,
+   "height": 7
+  }
+ },
+ "uv": "stud",
+ "tints": {},
+ "glb": "Exports/GLB/Hub/Hub_WeatherForecast_Board.glb",
+ "render": "Exports/Renders/Hub/Hub_WeatherForecast_Board.png",
+ "compare": "BlenderScripts/_review/Hub_WeatherForecast_Board_compare.png",
+ "seconds": 3.5
+}

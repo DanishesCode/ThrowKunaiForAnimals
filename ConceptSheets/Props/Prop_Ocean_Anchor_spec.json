@@ -1,0 +1,28 @@
+{
+  "id": "Prop_Ocean_Anchor",
+  "category": "Props",
+  "size_studs": {
+    "w": 5.7,
+    "d": 2.5,
+    "h": 9.0
+  },
+  "voxel_studs": 0.35,
+  "palette": [
+    "#8A99B2",
+    "#5C6981",
+    "#ADBBCE",
+    "#F5A345",
+    "#54A333"
+  ],
+  "features": [
+    "Upright ship anchor: square ring with a hole on top, thick grey shaft",
+    "Short wooden beam with thick ends under the ring, brown",
+    "2 curved arms at the bottom with flat stepped points",
+    "Tan rope winds round the shaft 2 to 3 times",
+    "2 short green seaweed strands hang from the beam, 1 orange starfish on the front",
+    "Low sand heap at the foot"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

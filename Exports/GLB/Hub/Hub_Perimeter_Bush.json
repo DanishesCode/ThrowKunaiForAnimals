@@ -1,0 +1,45 @@
+{
+ "id": "Hub_Perimeter_Bush",
+ "category": "Hub",
+ "class": "prop",
+ "voxel_studs": 1.0,
+ "tris": 176,
+ "size_studs": {
+  "w": 8.0,
+  "d": 6.0,
+  "h": 4.0
+ },
+ "bbox_min": [
+  -4.0,
+  -3.0,
+  0.0
+ ],
+ "bbox_max": [
+  4.0,
+  3.0,
+  4.0
+ ],
+ "parts": [
+  {
+   "name": "Hub_Perimeter_Bush",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 176,
+   "dims": [
+    8.0,
+    6.0,
+    4.0
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "origin": "bottom centre",
+  "collision": "none; add a box collider only where players walk"
+ },
+ "uv": "stud",
+ "tints": {}
+}

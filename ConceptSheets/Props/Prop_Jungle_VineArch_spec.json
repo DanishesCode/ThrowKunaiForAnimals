@@ -1,0 +1,30 @@
+{
+  "id": "Prop_Jungle_VineArch",
+  "category": "Props",
+  "size_studs": {
+    "w": 12.25,
+    "d": 3.55,
+    "h": 14.0
+  },
+  "voxel_studs": 0.5,
+  "palette": [
+    "#7A8E82",
+    "#657A6E",
+    "#4CAD35",
+    "#267B32",
+    "#EB648E",
+    "#455C53"
+  ],
+  "features": [
+    "Stone archway: 2 pillars on 2-step feet and a thick stepped arch, open in the middle so players can walk through",
+    "Mixed light and dark grey-green stones",
+    "Stone plate in the middle of the arch with a simple pale sun mark, front only",
+    "Leaves over the top, vines 1 block wide hang into the opening at different lengths",
+    "Pink plus-shaped flowers: 2 on the arch and 1 on each pillar"
+  ],
+  "references": [
+    "MapReferences/Snipe_13_Biome_Jungle_TealGrid_Palms.png",
+    "MapReferences/ThrowAxe_06_Corridor_WallArches_BiomeStrips.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

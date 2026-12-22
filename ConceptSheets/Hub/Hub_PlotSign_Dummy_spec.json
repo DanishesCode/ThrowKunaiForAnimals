@@ -1,0 +1,29 @@
+{
+  "id": "Hub_PlotSign_Dummy",
+  "category": "Hub",
+  "size_studs": {
+    "w": 7.25,
+    "d": 1.25,
+    "h": 9.0
+  },
+  "voxel_studs": 0.5,
+  "palette": [
+    "#945322",
+    "#7A411A",
+    "#D9922F",
+    "#BD7229",
+    "#C42B1E",
+    "#E2D3C6"
+  ],
+  "features": [
+    "Parts: Sign, Panel",
+    "Same sign as Hub_PlotSign_Expand with a lighter wood roof strip",
+    "Red and white square target emblem, centred on top",
+    "Blank golden panel for a SurfaceGui (keep it free of studs)",
+    "Front and back look the same"
+  ],
+  "references": [
+    "MapReferences/Snipe_01_Hub_Spawn_Plots_And_FirstGoal.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

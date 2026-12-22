@@ -1,0 +1,28 @@
+{
+  "id": "Prop_Jungle_GiantFlower",
+  "category": "Props",
+  "size_studs": {
+    "w": 4.85,
+    "d": 3.85,
+    "h": 6.0
+  },
+  "voxel_studs": 0.33,
+  "palette": [
+    "#CD1A60",
+    "#F9CA2B",
+    "#FDB4D5",
+    "#2A9D35",
+    "#1A6C2B"
+  ],
+  "features": [
+    "5 wide stepped petals, hot pink with a lighter pink edge and pale square spots",
+    "The top petal stands up, the others open forward and sideways like a bowl",
+    "Stepped yellow cone in the middle",
+    "Thick green stem, 6 broad stepped leaves flat on the ground"
+  ],
+  "references": [
+    "MapReferences/Snipe_13_Biome_Jungle_TealGrid_Palms.png",
+    "MapReferences/ThrowAxe_06_Corridor_WallArches_BiomeStrips.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

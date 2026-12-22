@@ -1,0 +1,74 @@
+{
+ "id": "Hub_LaunchStrip_Platform",
+ "category": "Hub",
+ "class": "tile",
+ "voxel_studs": 1.0,
+ "tris": 200,
+ "budget": 2000,
+ "size_studs": {
+  "w": 90.0,
+  "d": 12.0,
+  "h": 2.0
+ },
+ "bbox_min": [
+  -45.0,
+  -6.0,
+  0.0
+ ],
+ "bbox_max": [
+  45.0,
+  6.0,
+  2.0
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": null,
+ "symmetry_error": null,
+ "parts": [
+  {
+   "name": "Slab",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 188,
+   "dims": [
+    90.0,
+    11.0,
+    2.0
+   ]
+  },
+  {
+   "name": "Strip",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 12,
+   "dims": [
+    90.0,
+    1.0,
+    2.0
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "origin": "bottom centre of the slab; the top is 2 studs above it",
+  "orientation": "glowing line on +Y (Roblox +Z, hub side)",
+  "neon": [
+   "Strip"
+  ],
+  "tint": "none: colours are baked",
+  "use": "one piece at (0, -2, 6): top at Y 0, flush with the lawn"
+ },
+ "uv": "stud",
+ "tints": {},
+ "glb": "Exports/GLB/Hub/Hub_LaunchStrip_Platform.glb",
+ "render": "Exports/Renders/Hub/Hub_LaunchStrip_Platform.png",
+ "compare": "BlenderScripts/_review/Hub_LaunchStrip_Platform_compare.png",
+ "seconds": 6.7
+}

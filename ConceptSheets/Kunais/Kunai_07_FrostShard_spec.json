@@ -1,0 +1,33 @@
+{
+  "id": "Kunai_07_FrostShard",
+  "category": "Kunais",
+  "size_studs": {
+    "w": 1.45,
+    "d": 0.45,
+    "h": 4.2
+  },
+  "voxel_studs": 0.12,
+  "palette": [
+    "#83E4FD",
+    "#3BAAF4",
+    "#BDC9DC",
+    "#206DD5",
+    "#F3F9FD",
+    "#173575"
+  ],
+  "features": [
+    "Parts: Blade, Collar, Handle, Ring",
+    "Origin at the grip centre, point up in the sheet",
+    "Tall pale blue ice crystal blade, 10 blocks wide, with a deeper blue stepped border",
+    "White shine stripe 1 to 2 blocks wide down the left edge of the FRONT view (mirrored on the back)",
+    "2 short ice crystals with white tops growing up and outward from the collar",
+    "White frost collar and a white frost cap at the handle's lower end",
+    "Deep blue handle 4 blocks wide with darker diagonal wrap steps",
+    "Pale blue six-lobed snowflake ring with an open hole",
+    "Left and right sides mirror each other apart from the shine stripe and wrap"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png",
+    "AnimationAndImpactReferences/10_Flight_Spinning_Weapon_3DDice_Tumble.png"
+  ]
+}

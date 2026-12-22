@@ -1,0 +1,35 @@
+{
+  "id": "Animal_Farm_GoldenRooster",
+  "category": "Animals",
+  "size_studs": {
+    "w": 2.85,
+    "d": 3.65,
+    "h": 6.0
+  },
+  "voxel_studs": 0.27,
+  "palette": [
+    "#FABC06",
+    "#E56305",
+    "#CB2A2F",
+    "#168572",
+    "#FEF9BC",
+    "#1D1B26"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, WingL, WingR, Tail",
+    "2 thin orange legs 1 block wide, 3 toe blocks forward, a small cream spur on the outside of each leg",
+    "Upright round golden body with a puffed chest, narrow neck and small square head",
+    "Cream neck collar of stepped feathers, longest at the front",
+    "Crimson comb with 3 points in a row from front to back, the middle one tallest, 3 blocks thick",
+    "Orange beak 2 blocks long, crimson 2-lobe wattle under it",
+    "Black eyes with 1 white block, dark slanted brow",
+    "Folded wings on the sides, gold on top and orange at the lower tips, pointing down and back",
+    "5 curved tail plumes in a fan, from top to bottom gold, orange, teal, orange, teal; 2 to 3 blocks thick, arching up and back above the body",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png",
+    "AnimalReferences/12_Animal_Index_Farm_Chick_Bull_Silhouettes.png",
+    "MapReferences/Snipe_10_Biome_Farm_GreenStuds_Trees_Fences.png"
+  ]
+}

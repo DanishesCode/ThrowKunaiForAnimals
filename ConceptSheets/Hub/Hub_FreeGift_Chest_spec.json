@@ -1,0 +1,31 @@
+{
+  "id": "Hub_FreeGift_Chest",
+  "category": "Hub",
+  "size_studs": {
+    "w": 4.85,
+    "d": 3.7,
+    "h": 5.5
+  },
+  "voxel_studs": 0.3,
+  "palette": [
+    "#C55C12",
+    "#853A0E",
+    "#FDC31C",
+    "#FDF59C",
+    "#DC2C27"
+  ],
+  "features": [
+    "Parts: Box, Lid",
+    "Wood chest body with 3 rows of planks, gold frame 1 block wide on every edge and gold cube corners",
+    "Rounded lid in 4 steps, separate part so it can open: hinge line at the back top edge of the body",
+    "Red ribbon band 2 blocks wide, down the middle of the front, over the lid and down the back",
+    "Red square bow on top with 2 hollow loops",
+    "Gold lock plate on the front with a dark diamond keyhole",
+    "Lid and body meet at the gold band, about 60 percent of the way up"
+  ],
+  "references": [
+    "MapReferences/Snipe_05_Hub_WeaponShop_Stall_And_FreeGiftChest.png",
+    "MapReferences/ThrowAxe_04_Hub_FreeGift_Pedestal_And_PlotSign.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

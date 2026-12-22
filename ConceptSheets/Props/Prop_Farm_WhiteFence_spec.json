@@ -1,0 +1,23 @@
+{
+  "id": "Prop_Farm_WhiteFence",
+  "category": "Props",
+  "size_studs": {
+    "w": 6.0,
+    "d": 1.05,
+    "h": 4.25
+  },
+  "voxel_studs": 0.4,
+  "palette": [
+    "#EAEBEE",
+    "#C2C9D5"
+  ],
+  "features": [
+    "2 square end posts, 1 stud wide, white and pale grey bands, with a 3-step white cap",
+    "2 horizontal rails, 4 flat pickets between the posts with small stepped points, lower than the posts",
+    "Straight section: posts repeat every 6 studs, so share a post when chaining"
+  ],
+  "references": [
+    "MapReferences/Snipe_10_Biome_Farm_GreenStuds_Trees_Fences.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

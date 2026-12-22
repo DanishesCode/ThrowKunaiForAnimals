@@ -1,0 +1,28 @@
+{
+  "id": "Egg_Basic_Voxel",
+  "category": "Eggs",
+  "size_studs": {
+    "w": 3.7,
+    "d": 3.7,
+    "h": 5.0
+  },
+  "voxel_studs": 0.22,
+  "palette": [
+    "#FAEDD4",
+    "#E2C395",
+    "#73C51A",
+    "#43ABF3",
+    "#FC8BB5"
+  ],
+  "features": [
+    "Parts: Egg",
+    "Round egg shape: as deep as it is wide, 16 to 17 blocks round, widest a third of the way up",
+    "Cream shell",
+    "Square spots of 3 to 4 blocks in green, blue and pink, spread evenly on all sides, a few blocks thick at most 1",
+    "Darker cream zigzag band, 1 to 2 blocks high, just below the middle"
+  ],
+  "references": [
+    "AnimalReferences/21_Animal_Egg_Voxel_Pattern_01.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

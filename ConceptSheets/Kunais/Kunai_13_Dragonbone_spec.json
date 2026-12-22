@@ -1,0 +1,32 @@
+{
+  "id": "Kunai_13_Dragonbone",
+  "category": "Kunais",
+  "size_studs": {
+    "w": 1.35,
+    "d": 0.6,
+    "h": 4.6
+  },
+  "voxel_studs": 0.14,
+  "palette": [
+    "#F4DBAC",
+    "#CBA46A",
+    "#CC2D27",
+    "#FE8213",
+    "#9C2320",
+    "#FED02C"
+  ],
+  "features": [
+    "Parts: Blade, Collar, Handle, Ring",
+    "Origin at the grip centre, point up in the sheet",
+    "Crimson blade like a stepped wavy flame, about 10 blocks wide, orange inner stripe 3 blocks wide, yellow tip",
+    "Cream carved dragon head as the collar, face on the front only: heavy stepped brow, yellow eyes, short snout, open dark red mouth with small square teeth. Keep it a friendly cartoon carving",
+    "2 tan horns sweeping up and outward",
+    "Cream handle 4 blocks wide with 2 dark red wraps",
+    "Tan curled dragon-tail ring 8 x 7, open hole, the tail tip bends into the hole at the upper left",
+    "Left and right sides mirror each other apart from the tail tip"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png",
+    "AnimationAndImpactReferences/10_Flight_Spinning_Weapon_3DDice_Tumble.png"
+  ]
+}

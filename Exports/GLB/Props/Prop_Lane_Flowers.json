@@ -1,0 +1,45 @@
+{
+ "id": "Prop_Lane_Flowers",
+ "category": "Props",
+ "class": "prop",
+ "voxel_studs": 0.5,
+ "tris": 140,
+ "size_studs": {
+  "w": 4.0,
+  "d": 3.5,
+  "h": 1.5
+ },
+ "bbox_min": [
+  -2.0,
+  -1.5,
+  0.0
+ ],
+ "bbox_max": [
+  2.0,
+  2.0,
+  1.5
+ ],
+ "parts": [
+  {
+   "name": "Prop_Lane_Flowers",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 140,
+   "dims": [
+    4.0,
+    3.5,
+    1.5
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y"
+ },
+ "uv": "stud",
+ "tints": {}
+}

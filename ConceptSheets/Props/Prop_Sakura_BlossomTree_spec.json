@@ -1,0 +1,26 @@
+{
+  "id": "Prop_Sakura_BlossomTree",
+  "category": "Props",
+  "size_studs": {
+    "w": 13.0,
+    "d": 13.0,
+    "h": 17.5
+  },
+  "voxel_studs": 0.6,
+  "palette": [
+    "#FD93BD",
+    "#EC5D96",
+    "#FDC4DE",
+    "#653526",
+    "#45241A"
+  ],
+  "features": [
+    "Dark brown trunk that steps to one side and back, stepped foot",
+    "4 short branches under the canopy",
+    "Round canopy of 5 blossom clouds: one on each side and one on top, light pink above to deep pink below",
+    "About 8 loose pink petal blocks flat on the ground round the foot"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

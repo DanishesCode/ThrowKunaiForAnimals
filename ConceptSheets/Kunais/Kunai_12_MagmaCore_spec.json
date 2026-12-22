@@ -1,0 +1,32 @@
+{
+  "id": "Kunai_12_MagmaCore",
+  "category": "Kunais",
+  "size_studs": {
+    "w": 1.45,
+    "d": 0.5,
+    "h": 4.5
+  },
+  "voxel_studs": 0.13,
+  "palette": [
+    "#2F1E24",
+    "#652E33",
+    "#FD6D03",
+    "#FECE06",
+    "#CC2707"
+  ],
+  "features": [
+    "Parts: Blade, Collar, Handle, Ring",
+    "Origin at the grip centre, point up in the sheet",
+    "Broad black-brown volcanic rock blade, 13 blocks wide at the middle, in 3 dark shades",
+    "Branching glowing orange lava crack, 1 block wide, from the collar to near the tip and out to both edges: Neon-ready, on both sides",
+    "Hot yellow square core in a red-orange plate at the base of the blade, raised 1 block on both sides",
+    "Black rock spikes on both sides of the collar, stepped, pointing out",
+    "Dark handle 4 blocks wide with 3 glowing orange bands",
+    "Black rock ring with 4 orange seams at the top, bottom, left and right, open hole",
+    "The crack pattern is not mirrored"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png",
+    "AnimationAndImpactReferences/10_Flight_Spinning_Weapon_3DDice_Tumble.png"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "Dummy_08_ObsidianDemon",
+  "category": "Dummies",
+  "size_studs": {
+    "w": 6.05,
+    "d": 3.55,
+    "h": 9.5
+  },
+  "voxel_studs": 0.27,
+  "palette": [
+    "#361552",
+    "#992BE3",
+    "#ED8BF7",
+    "#E51765"
+  ],
+  "features": [
+    "Parts: Base, Post, Torso, Head",
+    "Friendly cartoon monster, not scary: dark violet square head, 2 big purple horns curving up, pink square eyes, wide pink grin with 2 short fangs",
+    "Dark violet torso with thick glowing purple rune lines, stepped, front and back: Neon-ready",
+    "2 small bat wings on the back, purple inside",
+    "Stone arm stubs with 3 pink block fingers",
+    "Target on the chest: square rings, sticks out 1 block, round stepped rings, violet, pink and red",
+    "Dark violet 2-step base with small pink-red stepped points, 3 on the front and back edges, 1 on each side",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "CoreLoopAndFeatureReferences/07_Progression_Training_Dummies_Knight.png",
+    "MapReferences/Snipe_02_Hub_NPCs_Yeti_And_BountyHunter.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "Prop_Ocean_CoralTree",
+  "category": "Props",
+  "size_studs": {
+    "w": 7.0,
+    "d": 7.0,
+    "h": 10.0
+  },
+  "voxel_studs": 0.5,
+  "palette": [
+    "#EE5C94",
+    "#D33B6D",
+    "#F19BC0",
+    "#F99432",
+    "#E4C49B"
+  ],
+  "features": [
+    "Thick square pink stem, 2 blocks wide, light pink tip",
+    "2 rings of branches to the front, back, left and right: a lower ring with long branches and an upper ring with short ones, all bend up and end in light pink",
+    "About 6 small orange coral cups on the stem, open on top",
+    "Low sandy base in 2 steps"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

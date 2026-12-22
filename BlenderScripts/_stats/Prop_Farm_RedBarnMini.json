@@ -1,0 +1,55 @@
+{
+ "id": "Prop_Farm_RedBarnMini",
+ "category": "Props",
+ "class": "building",
+ "voxel_studs": 0.5,
+ "tris": 528,
+ "budget": 10000,
+ "size_studs": {
+  "w": 11.0,
+  "d": 8.0,
+  "h": 12.5
+ },
+ "bbox_min": [
+  -5.5,
+  -4.0,
+  0.0
+ ],
+ "bbox_max": [
+  5.5,
+  4.0,
+  12.5
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": null,
+ "symmetry_error": null,
+ "parts": [
+  {
+   "name": "Prop_Farm_RedBarnMini",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 528,
+   "dims": [
+    11.0,
+    8.0,
+    12.5
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y"
+ },
+ "uv": "stud",
+ "tints": {},
+ "glb": "Exports/GLB/Props/Prop_Farm_RedBarnMini.glb",
+ "render": "Exports/Renders/Props/Prop_Farm_RedBarnMini.png",
+ "compare": "BlenderScripts/_review/Prop_Farm_RedBarnMini_compare.png",
+ "seconds": 3.6
+}

@@ -1,0 +1,45 @@
+{
+ "id": "Hub_Perimeter_Rocks",
+ "category": "Hub",
+ "class": "prop",
+ "voxel_studs": 1.0,
+ "tris": 60,
+ "size_studs": {
+  "w": 6.0,
+  "d": 3.0,
+  "h": 3.0
+ },
+ "bbox_min": [
+  -3.0,
+  -1.0,
+  0.0
+ ],
+ "bbox_max": [
+  3.0,
+  2.0,
+  3.0
+ ],
+ "parts": [
+  {
+   "name": "Hub_Perimeter_Rocks",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 60,
+   "dims": [
+    6.0,
+    3.0,
+    3.0
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "origin": "bottom centre",
+  "collision": "none; add a box collider only where players walk"
+ },
+ "uv": "stud",
+ "tints": {}
+}

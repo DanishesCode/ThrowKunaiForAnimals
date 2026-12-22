@@ -1,0 +1,32 @@
+{
+  "id": "Animal_Sakura_ClockworkOwl",
+  "category": "Animals",
+  "size_studs": {
+    "w": 4.25,
+    "d": 3.15,
+    "h": 6.4
+  },
+  "voxel_studs": 0.25,
+  "palette": [
+    "#FBAB5D",
+    "#934E19",
+    "#FBC937",
+    "#0AD5D1",
+    "#6B3B2A",
+    "#EEEAE4"
+  ],
+  "features": [
+    "Parts: Body, Head, WingL, WingR, LegL, LegR, Tail, Key",
+    "Copper and dark brown plated body with square rivets",
+    "2 large round lens eyes in gold rings, glowing turquoise: Neon-ready",
+    "White face plate, small orange-copper beak",
+    "Square window on the belly: gold frame, turquoise glass, 2 gold gears",
+    "2 folded wings of layered gold feathers",
+    "Gold wind-up key on top of the head: separate part Key, turns slowly",
+    "2 short gold legs, 3 gold tail feathers low at the back",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

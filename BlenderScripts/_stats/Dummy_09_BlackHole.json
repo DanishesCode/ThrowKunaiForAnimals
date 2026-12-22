@@ -1,0 +1,141 @@
+{
+ "id": "Dummy_09_BlackHole",
+ "category": "Dummies",
+ "class": "dummy",
+ "voxel_studs": 0.24,
+ "tris": 2500,
+ "budget": 3000,
+ "size_studs": {
+  "w": 5.52,
+  "d": 3.6,
+  "h": 9.12
+ },
+ "bbox_min": [
+  -2.76,
+  -1.68,
+  0.0
+ ],
+ "bbox_max": [
+  2.76,
+  1.92,
+  9.12
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": null,
+ "symmetry_error": null,
+ "parts": [
+  {
+   "name": "Base",
+   "joint": [
+    0.0,
+    0.12,
+    0.0
+   ],
+   "tris": 588,
+   "dims": [
+    4.56,
+    3.6,
+    1.2
+   ]
+  },
+  {
+   "name": "Post",
+   "joint": [
+    0.0,
+    0.12,
+    0.96
+   ],
+   "tris": 116,
+   "dims": [
+    0.72,
+    0.72,
+    2.16
+   ]
+  },
+  {
+   "name": "Torso",
+   "joint": [
+    0.0,
+    0.12,
+    2.88
+   ],
+   "tris": 506,
+   "dims": [
+    5.04,
+    2.4,
+    3.6
+   ]
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    0.12,
+    6.24
+   ],
+   "tris": 554,
+   "dims": [
+    2.88,
+    2.88,
+    2.88
+   ]
+  },
+  {
+   "name": "BaseGlow",
+   "joint": [
+    0.0,
+    0.12,
+    0.0
+   ],
+   "tris": 368,
+   "dims": [
+    4.56,
+    3.6,
+    0.24
+   ]
+  },
+  {
+   "name": "HeadGlow",
+   "joint": [
+    0.0,
+    0.12,
+    6.24
+   ],
+   "tris": 368,
+   "dims": [
+    5.52,
+    3.6,
+    0.48
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "target": {
+   "centre": [
+    0,
+    -1.2,
+    4.68
+   ],
+   "size": 1.68
+  },
+  "front": "-Y",
+  "joints": "Post on Base, Torso on Post (wobble pivot), Head on Torso",
+  "neon": [
+   "BaseGlow",
+   "HeadGlow"
+  ],
+  "parents": {
+   "BaseGlow": "Base",
+   "HeadGlow": "Head"
+  }
+ },
+ "uv": "voxel",
+ "tints": {},
+ "glb": "Exports/GLB/Dummies/Dummy_09_BlackHole.glb",
+ "render": "Exports/Renders/Dummies/Dummy_09_BlackHole.png",
+ "compare": "BlenderScripts/_review/Dummy_09_BlackHole_compare.png",
+ "seconds": 7.9
+}

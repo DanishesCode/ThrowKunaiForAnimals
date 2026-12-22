@@ -1,0 +1,145 @@
+{
+ "id": "Hub_NPC_KunaiBlacksmith",
+ "category": "Hub",
+ "class": "npc",
+ "voxel_studs": 0.25,
+ "tris": 1100,
+ "budget": 4000,
+ "size_studs": {
+  "w": 4.0,
+  "d": 2.25,
+  "h": 6.25
+ },
+ "bbox_min": [
+  -2.0,
+  -1.0,
+  0.0
+ ],
+ "bbox_max": [
+  2.0,
+  1.25,
+  6.25
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": null,
+ "symmetry_error": null,
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.25,
+    1.5
+   ],
+   "tris": 252,
+   "dims": [
+    2.5,
+    1.5,
+    2.75
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    0.125,
+    3.75
+   ],
+   "tris": 542,
+   "dims": [
+    3.0,
+    2.25,
+    3.5
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "ArmL",
+   "joint": [
+    1.0,
+    0.125,
+    3.5
+   ],
+   "tris": 96,
+   "dims": [
+    1.25,
+    1.0,
+    2.5
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "ArmR",
+   "joint": [
+    -1.0,
+    0.125,
+    3.5
+   ],
+   "tris": 130,
+   "dims": [
+    1.25,
+    1.75,
+    2.75
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegL",
+   "joint": [
+    0.625,
+    0.125,
+    1.5
+   ],
+   "tris": 40,
+   "dims": [
+    1.0,
+    1.25,
+    1.5
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegR",
+   "joint": [
+    -0.625,
+    0.125,
+    1.5
+   ],
+   "tris": 40,
+   "dims": [
+    1.0,
+    1.25,
+    1.5
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "rig": "Npc",
+  "parents": {
+   "Head": "Body",
+   "ArmL": "Body",
+   "ArmR": "Body",
+   "LegL": "Body",
+   "LegR": "Body"
+  }
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Npc",
+ "parents": {
+  "Head": "Body",
+  "ArmL": "Body",
+  "ArmR": "Body",
+  "LegL": "Body",
+  "LegR": "Body"
+ },
+ "glb": "Exports/GLB/Hub/Hub_NPC_KunaiBlacksmith.glb",
+ "render": "Exports/Renders/Hub/Hub_NPC_KunaiBlacksmith.png",
+ "compare": "BlenderScripts/_review/Hub_NPC_KunaiBlacksmith_compare.png",
+ "seconds": 6.3
+}

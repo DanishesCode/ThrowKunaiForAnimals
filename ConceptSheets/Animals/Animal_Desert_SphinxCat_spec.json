@@ -1,0 +1,32 @@
+{
+  "id": "Animal_Desert_SphinxCat",
+  "category": "Animals",
+  "size_studs": {
+    "w": 2.55,
+    "d": 3.25,
+    "h": 5.6
+  },
+  "voxel_studs": 0.26,
+  "palette": [
+    "#F2C084",
+    "#C39463",
+    "#1E54AC",
+    "#FDC30A",
+    "#3CF7D5",
+    "#302A32"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "Slim sandy body, brown stripe along the back",
+    "Tall ears with a stepped tip, brown inside",
+    "Glowing turquoise square eyes in a black frame: Neon-ready; small pink nose, thin dark mouth",
+    "Headdress of blue and gold stripes, each 1 block high, falls on both sides of the face; gold brow band with a turquoise square gem",
+    "Wide collar in gold and blue with a turquoise gem",
+    "Gold band on all 4 ankles, dark paws",
+    "Thin brown tail goes back 2 blocks, then straight up, gold end",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

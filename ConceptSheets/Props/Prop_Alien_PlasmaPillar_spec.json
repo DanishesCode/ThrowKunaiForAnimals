@@ -1,0 +1,27 @@
+{
+  "id": "Prop_Alien_PlasmaPillar",
+  "category": "Props",
+  "size_studs": {
+    "w": 5.7,
+    "d": 5.7,
+    "h": 13.0
+  },
+  "voxel_studs": 0.6,
+  "palette": [
+    "#3E2474",
+    "#6142AC",
+    "#FE55E1",
+    "#FEBAF8",
+    "#6CFAFD"
+  ],
+  "features": [
+    "Parts: Frame, Plasma",
+    "Square violet base in 2 steps, matching cap in 3 steps",
+    "4 violet corner posts",
+    "Glowing pink column inside with 2 pale pink bands: Neon-ready, separate part Plasma",
+    "Cyan square lights on the base and cap: 3 per side"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

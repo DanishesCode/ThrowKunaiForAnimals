@@ -1,0 +1,34 @@
+{
+  "id": "Animal_Savanna_Meerkat",
+  "category": "Animals",
+  "size_studs": {
+    "w": 1.85,
+    "d": 2.2,
+    "h": 4.5
+  },
+  "voxel_studs": 0.25,
+  "palette": [
+    "#DC974F",
+    "#C48343",
+    "#FDE1B5",
+    "#462D26",
+    "#3DA7EB",
+    "#F9F9F9"
+  ],
+  "features": [
+    "Parts: Body, Head, ArmL, ArmR, LegL, LegR, Tail",
+    "Stands upright on 2 short legs with long dark brown feet",
+    "Tall sandy body with a cream belly strip and 4 darker stripes across the back",
+    "Square head, dark eye patches with black eyes and a white glint, cream muzzle, dark nose that sticks out",
+    "Round dark ears low on the sides of the head",
+    "2 short arms held in front of the chest, dark paws",
+    "Blue neck scarf with a point in front and a short end at the back",
+    "Tail lies on the ground straight back, dark tip",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png",
+    "AnimalReferences/13_Animal_Index_Savanna_Full_8_Icons.png",
+    "AnimalReferences/03_Animal_Pink_Elephant_Big_Reveal.png"
+  ]
+}

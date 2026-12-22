@@ -1,0 +1,118 @@
+{
+ "id": "Kunai_10_HexShadow",
+ "category": "Kunais",
+ "class": "kunai",
+ "voxel_studs": 0.115,
+ "tris": 1196,
+ "budget": 2500,
+ "size_studs": {
+  "w": 1.725,
+  "d": 4.485,
+  "h": 0.575
+ },
+ "bbox_min": [
+  -0.863,
+  0.0,
+  -0.115
+ ],
+ "bbox_max": [
+  0.863,
+  4.485,
+  0.46
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": "X",
+ "symmetry_error": {
+  "X": 0.0
+ },
+ "parts": [
+  {
+   "name": "Blades",
+   "joint": [
+    0.0,
+    1.2075,
+    0.1725
+   ],
+   "tris": 324,
+   "dims": [
+    1.725,
+    2.3,
+    0.345
+   ]
+  },
+  {
+   "name": "Collar",
+   "joint": [
+    0.0,
+    1.2075,
+    0.1725
+   ],
+   "tris": 124,
+   "dims": [
+    0.805,
+    0.46,
+    0.345
+   ]
+  },
+  {
+   "name": "Handle",
+   "joint": [
+    0.0,
+    1.2075,
+    0.1725
+   ],
+   "tris": 284,
+   "dims": [
+    0.345,
+    1.035,
+    0.575
+   ]
+  },
+  {
+   "name": "Ring",
+   "joint": [
+    0.0,
+    1.2075,
+    0.1725
+   ],
+   "tris": 144,
+   "dims": [
+    0.805,
+    0.69,
+    0.345
+   ]
+  },
+  {
+   "name": "Glow",
+   "joint": [
+    0.0,
+    1.2075,
+    0.1725
+   ],
+   "tris": 320,
+   "dims": [
+    1.495,
+    2.415,
+    0.345
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "neon": [
+   "Glow"
+  ],
+  "grip_centre": "origin",
+  "blade_axis": "+Y in Blender",
+  "front": "+Z in Blender",
+  "length_studs": 4.485
+ },
+ "uv": "voxel",
+ "tints": {},
+ "glb": "Exports/GLB/Kunais/Kunai_10_HexShadow.glb",
+ "render": "Exports/Renders/Kunais/Kunai_10_HexShadow.png",
+ "compare": "BlenderScripts/_review/Kunai_10_HexShadow_compare.png",
+ "seconds": 5.8
+}

@@ -1,0 +1,55 @@
+{
+ "id": "Prop_Forest_SpottedMushroom",
+ "category": "Props",
+ "class": "prop",
+ "voxel_studs": 0.5,
+ "tris": 256,
+ "budget": 1500,
+ "size_studs": {
+  "w": 5.5,
+  "d": 5.5,
+  "h": 5.5
+ },
+ "bbox_min": [
+  -3.5,
+  -3.5,
+  0.0
+ ],
+ "bbox_max": [
+  2.0,
+  2.0,
+  5.5
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": null,
+ "symmetry_error": null,
+ "parts": [
+  {
+   "name": "Prop_Forest_SpottedMushroom",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 256,
+   "dims": [
+    5.5,
+    5.5,
+    5.5
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y"
+ },
+ "uv": "stud",
+ "tints": {},
+ "glb": "Exports/GLB/Props/Prop_Forest_SpottedMushroom.glb",
+ "render": "Exports/Renders/Props/Prop_Forest_SpottedMushroom.png",
+ "compare": "BlenderScripts/_review/Prop_Forest_SpottedMushroom_compare.png",
+ "seconds": 3.3
+}

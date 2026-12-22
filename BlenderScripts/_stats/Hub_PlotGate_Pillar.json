@@ -1,0 +1,74 @@
+{
+ "id": "Hub_PlotGate_Pillar",
+ "category": "Hub",
+ "class": "prop",
+ "voxel_studs": 0.5,
+ "tris": 284,
+ "budget": 1500,
+ "size_studs": {
+  "w": 3.5,
+  "d": 3.5,
+  "h": 7.5
+ },
+ "bbox_min": [
+  -1.75,
+  -1.5,
+  0.0
+ ],
+ "bbox_max": [
+  1.75,
+  2.0,
+  7.5
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": "X",
+ "symmetry_error": {
+  "X": 0.0
+ },
+ "parts": [
+  {
+   "name": "Pillar",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 224,
+   "dims": [
+    3.5,
+    3.5,
+    7.5
+   ]
+  },
+  {
+   "name": "Lantern",
+   "joint": [
+    0.0,
+    0.0,
+    4.5
+   ],
+   "tris": 60,
+   "dims": [
+    2.5,
+    2.5,
+    2.0
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "untinted; Lantern is the glowing block (Neon)",
+ "meta": {
+  "origin": "bottom centre",
+  "neon": [
+   "Lantern"
+  ],
+  "use": "one each side of a plot gate, centres 14 apart"
+ },
+ "uv": "stud",
+ "tints": {},
+ "glb": "Exports/GLB/Hub/Hub_PlotGate_Pillar.glb",
+ "render": "Exports/Renders/Hub/Hub_PlotGate_Pillar.png",
+ "compare": "BlenderScripts/_review/Hub_PlotGate_Pillar_compare.png",
+ "seconds": 2.3
+}

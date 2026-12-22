@@ -1,0 +1,29 @@
+{
+  "id": "Animal_Alien_PlasmaBeast",
+  "category": "Animals",
+  "size_studs": {
+    "w": 3.7,
+    "d": 6.15,
+    "h": 6.4
+  },
+  "voxel_studs": 0.27,
+  "palette": [
+    "#431D94",
+    "#FB44D6",
+    "#FBACEC",
+    "#42F8EB",
+    "#EDE6F3"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "Deep violet lion-like body, glowing pink lines 1 block wide on the sides and legs: Neon-ready",
+    "Mane of upright pink and pale pink blocks from the forehead round the neck to the chest",
+    "4 glowing cyan square eyes in 2 rows, white muzzle, dark nose, open smile",
+    "4 strong legs, 3 cyan claws each",
+    "Tail goes back and up, then splits in 2, a pink cube on each tip",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

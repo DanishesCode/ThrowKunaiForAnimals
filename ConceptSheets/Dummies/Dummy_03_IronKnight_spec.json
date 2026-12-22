@@ -1,0 +1,33 @@
+{
+  "id": "Dummy_03_IronKnight",
+  "category": "Dummies",
+  "size_studs": {
+    "w": 4.2,
+    "d": 2.8,
+    "h": 8.0
+  },
+  "voxel_studs": 0.3,
+  "palette": [
+    "#D4DBE5",
+    "#7C8CA5",
+    "#4A556C",
+    "#DEA31E",
+    "#BC2226",
+    "#1C1B2A"
+  ],
+  "features": [
+    "Parts: Base, Post, Torso, Head",
+    "Steel helmet with a dark visor opening and 2 white square eyes, a small nose guard at the top centre",
+    "Red plume on a gold base: 2 blocks thick, steps up and curls to the back",
+    "Big pale steel shoulder plates with a gold lower edge, dark steel arm stubs below them",
+    "Tapered blue-grey breastplate with a gold belt",
+    "Target on the chest: square rings, sticks out 1 block, red, white and gold",
+    "Dark steel post on a 2-step steel base with gold corner blocks",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "CoreLoopAndFeatureReferences/07_Progression_Training_Dummies_Knight.png",
+    "MapReferences/Snipe_02_Hub_NPCs_Yeti_And_BountyHunter.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

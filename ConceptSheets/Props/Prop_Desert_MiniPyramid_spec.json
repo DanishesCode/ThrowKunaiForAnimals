@@ -1,0 +1,26 @@
+{
+  "id": "Prop_Desert_MiniPyramid",
+  "category": "Props",
+  "size_studs": {
+    "w": 10.5,
+    "d": 10.5,
+    "h": 9.0
+  },
+  "voxel_studs": 1,
+  "palette": [
+    "#D3A65A",
+    "#E3A541",
+    "#FBD583",
+    "#BA752B",
+    "#0F9CB2"
+  ],
+  "features": [
+    "8 square layers, 1 stud high each, each about 1 stud smaller than the one below",
+    "Layers alternate between pale, tan and brown; the 5th from the bottom is turquoise",
+    "Golden top block",
+    "Doorway at the bottom front, 2 studs wide and 2 high, dark brown inside, pale stone frame that sticks out half a stud"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

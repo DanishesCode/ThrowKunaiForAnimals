@@ -1,0 +1,30 @@
+{
+  "id": "Animal_Snow_Penguin",
+  "category": "Animals",
+  "size_studs": {
+    "w": 3.25,
+    "d": 2.35,
+    "h": 4.4
+  },
+  "voxel_studs": 0.22,
+  "palette": [
+    "#2A3355",
+    "#EBEAED",
+    "#F18412",
+    "#C52B25"
+  ],
+  "features": [
+    "Parts: Body, Head, WingL, WingR, LegL, LegR, Tail",
+    "Round navy body, big white belly, white face in 2 arches",
+    "Black square eyes with a white glint block",
+    "Wide flat orange beak that sticks out 2 blocks",
+    "Red scarf, 3 blocks high with a white middle stripe, one end hangs on the chest",
+    "2 flat flippers stand out a little from the sides",
+    "Orange feet, 4 blocks wide",
+    "Tail is a short navy stub low on the back",
+    "Left and right sides mirror each other apart from the scarf end"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

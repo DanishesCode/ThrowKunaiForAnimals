@@ -1,0 +1,32 @@
+{
+  "id": "Kunai_11_OverdriveMecha",
+  "category": "Kunais",
+  "size_studs": {
+    "w": 1.35,
+    "d": 0.5,
+    "h": 4.4
+  },
+  "voxel_studs": 0.125,
+  "palette": [
+    "#2E324B",
+    "#535F8A",
+    "#1CEDFA",
+    "#FA3594",
+    "#FCDA45",
+    "#D4DCED"
+  ],
+  "features": [
+    "Parts: Blade, Collar, Handle, Ring",
+    "Origin at the grip centre, point up in the sheet",
+    "Dark navy steel blade 7 blocks wide with 4 square steel teeth on each side, 2 x 2 blocks, like a machine belt",
+    "Neon cyan light strip 2 blocks wide down the middle, right to the tip: Neon-ready",
+    "Collar with 2 hot pink light blocks, a pale steel centre plate and a small square exhaust pipe on each side",
+    "Dark handle with 3 raised yellow grip bars on the front and back, pale steel caps at both ends",
+    "Dark gear-shaped ring with notches and an open hole",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png",
+    "AnimationAndImpactReferences/10_Flight_Spinning_Weapon_3DDice_Tumble.png"
+  ]
+}

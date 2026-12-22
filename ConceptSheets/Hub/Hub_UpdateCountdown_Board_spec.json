@@ -1,0 +1,32 @@
+{
+  "id": "Hub_UpdateCountdown_Board",
+  "category": "Hub",
+  "size_studs": {
+    "w": 8.7,
+    "d": 2.2,
+    "h": 14.0
+  },
+  "voxel_studs": 0.65,
+  "palette": [
+    "#834626",
+    "#5E2F1D",
+    "#F9BA1C",
+    "#221D26",
+    "#814EE2",
+    "#F9F9F9"
+  ],
+  "features": [
+    "Parts: Frame, Header, Panel",
+    "Same legs and feet as Hub_WeatherForecast_Board",
+    "Blank near-black panel about 7 x 5.5 studs: SurfaceGui face for the countdown, keep it free of studs",
+    "Blank purple header strip above it, 1 block forward",
+    "Gold hourglass with white sand centred on top: 2 gold plates, 4 corner posts, stepped white glass",
+    "4 gold corner blocks on the frame",
+    "Back: plain wood panel; the purple strip may be left off the back"
+  ],
+  "references": [
+    "MapReferences/ThrowAxe_02_Hub_WeaponShop_WeatherBoard_ExclusivePedestal.png",
+    "MapReferences/Snipe_01_Hub_Spawn_Plots_And_FirstGoal.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

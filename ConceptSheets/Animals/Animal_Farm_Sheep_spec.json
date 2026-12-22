@@ -1,0 +1,35 @@
+{
+  "id": "Animal_Farm_Sheep",
+  "category": "Animals",
+  "size_studs": {
+    "w": 2.9,
+    "d": 3.55,
+    "h": 4.5
+  },
+  "voxel_studs": 0.3,
+  "palette": [
+    "#FDEBCB",
+    "#E7CDA4",
+    "#413742",
+    "#FCAAB1",
+    "#1E79E5",
+    "#FDC315"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "4 dark charcoal legs, 2 x 2 blocks each",
+    "Lumpy cream wool body made of overlapping 1-block bumps",
+    "Rounded wool cap on the head that runs down the back of the neck",
+    "Dark face with a short muzzle and a small 2-block smile line",
+    "White eyes 2 x 2 with a 1-block black pupil on the inner side",
+    "Dark ears stick out sideways, pink inside",
+    "Blue collar 1 block high, square gold bell 3 x 3 on the chest",
+    "Small wool tail nub, 2 x 2",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png",
+    "AnimalReferences/12_Animal_Index_Farm_Chick_Bull_Silhouettes.png",
+    "MapReferences/Snipe_10_Biome_Farm_GreenStuds_Trees_Fences.png"
+  ]
+}

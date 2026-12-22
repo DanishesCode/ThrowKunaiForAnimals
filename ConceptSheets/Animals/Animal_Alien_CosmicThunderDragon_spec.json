@@ -1,0 +1,33 @@
+{
+  "id": "Animal_Alien_CosmicThunderDragon",
+  "category": "Animals",
+  "size_studs": {
+    "w": 7.65,
+    "d": 10.2,
+    "h": 9.0
+  },
+  "voxel_studs": 0.26,
+  "palette": [
+    "#352B8E",
+    "#4638AE",
+    "#FCDB24",
+    "#53E5F3",
+    "#EE5BE3",
+    "#F6F5F5"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail, WingL, WingR",
+    "Deep violet body, glowing cyan belly plates from the chin to the tail: Neon-ready",
+    "Golden zigzag stripes 1 block wide on the sides, legs and tail, the same on both sides; single white squares spread over the body",
+    "Square snout, calm smile, glowing cyan square eyes",
+    "Crown of 5 smooth golden horns that curve backward, the middle one tallest",
+    "2 huge wings: gold frames, panels that fade from violet to pink with white squares",
+    "4 strong legs, white claws",
+    "Long tail curves up at the end and holds a round glowing cyan crystal ball between 2 gold spikes",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/04_Animal_Feathered_Serpent_Legendary_Reveal.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

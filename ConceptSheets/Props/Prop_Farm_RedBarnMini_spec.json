@@ -1,0 +1,29 @@
+{
+  "id": "Prop_Farm_RedBarnMini",
+  "category": "Props",
+  "size_studs": {
+    "w": 10.55,
+    "d": 8.0,
+    "h": 13.0
+  },
+  "voxel_studs": 0.5,
+  "palette": [
+    "#CD281E",
+    "#EFEDED",
+    "#845743",
+    "#6A4332",
+    "#F9BB32"
+  ],
+  "features": [
+    "Red walls with white corner posts 1 block wide",
+    "Front: white-framed double door with a stepped white X on each leaf, and a dark loft window above it with 5 gold hay blocks",
+    "Brown gambrel roof in 5 steps per side, white stepped gable edge on the front and back",
+    "White cupola with a 2-step brown cap, centred on the roof ridge",
+    "Back: one white-framed 4-pane window. Sides: plain red",
+    "Doors are closed and solid"
+  ],
+  "references": [
+    "MapReferences/Snipe_10_Biome_Farm_GreenStuds_Trees_Fences.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

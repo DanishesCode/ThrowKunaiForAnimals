@@ -1,0 +1,28 @@
+{
+  "id": "Prop_Forest_SpottedMushroom",
+  "category": "Props",
+  "size_studs": {
+    "w": 4.1,
+    "d": 4.1,
+    "h": 6.0
+  },
+  "voxel_studs": 0.4,
+  "palette": [
+    "#DC2723",
+    "#AD1A1B",
+    "#F3EEEA",
+    "#F5DEBB",
+    "#CDAC82"
+  ],
+  "features": [
+    "Red cap in 4 steps, 10 blocks wide, with white square spots 2 x 2: 1 on top, 1 in the middle of each side, 1 near each lower corner",
+    "Pale stepped gills under the cap",
+    "Cream stem that widens in 2 steps to the ground, with a tan ring 1 block high in the middle",
+    "One tiny matching mushroom at the front right, 3 blocks wide",
+    "The SIDE view is drawn narrower than the FRONT: build the cap as deep as it is wide"
+  ],
+  "references": [
+    "MapReferences/Snipe_11_Biome_Forest_PinkTrees_Mushrooms.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

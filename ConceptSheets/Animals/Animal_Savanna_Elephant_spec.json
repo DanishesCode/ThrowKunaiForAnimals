@@ -1,0 +1,34 @@
+{
+  "id": "Animal_Savanna_Elephant",
+  "category": "Animals",
+  "size_studs": {
+    "w": 6.4,
+    "d": 7.6,
+    "h": 7.0
+  },
+  "voxel_studs": 0.37,
+  "palette": [
+    "#7691BD",
+    "#F6A5BB",
+    "#FBEED4",
+    "#C53131",
+    "#FECA2B"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "Big blue-grey body on 4 square column legs, cream toenails",
+    "Huge flat square ears, 2 blocks thick, pink on the front side with a blue-grey edge",
+    "Black square eyes with a white glint block",
+    "Long trunk 3 blocks wide that hangs down in front and curls forward and up at the tip",
+    "2 thick cream tusks that step forward and up",
+    "Red cap plate on the forehead with a gold edge and one gold square jewel",
+    "Red cloth over the back with a stepped gold line and a gold fringe",
+    "Thin tail with a small square end",
+    "Left and right sides mirror each other apart from the trunk tip, which bends to one side in the FRONT view: build it straight"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png",
+    "AnimalReferences/03_Animal_Pink_Elephant_Big_Reveal.png",
+    "AnimalReferences/13_Animal_Index_Savanna_Full_8_Icons.png"
+  ]
+}

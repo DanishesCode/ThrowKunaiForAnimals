@@ -1,0 +1,27 @@
+{
+  "id": "Prop_Snow_FrostedPine",
+  "category": "Props",
+  "size_studs": {
+    "w": 10.0,
+    "d": 10.0,
+    "h": 14.0
+  },
+  "voxel_studs": 0.85,
+  "palette": [
+    "#1A9272",
+    "#F4F4F7",
+    "#BBDCF6",
+    "#7A4D30"
+  ],
+  "features": [
+    "4 square green tiers, each under a white snow slab 1 block thick that hangs over the edge",
+    "Snow drips 1 to 2 blocks down at the corners, pale blue lower ends",
+    "White block on the tip",
+    "Square brown trunk 2 blocks wide",
+    "Snow heap in 2 steps at the foot"
+  ],
+  "references": [
+    "MapReferences/Snipe_14_Biome_Snow_IceWalls_FrozenArches.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

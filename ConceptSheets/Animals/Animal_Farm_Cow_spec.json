@@ -1,0 +1,35 @@
+{
+  "id": "Animal_Farm_Cow",
+  "category": "Animals",
+  "size_studs": {
+    "w": 2.85,
+    "d": 4.4,
+    "h": 5.0
+  },
+  "voxel_studs": 0.33,
+  "palette": [
+    "#ECE6EB",
+    "#342D3C",
+    "#FB9EAA",
+    "#F9D5A3",
+    "#CD332B",
+    "#FEC60D"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "4 white legs, 2 x 2 blocks, black hooves 1 block high",
+    "White box body with 3 large black patches per side: top middle, lower front, lower back",
+    "Black patch round each eye, white 1 x 2 block in each eye",
+    "Pink muzzle 5 wide x 3 high with 2 darker nostrils",
+    "Cream horns 1 x 2 blocks, straight up; black ears stick out sideways, pink inside",
+    "Pink udder with 4 small teats under the back half of the belly",
+    "Thin white tail that hangs down and ends in a black 2 x 2 tuft",
+    "Red neck strap, sloping down to a gold cowbell 3 x 3 on the chest",
+    "Left and right sides mirror each other (put the patches in the same place on both sides)"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png",
+    "AnimalReferences/12_Animal_Index_Farm_Chick_Bull_Silhouettes.png",
+    "MapReferences/Snipe_10_Biome_Farm_GreenStuds_Trees_Fences.png"
+  ]
+}

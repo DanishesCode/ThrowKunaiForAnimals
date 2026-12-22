@@ -1,0 +1,31 @@
+{
+  "id": "Animal_Ocean_SeaKing",
+  "category": "Animals",
+  "size_studs": {
+    "w": 4.6,
+    "d": 5.35,
+    "h": 8.5
+  },
+  "voxel_studs": 0.26,
+  "palette": [
+    "#05A4AD",
+    "#04638A",
+    "#FDC51C",
+    "#CCF1DB",
+    "#FC558B"
+  ],
+  "features": [
+    "Parts: Body, Neck, Head, FinL, FinR, Tail",
+    "No legs. Flat turquoise coil on the ground with gold squares along the side",
+    "Body rises in an S, pale mint belly plates in front, gold square fins down the back",
+    "Kind dragon head: square snout, black square eyes with a white glint block, pink tongue, gold whisker on each side",
+    "Gold crown with 3 points and pink gems",
+    "Pink fan fins with gold ribs: 1 pair at the head like ears, 1 pair on the neck",
+    "Tail rises at the back and ends in a gold and pink fan",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/04_Animal_Feathered_Serpent_Legendary_Reveal.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "Die_Gold",
+  "category": "Dice",
+  "size_studs": {
+    "w": 4.0,
+    "d": 4.0,
+    "h": 4.0
+  },
+  "voxel_studs": 0.2,
+  "palette": [
+    "#FCB306",
+    "#E48B05",
+    "#FDDB6D",
+    "#421F04"
+  ],
+  "features": [
+    "Parts: Die",
+    "Cube, 4 x 4 x 4 studs, about 20 blocks along each side, corners rounded in 2 steps",
+    "Pips in the sheet: FRONT 2, RIGHT 3, BACK 5, TOP 6. Real dice add up to 7 on opposite faces, so on the model put 5 opposite 2, 4 opposite 3 (left side) and 1 opposite 6 (bottom)",
+    "Each pip is a 4 x 4 block disc with the corners cut, set 1 block deep",
+    "Rich gold faces with a darker amber 2-step edge frame",
+    "Dark brown pips",
+    "Pale yellow shine blocks in an L shape on 2 opposite corners of each face"
+  ],
+  "references": [
+    "AnimationAndImpactReferences/10_Flight_Spinning_Weapon_3DDice_Tumble.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

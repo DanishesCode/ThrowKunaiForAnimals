@@ -1,0 +1,40 @@
+{
+  "id": "Hub_PerimeterTrees_And_Rocks",
+  "category": "Hub",
+  "size_studs": {
+    "w": 12.0,
+    "d": 8.0,
+    "h": 16.0
+  },
+  "voxel_studs": 1,
+  "palette": [
+    "#3CBD02",
+    "#249B02",
+    "#FDA3E4",
+    "#9A5334",
+    "#95969A",
+    "#FCFBFB",
+    "#F4CA04",
+    "#95B1CE",
+    "#85D102"
+  ],
+  "features": [
+    "Parts: Tree1, Tree2, Tree3, Tree4, Tree5, Bush, Boulder, Rocks, LanternPost, Cloud",
+    "10 separate props, one model each; every prop is shown once in a 3/4 view",
+    "Tree1: round green tree, H 14, canopy 8 wide in 6 steps, square red-brown trunk 2 wide on a 4 x 4 foot",
+    "Tree2: dark green pine, H 16, 5 stepped tiers with darker gaps, single block tip",
+    "Tree3: flat wide green tree, H 11.5, canopy 11 wide, 3 steps, trunk widens at the top",
+    "Tree4: pink blossom tree, H 13, white birch-like trunk with 3 dark marks, lopsided canopy with one lower lobe on the right",
+    "Tree5: small lime tree, H 8.5, 3 canopy steps",
+    "Bush: H 4.5, W 7.5, 3 yellow flower blocks",
+    "Boulder: H 7, W 8.5, grey steps with a thick grass cap",
+    "Rocks: 3 pale blue-grey rocks, H 3.5, W 6.5",
+    "LanternPost: H 10, dark wood post with a stepped cap, side arm and a hanging lantern with yellow glowing sides",
+    "Cloud: H 5.5, W 12, white, flat bottom, floats"
+  ],
+  "references": [
+    "MapReferences/Snipe_10_Biome_Farm_GreenStuds_Trees_Fences.png",
+    "MapReferences/Snipe_11_Biome_Forest_PinkTrees_Mushrooms.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

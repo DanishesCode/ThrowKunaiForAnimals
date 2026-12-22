@@ -1,0 +1,28 @@
+{
+  "id": "Prop_Alien_UFOWreck",
+  "category": "Props",
+  "size_studs": {
+    "w": 8.85,
+    "d": 8.05,
+    "h": 7.0
+  },
+  "voxel_studs": 0.65,
+  "palette": [
+    "#929EBC",
+    "#66769B",
+    "#64EAFA",
+    "#FB65CB",
+    "#61CC64",
+    "#5C449C"
+  ],
+  "features": [
+    "Round silver saucer in steps, tilted forward by about 15 degrees",
+    "Belt of pink and green square lights, 2 x 3 blocks each: Neon-ready",
+    "Cyan glass dome with a hole and a crack at the top right, dark and empty inside",
+    "Purple earth heap under the low front left side",
+    "1 loose grey plate on the ground at the front right"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

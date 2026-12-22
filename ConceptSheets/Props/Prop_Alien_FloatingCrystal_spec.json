@@ -1,0 +1,27 @@
+{
+  "id": "Prop_Alien_FloatingCrystal",
+  "category": "Props",
+  "size_studs": {
+    "w": 6.5,
+    "d": 5.3,
+    "h": 10.0
+  },
+  "voxel_studs": 0.4,
+  "palette": [
+    "#A3F33E",
+    "#55A413",
+    "#E6FCBC",
+    "#A26BFA",
+    "#54348C"
+  ],
+  "features": [
+    "Parts: Ring, Crystal, CrystalL, CrystalR",
+    "Big lime crystal in steps, pointed at both ends, darker green edges, pale tips: Neon-ready, separate part Crystal",
+    "2 small matching crystals beside it at half height: parts CrystalL and CrystalR",
+    "Purple rock ring on the ground, open in the middle, glowing pink-violet line round it",
+    "About 1 stud of air between the ring and the crystal, so all 3 can bob"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

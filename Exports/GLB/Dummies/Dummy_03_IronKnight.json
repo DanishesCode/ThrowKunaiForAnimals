@@ -1,0 +1,95 @@
+{
+ "id": "Dummy_03_IronKnight",
+ "category": "Dummies",
+ "class": "dummy",
+ "voxel_studs": 0.26,
+ "tris": 720,
+ "size_studs": {
+  "w": 3.9,
+  "d": 2.34,
+  "h": 8.06
+ },
+ "bbox_min": [
+  -1.95,
+  -1.04,
+  0.0
+ ],
+ "bbox_max": [
+  1.95,
+  1.3,
+  8.06
+ ],
+ "parts": [
+  {
+   "name": "Base",
+   "joint": [
+    0.0,
+    0.13,
+    0.0
+   ],
+   "tris": 148,
+   "dims": [
+    3.38,
+    2.34,
+    1.04
+   ]
+  },
+  {
+   "name": "Post",
+   "joint": [
+    0.0,
+    0.13,
+    0.52
+   ],
+   "tris": 28,
+   "dims": [
+    0.78,
+    0.78,
+    1.82
+   ]
+  },
+  {
+   "name": "Torso",
+   "joint": [
+    0.0,
+    0.13,
+    2.08
+   ],
+   "tris": 332,
+   "dims": [
+    3.9,
+    2.08,
+    2.86
+   ]
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    0.13,
+    4.94
+   ],
+   "tris": 212,
+   "dims": [
+    1.82,
+    2.08,
+    3.12
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "target": {
+   "centre": [
+    0,
+    -1.04,
+    3.77
+   ],
+   "size": 1.82
+  },
+  "front": "-Y",
+  "joints": "Post on Base, Torso on Post (wobble pivot), Head on Torso"
+ },
+ "uv": "voxel",
+ "tints": {}
+}

@@ -1,0 +1,34 @@
+{
+  "id": "Animal_Jungle_FeatheredSerpent",
+  "category": "Animals",
+  "size_studs": {
+    "w": 5.45,
+    "d": 5.1,
+    "h": 8.5
+  },
+  "voxel_studs": 0.31,
+  "palette": [
+    "#049B86",
+    "#036464",
+    "#DC2624",
+    "#F6BB04",
+    "#7B4BDA",
+    "#FCFDFB"
+  ],
+  "features": [
+    "Parts: Body, Neck, Head, WingL, WingR, Tail",
+    "No legs. One flat ring of teal body on the ground with gold blocks along the edge",
+    "Thick neck rises in an S curve, cream belly plates down the front",
+    "Teal head with a gold square snout and 2 nostrils, gold cheek plates, glowing white eyes: Neon-ready",
+    "Gold brow band with a square purple gem",
+    "Crest of 7 stepped feathers in a fan: purple in the middle, then orange, then red at the sides",
+    "2 feather wings from behind the neck, up and outward: gold top edge, teal middle, red tips",
+    "Tail rises at the back and ends in a gold band and 3 red feathers",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/04_Animal_Feathered_Serpent_Legendary_Reveal.png",
+    "MapReferences/Snipe_13_Biome_Jungle_TealGrid_Palms.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

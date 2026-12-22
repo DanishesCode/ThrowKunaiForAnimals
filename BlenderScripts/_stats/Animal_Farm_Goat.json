@@ -1,0 +1,204 @@
+{
+ "id": "Animal_Farm_Goat",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.25,
+ "tris": 646,
+ "budget": 4000,
+ "size_studs": {
+  "w": 2.5,
+  "d": 3.25,
+  "h": 5.5
+ },
+ "bbox_min": [
+  -1.25,
+  -1.5,
+  0.0
+ ],
+ "bbox_max": [
+  1.25,
+  1.75,
+  5.5
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": "X",
+ "symmetry_error": {
+  "X": 0.0
+ },
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.25,
+    0.0
+   ],
+   "tris": 130,
+   "dims": [
+    2.0,
+    2.5,
+    1.75
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -0.5,
+    3.0
+   ],
+   "tris": 312,
+   "dims": [
+    2.0,
+    3.0,
+    3.25
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFL",
+   "joint": [
+    0.5,
+    -0.25,
+    1.25
+   ],
+   "tris": 20,
+   "dims": [
+    0.5,
+    0.5,
+    1.5
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFR",
+   "joint": [
+    -0.5,
+    -0.25,
+    1.25
+   ],
+   "tris": 20,
+   "dims": [
+    0.5,
+    0.5,
+    1.5
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBL",
+   "joint": [
+    0.5,
+    1.25,
+    1.25
+   ],
+   "tris": 32,
+   "dims": [
+    0.5,
+    0.5,
+    1.5
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBR",
+   "joint": [
+    -0.5,
+    1.25,
+    1.25
+   ],
+   "tris": 32,
+   "dims": [
+    0.5,
+    0.5,
+    1.5
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    1.5,
+    2.375
+   ],
+   "tris": 20,
+   "dims": [
+    0.5,
+    0.25,
+    0.75
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "EarL",
+   "joint": [
+    0.75,
+    -0.125,
+    4.0
+   ],
+   "tris": 40,
+   "dims": [
+    0.75,
+    0.75,
+    1.0
+   ],
+   "parent": "Head"
+  },
+  {
+   "name": "EarR",
+   "joint": [
+    -0.75,
+    -0.125,
+    4.0
+   ],
+   "tris": 40,
+   "dims": [
+    0.75,
+    0.75,
+    1.0
+   ],
+   "parent": "Head"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body",
+   "Ear": "Head"
+  },
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegFL": "Body",
+  "LegFR": "Body",
+  "LegBL": "Body",
+  "LegBR": "Body",
+  "Tail": "Body",
+  "EarL": "Head",
+  "EarR": "Head"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 342,
+  "CutBack": 336
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0,
+ "glb": "Exports/GLB/Animals/Animal_Farm_Goat.glb",
+ "render": "Exports/Renders/Animals/Animal_Farm_Goat.png",
+ "compare": "BlenderScripts/_review/Animal_Farm_Goat_compare.png",
+ "seconds": 4.1
+}

@@ -1,0 +1,30 @@
+{
+  "id": "Animal_Swamp_BogSalamander",
+  "category": "Animals",
+  "size_studs": {
+    "w": 2.85,
+    "d": 4.05,
+    "h": 3.2
+  },
+  "voxel_studs": 0.2,
+  "palette": [
+    "#7B54BC",
+    "#6542A4",
+    "#FE9CE2",
+    "#C1ED63",
+    "#F5F4F4",
+    "#221B2E"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "Long purple body, darker underneath, 4 to 5 lime squares in a row on each side of the back: Neon-ready",
+    "Wide head with a happy smile, black eyes with a white glint",
+    "3 pink gill stalks with square ends on each side of the head",
+    "4 short legs with 3 pink toes",
+    "Long flat tail with a tall stepped pink fin on top",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

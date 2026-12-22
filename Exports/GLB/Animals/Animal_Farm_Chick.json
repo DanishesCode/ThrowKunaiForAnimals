@@ -1,0 +1,159 @@
+{
+ "id": "Animal_Farm_Chick",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.3,
+ "tris": 484,
+ "size_studs": {
+  "w": 3.0,
+  "d": 2.7,
+  "h": 3.6
+ },
+ "bbox_min": [
+  -1.5,
+  -1.2,
+  0.0
+ ],
+ "bbox_max": [
+  1.5,
+  1.5,
+  3.6
+ ],
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 64,
+   "dims": [
+    2.4,
+    1.8,
+    0.9
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    0.0,
+    1.5
+   ],
+   "tris": 316,
+   "dims": [
+    2.4,
+    2.7,
+    2.4
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegL",
+   "joint": [
+    0.45,
+    0.15,
+    0.6
+   ],
+   "tris": 30,
+   "dims": [
+    0.6,
+    0.6,
+    0.9
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegR",
+   "joint": [
+    -0.45,
+    0.15,
+    0.6
+   ],
+   "tris": 30,
+   "dims": [
+    0.6,
+    0.6,
+    0.9
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    0.9,
+    1.05
+   ],
+   "tris": 20,
+   "dims": [
+    0.6,
+    0.3,
+    0.3
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "WingL",
+   "joint": [
+    1.2,
+    0.0,
+    1.5
+   ],
+   "tris": 12,
+   "dims": [
+    0.3,
+    0.9,
+    0.6
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "WingR",
+   "joint": [
+    -1.2,
+    0.0,
+    1.5
+   ],
+   "tris": 12,
+   "dims": [
+    0.3,
+    0.9,
+    0.6
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body"
+  },
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegL": "Body",
+  "LegR": "Body",
+  "Tail": "Body",
+  "WingL": "Body",
+  "WingR": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 188,
+  "CutBack": 314
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0
+}

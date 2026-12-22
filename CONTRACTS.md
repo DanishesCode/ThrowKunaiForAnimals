@@ -9,17 +9,18 @@ To change a contract, ask the lead. Never change one silently.
 - **First throw by about 10 s**, reveal finished by about 25 s for a new player.
 - **Prices:** Bamboo $500, Iron $1,000. **Savanna** unlocks at 1.5K Range. **Index total** is 104.
 - **SFX** use `Sound` + `SoundGroup` (pooled). The Esc ding uses the Audio API, as its skill ships it.
+- **Kid-friendly only (user's rule).** Nothing sexual, suggestive, gory, hateful or otherwise inappropriate in any picture, model, sound, name or text. Look at every picture and listen to or read the title of every sound before it is used; anything doubtful is dropped, not reworded. Only the lead uploads, after looking at each file.
 - Never publish the game. Never invent an asset id: unknown ids are `"rbxassetid://0"` with a `-- TODO asset` comment and a row in `Exports/asset_ids.json`.
 
 ## 2. Ownership (one writer per path)
 Paths starting with a Roblox service are places in the open Studio place. The rest are folders in this repo.
-- **SA-1 Core:** `ReplicatedStorage/Shared/**` (except `IconRegistry`), `ServerScriptService/Services/{PlayerData,Plot,CorridorSpawn,Throw,DummyTraining,EconomyShop}Service`, `ServerScriptService/Main` (Script)
+- **SA-1 Core:** `ReplicatedStorage/Shared/**` (except `IconRegistry`, `Config/RetentionConfig` and `Config/MetricBenchmarks`), `ServerScriptService/Services/{PlayerData,Plot,CorridorSpawn,Throw,DummyTraining,EconomyShop}Service`, `ServerScriptService/Main` (Script)
 - **SA-2 UI:** `StudioBuilders/ui/**`, `ReplicatedStorage/Shared/IconRegistry`, `StarterPlayer/StarterPlayerScripts/Controllers/{HUD,ShopAndIndex,PlotPlacement}Controller`, everything in `StarterGui`
 - **SA-3 Sheets and icons (runs Codex):** `ConceptSheets/**`, `Exports/Images/**`
 - **SA-4 Blender:** `BlenderScripts/**`, `Exports/GLB/**`, `Exports/Renders/**`, `StudioBuilders/map/**`, `Workspace.Map`, `ReplicatedStorage.Assets`
 - **SA-5 VFX and SFX (runs Codex):** `ReplicatedStorage/VFX/**`, `ReplicatedStorage/Audio/**`, `Exports/Audio/**`
-- **SA-6 Throw feel:** `ReplicatedStorage/Anim/**`, `StarterPlayer/StarterPlayerScripts/Controllers/{AimAndThrow,ThrowCutsceneAndReveal,DummyQTE}Controller`
-- **SA-7 Retention:** `ServerScriptService/Services/{GoalChain,WeatherEvent,MutationForge,PlaytimeRewards,AfkDojo,Metrics,Streak,Bounty,Rebirth,OfflineVault}Service`, `StarterPlayer/StarterPlayerScripts/Controllers/{GoalGuide,EscapeMenuPopup,AfkDojo,MetricsTab,Retention}Controller`
+- **SA-6 Throw feel:** `ReplicatedStorage/Anim/**` (except `AnimalRig` and `AnimalClips`, which are the lead's), `StarterPlayer/StarterPlayerScripts/Controllers/{AimAndThrow,ThrowCutsceneAndReveal,DummyQTE}Controller`
+- **SA-7 Retention:** `ReplicatedStorage/Shared/Config/{RetentionConfig,MetricBenchmarks}`, `ServerScriptService/Services/{GoalChain,WeatherEvent,MutationForge,PlaytimeRewards,AfkDojo,Metrics,Streak,Bounty,Rebirth,OfflineVault}Service`, `StarterPlayer/StarterPlayerScripts/Controllers/{GoalGuide,EscapeMenuPopup,AfkDojo,MetricsTab,Retention}Controller`
 - **Lead:** this file, `StarterPlayer/StarterPlayerScripts/Main` (LocalScript), `.agents/`, git commits, playtests, uploads, passes and products.
 
 ## 3. Working rules
@@ -28,26 +29,36 @@ Paths starting with a Roblox service are places in the open Studio place. The re
 - **Scripts live in Studio. Do not use Rojo.** Create and edit them with the Roblox Studio MCP: `multi_edit` (with `className` for a new script), `script_read`, `script_grep`. Studio is the only copy, so read before you edit and never overwrite a whole script you don't own. After writing a module, check that it compiles and requires cleanly with `execute_luau` on a clone.
 - **Luau:** `--!strict`, tabs, one table per module. Services and controllers expose `Init()` (no yielding, wire up) then `Start()`. `Main` requires them all, runs every `Init`, then every `Start`, each in its own `xpcall`.
 - **Check Roblox APIs** with `get_best_practices` / `http_get` rather than memory, and query the vault with `python "C:/Vaults/fwjelaa/fwjelaa vault/_tools/vault.py" "<question>"`.
+- **Use fwjelaa wherever it fits:** load the matching `fwjelaa:*` skill before each part of the work, and list the skills you used in your `.agents/notes/SA-N.md`.
 - **Speed:** run independent work at the same time, keep check scripts to about a minute, at most 3 Blender processes at once. Never skip a check to save time.
 - **Report** faithfully: what is done, what was tested and how, what failed, what is missing.
 
 ## 4. World layout (studs, Y up, corridor runs toward -Z)
-- Hub ground top at `Y = 0`, `X -110..110`, `Z 0..270`, stud-grass walls around it.
-- Launch strip: `X -45..45`, `Z 0..12`, top at `Y = 1`. Players throw toward `-Z`.
-- Corridor: `X -45..45`, floor top at `Y = -28`. Biome `i` (1..12) covers `Z = -120*(i-1)` to `-120*i`. Rims at `Y = 0`, 40 studs wide on each side.
-- Spawn: `(0, 3, 40)` facing `-Z`. The avenue `X -30..30` stays clear from spawn to the strip.
-- 8 plots, 48 x 48, facing the avenue: centres `X = -70` and `+70`, `Z = 60, 115, 170, 225`. Plots 1-4 on the left, 5-8 on the right. **Server size is 8.**
-- Kunai Shop `(-75, 0, 20)`, Sell stall `(75, 0, 20)`, Exclusive kunai pedestal `(-40, 0, 22)`, Exclusive egg pedestal `(40, 0, 22)`, Free Gift chest `(30, 0, 34)`, Mutation Forge `(-95, 0, 34)`, Yeti `(-84, 0, 36)`, Bounty Hunter `(95, 0, 34)`, AFK Torii gate `(0, 0, 262)`, leaderboards `(-40 / 0 / 40, 0, 250)`, Weather board `(-100, 0, 14)`, Update board `(100, 0, 14)`.
-- `Workspace.Map` holds `Hub`, `Corridor.Biome01..12`, `Plots.Plot1..8`, `Anchors`, `Triggers`.
-- Each `PlotN` has attribute `PlotId` and children `Base`, `Fence`, `SignExpand`, `SignDummy`, `DummyAnchor`, `AnimalArea` (invisible part), `OwnerAnchor`, `SpawnAnchor`.
+- Hub ground top at `Y = 0`, `X -144..144`, `Z 12..120`, checker walls 15 high with terraces around it.
+- Launch strip: `X -45..45`, `Z 0..12`, top at `Y = 0`, flush with the lawn. Players throw toward `-Z`.
+- Corridor: `X -45..45`, floor top at `Y = -28`. Biome `i` (1..12) covers `Z = -120*(i-1)` to `-120*i`. Rims at `Y = 15` (lane walls 43 high), 40 studs wide on each side.
+- Spawn: `(0, 3, 40)` facing `-Z`.
+- 5 plots, 48 x 48, in one row along the back wall, gates facing `-Z`: centres `X = -110, -55, 0, 55, 110`, `Z = 90`. **Server size is 5.**
+- Hub objects: never write a position in code. Read `Map.Anchors.<Name>` through `Shared.MapAnchors`, which waits for it. Positions are in the layout page.
+- **The hub layout is 1 to 1 with Throw Axe (user's decision): `StudioBuilders/map/THROW_AXE_LAYOUT.md` replaces the hub positions below. 5 plots, 5 players per server.**
+- `DayNightController` (client) owns ClockTime, Ambient, OutdoorAmbient and the Atmosphere: 12-minute cycle from the server clock, 60% day. Nothing else writes those.
+- `Workspace.Map` holds `Hub`, `Corridor.Biome01..12`, `Plots.Plot1..5`, `Anchors`, `Triggers`.
+- Each `PlotN` has attribute `PlotId` and children `Fence`, `SignExpand` (with `Panel`), `SignDummy` (the round upgrade pad), `DummyAnchor` (outside the fence), `AnimalArea` (invisible part), `OwnerAnchor`, `SpawnAnchor`. No base.
+- World labels: `StarterGui.WorldLabelsGui` + `HubLabelsController`. Signs need a flat part named `Panel` in `Hub.Shops.{KunaiShop,SellStall,WeatherBoard,UpdateBoard}`, Front face toward the player.
 - Spawn caves: 4 per wall per biome, attachments `Cave_L1..L4`, `Cave_R1..R4` under each biome's `Caves` folder.
 
 ## 5. Art pipeline
 - 1 Blender unit = 1 stud. Origin at bottom centre (kunai: grip centre, blade toward +Y in Blender). Models face `-Y` in Blender, which must end up as Roblox `-Z`: verify with an asymmetric feature, never assume.
 - **Look:** chunky voxels, flat shaded, saturated colour, visible stud bumps. Voxels are greedy-meshed with **vertex colours**, box-projected UVs at 1 stud = 1 UV unit, and one shared tiling stud texture multiplied over the colour. All models share that texture.
+- **Stud tile:** one tile = 1 stud holding 2 x 2 bumps (0.5 stud apart), greyscale near white, seamless. **One bump per voxel** on animals, kunais, dummies and other small models: scale their UVs by voxel size, so a model may use finer voxels (0.25 to 0.5 stud) where its sheet needs them. Map pieces keep 1 stud = 1 UV. SA-4 draws the tile by script, so it is exactly seamless, and saves it at `Exports/Images/Textures/StudTile.png`.
+- GLBs carry vertex colours **encoded as sRGB** (Studio reads them that way; tested) and tiling UVs, no texture. After import every MeshPart gets `TextureID` = `rbxassetid://133055033177727` (the stud tile), `Color` = white and `Material` = SmoothPlastic. Import scale is 1:1 and models face -Z (tested). The `lf.gate` check for UVs outside 0-1 is waived for this reason only.
 - Shared library: `BlenderScripts/_lib/kunai_voxel.py` (SA-4). Every model script uses it and passes `lf.gate()`.
 - **Budgets (tris):** animal 4,000, boss 8,000, kunai 2,500, dummy 3,000, prop 1,500, wall module 2,000, building 10,000 total. Nothing over 20,000.
-- **Animals are split** into named objects `Body`, `Head`, `LegFL`, `LegFR`, `LegBL`, `LegBR`, `Tail`, `WingL`, `WingR` as they apply, each with its origin at its joint, so idle and walk are driven by code. Normal size: 3 to 9 studs long.
+- **Animals are split** into named objects `Body`, `Head`, `LegFL`, `LegFR`, `LegBL`, `LegBR` (two-legged animals: `LegL`, `LegR`), `Tail`, `WingL`, `WingR` as they apply, each with its origin at its joint. Optional extra parts where the animal has them: `Tail2`, `Tail3` (chained behind `Tail`), `Jaw`, `EarL`, `EarR`. Normal size: 3 to 9 studs long.
+- **Animals are real rigs with real animation clips (user's request).** Each `Assets.Animals.<Id>` is a Model with an invisible `Root` (PrimaryPart, on the ground, facing -Z), a Motor6D per part (`Root > Body > everything else`), and an `AnimationController` with an `Animator`. The lead builds the rigs at import from the joints in the model's JSON.
+- **Hub NPCs idle too (user's request).** Same rig rules with the parts `Body, Head, ArmL, ArmR, LegL, LegR` and `rig` = `Npc`. Placed models carry the CollectionService tag `NPC`; the lead's `NpcController` plays `Npc_Idle` on them.
+- Each animal's JSON has `rig`: `Walk` (two or four legs), `Fly`, `Swim` or `Slide` (snakes, slimes). Clips are shared per rig type: `Idle, Walk, Run, Alert, Hit, Happy`. Nothing else moves an animal's parts.
+- `ReplicatedStorage/Anim/AnimalRig` (lead) is the only way to show an animal: `AnimalRig.new(id, parent, {scale?, mutation?}) -> rig`, with `rig.Model`, `rig:PivotTo(cf)` (ground point), `rig:Play(clip, {fade?, speed?})`, `rig:Destroy()`. It handles random start times and pauses rigs that are far away.
 - **Names:** ids exactly as in the spec, such as `Animal_Farm_Chick`, `Kunai_03_IronShinobi`, `Dummy_01_WoodStraw`, `Prop_Farm_HayBale`, `Hub_KunaiShop_Stall`. In Studio they sit at `ReplicatedStorage.Assets.{Animals,Kunais,Dummies,Dice,Eggs,Props}.<Id>`.
 - **Density:** each biome slice has at least 40 placed props on the floor edges and rims, from its 4 props in 3 sizes plus clutter variants. The middle 50 studs of the floor stay clear for animals.
 - Sheets: `ConceptSheets/<Category>/<Id>_360.png` + `<Id>_spec.json` = `{id, category, size_studs:{w,d,h}, voxel_studs, palette:[hex], features:[...], references:[...]}`.
@@ -60,11 +71,23 @@ Configs return arrays in progression order plus a `ById` map. Money and Range ar
 - `KunaisConfig`: `{Id, Name, Rarity, Dice = {"Normal","Gold",...}, Price?, RangeUnlock?, Robux?, SizeBonus?}`
 - `DiceConfig`: `{Id, Faces = {number}}`. Luck is the product of every die rolled.
 - `SizesConfig`: `Normal 1, Big 1.5, Large 2.25, Huge 3.4, Massive 5, Gigantic 7.5, Colossal 11, Titanic 17` as the income multiplier, plus a separate `Scale` capped so Titanic still fits a plot.
+- Volcano's trail is `Trail_Ember`. There is no Royal trail. The Celestial Kunai counts as a paid random item.
 - `MutationsConfig`: Silver, Gold, Ruby, Frost, Void, Rainbow, Celestial with `Multiplier`, `Weight`, `Tint`.
 - `RangeMath.RangeToZ(range)` and `ZToRange(z)`: log interpolation inside each biome's 120 studs, shared by client and server.
 - Profile key `User_<UserId>`. Fields: `Cash, Range, RangeCap, Kunais, Equipped, DummyTier, DiceUpgrades, Animals = {[uid] = {Id, Size, Mutation, Placed, Slot?}}, PlotSlots, Index, Trail, LuckyThrows, Shards, Goals, Tutorial, Streak, Playtime, Rebirths, Receipts, Settings, LastSeen, Stats`.
 - `PlayerDataService`: `Get(player)`, `Update(player, fn)`, `Changed` signal, `WaitForLoaded(player)`. All other services go through it.
 - Currency only through `EconomyShopService.Grant(player, currency, amount, reason)` and `Spend(...)`, so analytics and metrics see everything.
+
+### Hooks between SA-1 and SA-7
+- Currencies: `Cash, Range, LuckyThrows, Shards`.
+- SA-1 fires (`Shared/Signal`): `EconomyShopService.CurrencyChanged(player, currency, delta, balance, reason)`, `EconomyShopService.PurchaseGranted(player, productKey, robux)`, `ThrowService.Caught(player, {animalId, sizeSteps, mutation, luck, lucky, uid})`, `DummyTrainingService.Hit(player, isPerfect)`, `PlotService.Placed(player, uid)`.
+- SA-1 provides `PlotService.GiveAnimal(player, animalId, {Size, Mutation}) -> uid`. Server only, never reachable from a remote.
+- SA-7 sets player attributes from the server: `InTutorial`, `FrenzyUntil` (unix time), `LuckMult`, `CashMult`, `RangeMult`. SA-1 treats a missing one as 1 (or 0 for `FrenzyUntil`), clamps it to a sane maximum, and feeds `LuckMult` and the Frenzy die into `Odds` so shown odds match the roll.
+- SA-7 provides `WeatherEventService.Get()` and `WeatherEventService.SpawnMods(animalDef, biomeWeight) -> number, forcedMutation?`, where `biomeWeight` is the sum of that biome's own `SpawnWeight`s before mods.
+- `SpawnMods` for a normal animal returns a multiplier on `SpawnWeight`. For a `Limited` animal the number is the weight itself, already sized as a share of `biomeWeight` (0 outside its event), and the spawner adds `AnimalsConfig.ByBiome.Event` to every biome's roll.
+- SA-7 fires `WeatherEventService.Started(weatherId)`. SA-1 then respawns about 3 of every 10 animals per biome, never one that is the target of a throw in progress.
+- `forcedMutation` is a `MutationsConfig` id fixed when the animal spawns, sent in `CorridorAnimals` so its tint shows, and passed to `Odds` as `minMutation`.
+- No circular requires: SA-7 services may require SA-1's at the top. SA-1 services require SA-7's only inside functions after `Start`, with a safe default if missing.
 
 ## 7. Network (`Shared/Net`)
 Typed wrapper: `Net.Event(name)`, `Net.Function(name)`; server handlers get type checks and a per-player rate limit. The client only ever sends intent.
@@ -72,20 +95,45 @@ Typed wrapper: `Net.Event(name)`, `Net.Function(name)`; server handlers get type
 - **Throw:** `RequestThrow {animalUid, lucky} -> ThrowResult {ok, throwId, animalId, luck, dice = {{type, face}}, sizeSteps, mutation?, income, oneIn, isNew, uid}`, `RevealDone {throwId}`, `SpectateThrow`
 - **Training:** `DummyHit {}`, `DummyQTE {qteId, clientTime}`, `QTEStart`
 - **Plot:** `PlaceAnimal {uid, slot?}`, `AutoPlace {uid}`, `PickUp {uid}`, `Sell {uid}`, `SellAll`, `EquipBest`, `ExpandPlot`, `UpgradeDummy`
-- **Shop:** `BuyKunai {id}`, `EquipKunai {id}`, `EquipTrail {id}`, `SetRangeCap {value}`, `RedeemCode {code}`, `PromptProduct {key, giftTo?}`, `GetOdds {key}`
-- **Retention:** `ClaimGoal`, `ClaimPlaytime {tier}`, `ClaimFirstGift`, `ClaimOffline`, `ClaimStreak`, `ClaimBounty {id}`, `ForgeMutate {uid, tier}`, `Rebirth`, `AfkSet {on}`, `GetMetrics {range}`
+- **Shop:** `BuyKunai {id}`, `EquipKunai {id}`, `EquipTrail {id}`, `SetRangeCap {value}`, `SetSetting {key, value}`, `RedeemCode {code}`, `PromptProduct {key, giftTo?}`, `GetOdds {key}`
+- **Retention:** `ClaimGoal`, `ClaimPlaytime {tier}`, `ClaimFirstGift`, `ClaimOffline`, `ClaimStreak`, `ClaimBounty {id}`, `ForgeMutate {uid, tier}`, `Rebirth`, `AfkSet {on}`, `GetMetrics {range}`, `AfkRejoin` (function; server checks the player is in AFK mode and idle, and only ever teleports that player to this same place)
+- **Retention to client:** `Retention {kind, data}` (event: SA-7 state views, AFK payouts, Frenzy)
+
+### Payloads and the shared client profile
+- `Shared/ClientProfile` (SA-1) is the only listener to `ProfileInit` and `ProfilePatch`. API: `Get()`, `WaitForLoaded()`, `Observe(path, fn) -> disconnect`, which also calls `fn` once with the current value. Every controller reads the profile through it.
+- `CorridorAnimals`: `{kind = "full", list}` on join or request, then `{kind = "delta", add, remove, move}`. Each animal is `{uid, id, x, z, yaw, mutation?}`. The client asks for the full list when its controller starts, so late joiners never miss it.
+- `SpectateThrow`: `{userId, throwId, kunaiId, animalId, targetUid, targetPos, sizeSteps, mutation?}`.
+- `QTEStart`: `{qteId, startsAt, duration, sweetFrom, sweetTo}` in `workspace:GetServerTimeNow()` time. `DummyQTE.clientTime` uses the same clock; the server clamps it by ping.
+- `DummyHit` answers with `{gain, perfect}` so range pops show the real number.
+- `ThrowResult.first = true` on the player's first ever throw.
 
 The server decides the throw result before any cutscene plays, saves it at once, and credits the animal even if the player leaves mid-reveal.
 
 ## 8. UI
 - The 12 ScreenGuis and child names are those in spec section 5. Repeating items live in a `Templates` folder inside their ScreenGui with `Visible = false`.
 - Controllers find elements by those names. Runtime `Instance.new("ScreenGui")` is forbidden, and so is building menus in code.
+- **The HUD stays as empty as Throw Axe (user's decision, wins over spec section 5).** Same layout on every device, matching `UIReferences/01` and `04`.
+  - Always: Shop and Index on the left; Animals and Auto on the right; a small Lucky Throw with Details at the top right; a gift icon and a settings gear in the top bar row; Range and Cash as small text at the bottom left; the goal as one line of outlined text at the top centre.
+  - Only when needed: the Range bar (replaces the goal line) and 2x Range while training; Frenzy while charging or active; AUTO PLACE while holding an animal; weather text in the last 60 s before an event and during it.
+  - Quests, Daily, Playtime, Rebirth, Invite and AFK Dojo are rows in the menu the gift icon opens. Starter Pack is the first card in the Robux shop.
+  - The whole HUD hides while a screen is open and during aiming and reveals. New HUD elements need the lead's OK.
+- **Icons:** use the vault's `80 Reference Library/ui-icons` wherever a similar one exists (user's request), `_Glossy` versions first. Codex draws only what the vault lacks. No emoji in the finished UI. Files to upload go to `Exports/Images/Icons/<Key>.png`.
+- MAX RANGE wall: one invisible, non-colliding part carrying SA-2's `MaxRangeWall` SurfaceGui. It is an effect, so no Blender mesh is needed.
+- Aim mode always has a visible `ExitAimButton` of at least 44 px.
 - Font: Fredoka One. Ink `#141122`. Text at least 12 px, touch targets at least 44 px. Check 1920x1080, 667x375 and 390x844.
 - One shared open/close path: `HUDController.OpenScreen(name)` / `CloseScreen(name)`; one modal at a time, none during the first 5 tutorial steps or a reveal.
 
 ## 9. Throw and reveal hooks
 SA-6 owns the timeline and fires named markers. SA-5 supplies the effects:
 - `KunaiVFX.Play(marker, ctx)` and `KunaiSFX.Play(marker, ctx)`
-- Markers in order: `WindUp, LegKick, Stomp, Release, LaunchFrame, FlightLoop, DiceSpawn, DiceLand, LuckMerge, BiomeCross, Contact, HitStop, CoreDrop, SilhouetteRise, SizeUp, MutationRoll, Unmask, RevealCard, IrisOut`
+- Markers in order: `WindUp, LegKick, Stomp, Release, LaunchFrame, FlightLoop, DiceSpawn, DiceHop, DiceLand, LuckAdd, LuckTotal, LuckMerge, BiomeCross, Contact, HitStop, Slice, CoreDrop, EggCrack, EggOpen, SilhouetteRise, OddsRoll, Squash, Leap, SizeUp, MutationRoll, StarLoop, Unmask, RevealCard, IrisOut`. `EggCrack` comes twice (`step` 1, 2). `OddsRoll, Squash, Leap, SizeUp` repeat once per size (`step`); without a size-up there is one `OddsRoll`, one `Squash` and one `Leap`. `DiceSpawn, DiceHop, DiceLand, LuckAdd` repeat once per die; `LuckTotal` only with two or more dice. The dice stay about 3 s for two dice, as in Throw Axe. `MutationRoll` only with a mutation.
 - `ctx`: `{throwId, origin, target, camera, kunaiId, step?, face?, rarity?, mutation?, size?}`
+- Extra `ctx` fields: `kunai` (the moving Model or part, on every marker from WindUp to Contact), `luck` (number, for LuckMerge), `spectate` (true for another player's throw: 3D sound, no camera effects). A place can be a Vector3, CFrame, Attachment, BasePart or Model.
+- `ctx.origin`: ground point at the thrower's front foot for WindUp to Release; that die's or total's position for DiceSpawn to LuckMerge. `ctx.target`: the animal, from Slice to EggOpen an invisible part in its place, and from SilhouetteRise the caught animal's Model.
+- `ctx.halves` (Slice) and `ctx.egg` (CoreDrop to EggOpen): the models, moved by `Anim.Hatch`; nil when an asset is missing (then dust, and the old orb). `ctx.bodyColor`: colours of the hit animal for its dust and cubes. `ctx.length`: seconds the odds tick (OddsRoll).
+- Assets: `Assets.AnimalCuts.<animal id>` with `CutFront` and `CutBack`, pivot as the animal's; `Assets.Props.Egg_Mystery` with `ShellTop`, `ShellBottom`; every other part of the egg is a spot and takes the rarity colour.
+- Children's game: the slice shows no red, no liquid, no wet sounds. Only toy blocks, dust and light.
+- SA-5 owns the only Highlight on the revealed animal (silhouette, rim, tint, unmask). SA-6 owns its scale and position. The egg (or orb) lands 0.40 s after CoreDrop. The stage (coloured wall, dark floor, black of the leap) belongs to `Anim.ThrowStage`; SizeUp has no flash.
+- IrisOut: SA-5 fades the reveal effects; SA-6 plays the wipe with `CircularIrisWipe`. Speedlines and flashes are drawn in the world, so `ImpactFrameOverlay` stays empty.
+- Debris uses the Blender mesh `ReplicatedStorage.Assets.Props.VFX_Chunk` (SA-4). Pooled client-only cubes are the fallback until it is imported.
 - Everything must be skippable: `KunaiVFX.Stop(throwId)` cleans up at any point. Honour the Reduced Motion setting: no full-screen flashes.

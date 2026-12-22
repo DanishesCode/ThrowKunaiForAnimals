@@ -1,0 +1,33 @@
+{
+  "id": "Animal_Forest_GrizzlyBear",
+  "category": "Animals",
+  "size_studs": {
+    "w": 4.25,
+    "d": 5.05,
+    "h": 6.0
+  },
+  "voxel_studs": 0.35,
+  "palette": [
+    "#8B4A25",
+    "#542B18",
+    "#E3A163",
+    "#33231D",
+    "#F9BC32",
+    "#C43025"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "Massive brown body with a stepped shoulder hump and a darker brown back",
+    "Head set low and forward, tan muzzle, wide black nose, square ears",
+    "Black square eyes with a white glint",
+    "Red sash 2 blocks high all round the belly, with a round gold buckle 4 blocks wide on the front",
+    "4 thick legs with dark paws, 3 cream claw blocks on each",
+    "Stub tail 2 x 2 blocks",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png",
+    "MapReferences/Snipe_11_Biome_Forest_PinkTrees_Mushrooms.png",
+    "AnimalReferences/12_Animal_Index_Farm_Chick_Bull_Silhouettes.png"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "Animal_Farm_Bull",
+  "category": "Animals",
+  "size_studs": {
+    "w": 3.8,
+    "d": 4.75,
+    "h": 6.0
+  },
+  "voxel_studs": 0.33,
+  "palette": [
+    "#463943",
+    "#EDDABD",
+    "#C69243",
+    "#EBC375",
+    "#D42A2E"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "4 thick legs, 2.5 x 2.5 blocks, straw-gold band 1 block high above black hooves",
+    "Heavy charcoal body with a stepped shoulder hump, much higher at the front than at the back",
+    "Ivory horns 2 blocks thick: 2 blocks out sideways, then 3 up, with 1 bronze tip block",
+    "Low head with a heavy brow, 1-block glowing red eyes, beige muzzle 5 x 2",
+    "Thick gold nose ring, 3 x 3 with a 1-block hole, hangs in front of the muzzle",
+    "Straw rope collar 1 block thick, slopes from the shoulder top down to the chest",
+    "3 white zigzag paper tags on the chest, the middle one longest",
+    "Small gold diamond on the forehead: ONE single gold cube turned 45 degrees, or a plain 2 x 2 gold square. Do not build it from 5 blocks: that makes a plus and reads as a cross",
+    "Thin tail with a 2 x 2 tuft",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/12_Animal_Index_Farm_Chick_Bull_Silhouettes.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png",
+    "MapReferences/Snipe_10_Biome_Farm_GreenStuds_Trees_Fences.png"
+  ]
+}

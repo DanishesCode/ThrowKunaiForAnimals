@@ -1,0 +1,83 @@
+{
+ "id": "Hub_ExclusivePedestal_Egg",
+ "category": "Hub",
+ "class": "building",
+ "voxel_studs": 0.5,
+ "tris": 1192,
+ "size_studs": {
+  "w": 9.0,
+  "d": 8.0,
+  "h": 8.0
+ },
+ "bbox_min": [
+  -4.5,
+  -4.0,
+  0.0
+ ],
+ "bbox_max": [
+  4.5,
+  4.0,
+  8.0
+ ],
+ "parts": [
+  {
+   "name": "Disc",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 140,
+   "dims": [
+    8.0,
+    8.0,
+    0.5
+   ]
+  },
+  {
+   "name": "Glow",
+   "joint": [
+    0.0,
+    0.0,
+    0.5
+   ],
+   "tris": 476,
+   "dims": [
+    7.0,
+    7.0,
+    0.5
+   ]
+  },
+  {
+   "name": "Item",
+   "joint": [
+    0.0,
+    0.0,
+    5.5
+   ],
+   "tris": 576,
+   "dims": [
+    9.0,
+    4.0,
+    5.0
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y",
+  "neon": [
+   "Glow"
+  ],
+  "item": {
+   "pivot": [
+    0,
+    0,
+    5.5
+   ]
+  }
+ },
+ "uv": "stud",
+ "tints": {}
+}

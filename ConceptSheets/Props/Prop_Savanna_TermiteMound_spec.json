@@ -1,0 +1,27 @@
+{
+  "id": "Prop_Savanna_TermiteMound",
+  "category": "Props",
+  "size_studs": {
+    "w": 5.05,
+    "d": 3.25,
+    "h": 9.0
+  },
+  "voxel_studs": 0.45,
+  "palette": [
+    "#CB6228",
+    "#A54B1E",
+    "#E47E3B",
+    "#3B1707"
+  ],
+  "features": [
+    "Tall stepped red-orange spire with lower side towers, 2 on the front and more at the back",
+    "Lighter orange top blocks on each tower",
+    "4 dark square holes on the front of different sizes, 1 block deep",
+    "Small doorway at the bottom front with a lighter stepped frame",
+    "The back is plain"
+  ],
+  "references": [
+    "MapReferences/Snipe_12_Biome_Savanna_YellowGrass_AcaciaTrees.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "Animal_Savanna_Zebra",
+  "category": "Animals",
+  "size_studs": {
+    "w": 2.05,
+    "d": 4.6,
+    "h": 6.5
+  },
+  "voxel_studs": 0.32,
+  "palette": [
+    "#2A2533",
+    "#EAE6EE",
+    "#FB65A4",
+    "#FDC53C"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "White body with black horizontal stripes 1 to 2 blocks high, the same on both sides, striped legs",
+    "White head with a long black muzzle",
+    "Black square eyes with a white glint block",
+    "White ears, pink inside",
+    "Stiff mohawk mane 2 blocks wide, black and white bands, from the forehead to the shoulders",
+    "Neck band of pink and gold blocks",
+    "4 legs with black hooves",
+    "Thin tail with black and white bands and a black tuft",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png",
+    "AnimalReferences/13_Animal_Index_Savanna_Full_8_Icons.png",
+    "AnimalReferences/03_Animal_Pink_Elephant_Big_Reveal.png"
+  ]
+}

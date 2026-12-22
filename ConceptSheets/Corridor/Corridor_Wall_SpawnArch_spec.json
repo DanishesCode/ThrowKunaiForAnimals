@@ -1,0 +1,33 @@
+{
+  "id": "Corridor_Wall_SpawnArch",
+  "category": "Corridor",
+  "size_studs": {
+    "w": 30.0,
+    "d": 8.0,
+    "h": 28.0
+  },
+  "voxel_studs": 1.5,
+  "palette": [
+    "#854D33",
+    "#563126",
+    "#75BCF3",
+    "#06080D",
+    "#5CC61E",
+    "#329C1A"
+  ],
+  "features": [
+    "Tiling wall module: must be exactly 30 wide so 4 modules fill one 120-stud biome side (the picture is drawn about 2 studs narrow)",
+    "Face: 2-tone brown checkerboard of about 3-stud squares, flat side edges with no overhang",
+    "Doorway in the exact centre at ground level, 10 wide and 15 high inside the frame, pure near-black, stepped in 3 steps toward the top",
+    "Pale ice-blue stone frame about 2.5 studs wide, sticks out 1 stud from the face, 4 steps per side",
+    "Diamond keystone at the peak, about 4 studs across: build it as a stepped diamond, not a rotated cube",
+    "Grass lip 3 to 4 studs high on top, two greens, with drips hanging 2 to 5 studs further down",
+    "Back is flat brown checkerboard with no doorway",
+    "Neutral base: SA-4 recolours wall, grass and frame per biome"
+  ],
+  "references": [
+    "MapReferences/ThrowAxe_06_Corridor_WallArches_BiomeStrips.png",
+    "MapReferences/Snipe_10_Biome_Farm_GreenStuds_Trees_Fences.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "Kunai_02_Bamboo",
+  "category": "Kunais",
+  "size_studs": {
+    "w": 1.1,
+    "d": 0.35,
+    "h": 3.8
+  },
+  "voxel_studs": 0.095,
+  "palette": [
+    "#8ECB29",
+    "#5B9D14",
+    "#357313",
+    "#F6E79B",
+    "#E3A63B"
+  ],
+  "features": [
+    "Parts: Blade, Collar, Handle, Ring",
+    "Origin at the grip centre, point up in the sheet",
+    "Leaf-shaped bright green bamboo blade about 13 blocks wide with a pale cream 1-block border",
+    "2 darker green node bands across the blade, 2 blocks high, raised 1 block",
+    "1 stepped green leaf on each side at the collar, 7 blocks long, pointing up and out",
+    "Tan twine binding: 3 separate rings, each 2 blocks high",
+    "Green stem handle 5 to 6 blocks wide with 2 raised dark node rings",
+    "Pale cream square ring 8 x 9 with a 5 x 5 open hole",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "UIReferences/07_Shop_Weapon_Cards_Early_Tiers.png",
+    "AnimationAndImpactReferences/10_Flight_Spinning_Weapon_3DDice_Tumble.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

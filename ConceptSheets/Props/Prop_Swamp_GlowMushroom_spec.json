@@ -1,0 +1,26 @@
+{
+  "id": "Prop_Swamp_GlowMushroom",
+  "category": "Props",
+  "size_studs": {
+    "w": 5.5,
+    "d": 5.5,
+    "h": 7.0
+  },
+  "voxel_studs": 0.35,
+  "palette": [
+    "#2CC6BB",
+    "#268495",
+    "#BDF9EC",
+    "#8B43C5",
+    "#5B3694"
+  ],
+  "features": [
+    "3 mushrooms: 1 tall in the middle, 1 medium at the front right, 1 small at the back left",
+    "Teal caps in steps with a darker lower rim and pale mint square spots: Neon-ready",
+    "Purple gills under the caps, pale lilac square stems",
+    "Purple moss mound in 2 to 3 steps with a few lighter blocks"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

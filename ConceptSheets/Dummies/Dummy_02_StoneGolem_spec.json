@@ -1,0 +1,33 @@
+{
+  "id": "Dummy_02_StoneGolem",
+  "category": "Dummies",
+  "size_studs": {
+    "w": 4.85,
+    "d": 3.0,
+    "h": 7.5
+  },
+  "voxel_studs": 0.3,
+  "palette": [
+    "#7D8494",
+    "#545C6B",
+    "#3E4552",
+    "#73AC24",
+    "#4B8429",
+    "#FDCA29"
+  ],
+  "features": [
+    "Parts: Base, Post, Torso, Head",
+    "Square stone head with a heavy dark V-shaped brow, glowing amber eyes 2 x 2 and a stone jaw that sticks out 1 block",
+    "Moss caps on the head, both shoulders and the base, dripping down 1 to 2 blocks",
+    "Torso of light grey boulders split by dark crack channels 1 block wide",
+    "Blocky stone arm stubs, 3 x 3 x 4",
+    "Target on the chest: square rings, sticks out 1 block, amber and grey",
+    "Dark stone post on a 2-step stone base with moss",
+    "Left and right sides mirror each other apart from the crack pattern: mirror it"
+  ],
+  "references": [
+    "CoreLoopAndFeatureReferences/07_Progression_Training_Dummies_Knight.png",
+    "MapReferences/Snipe_02_Hub_NPCs_Yeti_And_BountyHunter.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

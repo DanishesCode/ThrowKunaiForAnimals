@@ -1,0 +1,32 @@
+{
+  "id": "Animal_Volcano_Hellhound",
+  "category": "Animals",
+  "size_studs": {
+    "w": 2.6,
+    "d": 4.3,
+    "h": 5.4
+  },
+  "voxel_studs": 0.24,
+  "palette": [
+    "#4C3345",
+    "#FC6503",
+    "#EDBC3B",
+    "#FEF394",
+    "#EDE6E1"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "Young playful dog in dark volcanic brown-purple, orange lava cracks 1 block wide",
+    "Tall pointed ears, orange inside",
+    "White muzzle, black nose, orange tongue hanging out, glowing yellow square eyes",
+    "Grey stone collar, round orange and gold gem in front",
+    "Stepped flames in orange and yellow along the back",
+    "4 legs that fade from orange to yellow at the paws",
+    "Tail is an upright flame, yellow at the top",
+    "Glowing parts are Neon-ready",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+ "id": "Hub_SellAnimals_Stall",
+ "category": "Hub",
+ "class": "building",
+ "voxel_studs": 0.5,
+ "tris": 828,
+ "size_studs": {
+  "w": 15.5,
+  "d": 9.0,
+  "h": 17.0
+ },
+ "bbox_min": [
+  -9.5,
+  -5.5,
+  0.0
+ ],
+ "bbox_max": [
+  6.0,
+  3.5,
+  17.0
+ ],
+ "parts": [
+  {
+   "name": "Stall",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 816,
+   "dims": [
+    15.5,
+    9.0,
+    17.0
+   ]
+  },
+  {
+   "name": "Panel",
+   "joint": [
+    0.0,
+    -0.25,
+    12.5
+   ],
+   "tris": 12,
+   "dims": [
+    7.0,
+    0.5,
+    2.0
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y",
+  "counter": {
+   "top": 4.0,
+   "front_y": -3.5
+  },
+  "panel": {
+   "width": 7,
+   "height": 2
+  }
+ },
+ "uv": "stud",
+ "tints": {}
+}

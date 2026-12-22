@@ -1,0 +1,92 @@
+{
+ "id": "Hub_AFKDojo_ToriiGate",
+ "category": "Hub",
+ "class": "building",
+ "voxel_studs": 0.5,
+ "tris": 970,
+ "size_studs": {
+  "w": 23.0,
+  "d": 4.0,
+  "h": 22.5
+ },
+ "bbox_min": [
+  -11.5,
+  -2.0,
+  0.0
+ ],
+ "bbox_max": [
+  11.5,
+  2.0,
+  22.5
+ ],
+ "parts": [
+  {
+   "name": "Torii",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 862,
+   "dims": [
+    23.0,
+    4.0,
+    22.5
+   ]
+  },
+  {
+   "name": "Plaque",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 20,
+   "dims": [
+    3.0,
+    0.5,
+    4.0
+   ]
+  },
+  {
+   "name": "Lantern",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 88,
+   "dims": [
+    21.0,
+    2.0,
+    2.5
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y",
+  "neon": [
+   "Lantern"
+  ],
+  "opening": {
+   "width": 11,
+   "height": 15
+  },
+  "plaque": {
+   "size": [
+    3,
+    4
+   ],
+   "centre": [
+    0,
+    -2.0,
+    18.0
+   ],
+   "face": "-Y, stud-free"
+  }
+ },
+ "uv": "stud",
+ "tints": {}
+}

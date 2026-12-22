@@ -1,0 +1,89 @@
+{
+ "id": "Kunai_08_TidalTrident",
+ "category": "Kunais",
+ "class": "kunai",
+ "voxel_studs": 0.12,
+ "tris": 804,
+ "size_studs": {
+  "w": 1.56,
+  "d": 4.2,
+  "h": 0.6
+ },
+ "bbox_min": [
+  -0.78,
+  0.0,
+  -0.12
+ ],
+ "bbox_max": [
+  0.78,
+  4.2,
+  0.48
+ ],
+ "parts": [
+  {
+   "name": "Prongs",
+   "joint": [
+    0.0,
+    1.2,
+    0.18
+   ],
+   "tris": 284,
+   "dims": [
+    1.56,
+    1.92,
+    0.36
+   ]
+  },
+  {
+   "name": "Collar",
+   "joint": [
+    0.0,
+    1.2,
+    0.18
+   ],
+   "tris": 220,
+   "dims": [
+    1.08,
+    0.6,
+    0.6
+   ]
+  },
+  {
+   "name": "Handle",
+   "joint": [
+    0.0,
+    1.2,
+    0.18
+   ],
+   "tris": 140,
+   "dims": [
+    0.84,
+    0.96,
+    0.36
+   ]
+  },
+  {
+   "name": "Ring",
+   "joint": [
+    0.0,
+    1.2,
+    0.18
+   ],
+   "tris": 160,
+   "dims": [
+    0.84,
+    0.72,
+    0.36
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "grip_centre": "origin",
+  "blade_axis": "+Y in Blender",
+  "front": "+Z in Blender",
+  "length_studs": 4.2
+ },
+ "uv": "voxel",
+ "tints": {}
+}

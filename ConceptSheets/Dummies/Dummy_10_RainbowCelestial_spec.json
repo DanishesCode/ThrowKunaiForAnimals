@@ -1,0 +1,35 @@
+{
+  "id": "Dummy_10_RainbowCelestial",
+  "category": "Dummies",
+  "size_studs": {
+    "w": 5.0,
+    "d": 2.65,
+    "h": 10.0
+  },
+  "voxel_studs": 0.33,
+  "palette": [
+    "#FC3B6A",
+    "#FDC513",
+    "#FEE851",
+    "#3DCC71",
+    "#52B1FD",
+    "#9E5AFC",
+    "#FCFAFD"
+  ],
+  "features": [
+    "Parts: Base, Post, Torso, Head",
+    "Head is one big golden five-point star, 4 to 5 blocks thick, stepped edges, with only 2 square black dot eyes 1 to 2 blocks wide on the front. No other face parts",
+    "The star's 2 lower points rest on the body with a short red neck between them",
+    "Barrel torso of 6 clean bands from top to bottom: red, orange, yellow, green, blue, purple",
+    "Short round white arm stubs, no hands",
+    "Target on the chest: square rings, sticks out 1 block, round stepped rings, white and gold",
+    "Gold square post",
+    "White stepped cloud base in 3 steps: a few puffy steps at the sides may be added",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "CoreLoopAndFeatureReferences/07_Progression_Training_Dummies_Knight.png",
+    "MapReferences/Snipe_02_Hub_NPCs_Yeti_And_BountyHunter.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

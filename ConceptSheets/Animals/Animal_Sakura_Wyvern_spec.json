@@ -1,0 +1,31 @@
+{
+  "id": "Animal_Sakura_Wyvern",
+  "category": "Animals",
+  "size_studs": {
+    "w": 6.2,
+    "d": 6.5,
+    "h": 7.4
+  },
+  "voxel_studs": 0.26,
+  "palette": [
+    "#FA73A2",
+    "#C53A72",
+    "#FEC1DA",
+    "#74367D",
+    "#FDC325",
+    "#FEDDE7"
+  ],
+  "features": [
+    "Parts: Body, Head, WingL, WingR, LegL, LegR, Tail",
+    "Pink body, pale pink belly plates, magenta back plates in petal shapes",
+    "Friendly dragon head with a magenta petal frill and 2 short golden horns, open smile, black square eyes with a white glint block",
+    "2 large wings, purple frames, 3 pale pink petal panels each",
+    "2 strong legs with 3 golden claws, no arms",
+    "Long tail ends in a pink 5-petal blossom with a yellow middle: build it as a round stepped flower with 5 petals",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/04_Animal_Feathered_Serpent_Legendary_Reveal.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

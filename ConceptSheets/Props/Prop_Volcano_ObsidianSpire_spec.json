@@ -1,0 +1,25 @@
+{
+  "id": "Prop_Volcano_ObsidianSpire",
+  "category": "Props",
+  "size_studs": {
+    "w": 6.0,
+    "d": 6.0,
+    "h": 12.0
+  },
+  "voxel_studs": 0.55,
+  "palette": [
+    "#311C44",
+    "#4A2C62",
+    "#8346C3",
+    "#FE620F",
+    "#FEAD15"
+  ],
+  "features": [
+    "About 12 square columns packed together, tallest in the middle toward the back, shorter ones in front and at the sides",
+    "Dark violet, near black toward the back, lighter purple top block on each column",
+    "Orange lava lines and yellow-orange blocks round the foot: Neon-ready"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

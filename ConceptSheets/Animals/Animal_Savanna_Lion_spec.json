@@ -1,0 +1,34 @@
+{
+  "id": "Animal_Savanna_Lion",
+  "category": "Animals",
+  "size_studs": {
+    "w": 4.0,
+    "d": 4.65,
+    "h": 6.0
+  },
+  "voxel_studs": 0.31,
+  "palette": [
+    "#FAAB32",
+    "#BC4C19",
+    "#742C15",
+    "#FEE9BB",
+    "#FEC521"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "Golden body, cream chest tuft and belly",
+    "Huge round mane in 3 stepped rings, orange inside to dark brown outside, 4 to 5 blocks deep",
+    "Face set 3 blocks forward from the mane: cream muzzle, dark nose, small smile",
+    "Black square eyes with a white glint block",
+    "Round ears set in the mane, cream inside",
+    "Small gold crown with 3 points on top",
+    "4 thick legs with cream paws",
+    "Tail rises up at the back and ends in a dark square tuft 4 x 4",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png",
+    "AnimalReferences/13_Animal_Index_Savanna_Full_8_Icons.png",
+    "AnimalReferences/03_Animal_Pink_Elephant_Big_Reveal.png"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+ "id": "Hub_Perimeter_Boulder",
+ "category": "Hub",
+ "class": "prop",
+ "voxel_studs": 1.0,
+ "tris": 272,
+ "budget": 1500,
+ "size_studs": {
+  "w": 8.0,
+  "d": 6.0,
+  "h": 7.0
+ },
+ "bbox_min": [
+  -4.0,
+  -3.0,
+  0.0
+ ],
+ "bbox_max": [
+  4.0,
+  3.0,
+  7.0
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": "X",
+ "symmetry_error": {
+  "X": 0.0
+ },
+ "parts": [
+  {
+   "name": "Hub_Perimeter_Boulder",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 272,
+   "dims": [
+    8.0,
+    6.0,
+    7.0
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "origin": "bottom centre",
+  "collision": "none; add a box collider only where players walk"
+ },
+ "uv": "stud",
+ "tints": {},
+ "glb": "Exports/GLB/Hub/Hub_Perimeter_Boulder.glb",
+ "render": "Exports/Renders/Hub/Hub_Perimeter_Boulder.png",
+ "compare": "BlenderScripts/_review/Hub_Perimeter_Boulder_compare.png",
+ "seconds": 4.8
+}

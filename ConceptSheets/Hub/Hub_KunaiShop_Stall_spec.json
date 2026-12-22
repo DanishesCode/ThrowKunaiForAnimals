@@ -1,0 +1,34 @@
+{
+  "id": "Hub_KunaiShop_Stall",
+  "category": "Hub",
+  "size_studs": {
+    "w": 13.3,
+    "d": 7.6,
+    "h": 16.0
+  },
+  "voxel_studs": 0.5,
+  "palette": [
+    "#955226",
+    "#542A15",
+    "#D62D22",
+    "#FAECD4",
+    "#FCC314",
+    "#3D4253",
+    "#C2C3C6"
+  ],
+  "features": [
+    "May be widened to 20 studs by repeating the middle of the counter, awning and rack",
+    "Low wood deck, dark corner posts, front counter 4 studs high",
+    "Slanted awning with 7 red and cream stripes and a scalloped front edge",
+    "Dark navy stepped roof ridge with lifted ends, above and behind the awning",
+    "2 round red paper lanterns with gold caps hang at the front corners",
+    "Back wall rack with 5 steel kunais, points down, dark handles, square rings",
+    "Wood sign board above the awning with gold corners and a large steel kunai emblem, blank otherwise",
+    "Closed plank walls at the back and sides; the NPC stands behind the counter"
+  ],
+  "references": [
+    "MapReferences/Snipe_05_Hub_WeaponShop_Stall_And_FreeGiftChest.png",
+    "MapReferences/ThrowAxe_02_Hub_WeaponShop_WeatherBoard_ExclusivePedestal.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

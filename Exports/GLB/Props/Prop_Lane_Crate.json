@@ -1,0 +1,45 @@
+{
+ "id": "Prop_Lane_Crate",
+ "category": "Props",
+ "class": "prop",
+ "voxel_studs": 0.5,
+ "tris": 224,
+ "size_studs": {
+  "w": 3.0,
+  "d": 3.0,
+  "h": 3.0
+ },
+ "bbox_min": [
+  -1.5,
+  -1.5,
+  0.0
+ ],
+ "bbox_max": [
+  1.5,
+  1.5,
+  3.0
+ ],
+ "parts": [
+  {
+   "name": "Prop_Lane_Crate",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 224,
+   "dims": [
+    3.0,
+    3.0,
+    3.0
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y"
+ },
+ "uv": "stud",
+ "tints": {}
+}

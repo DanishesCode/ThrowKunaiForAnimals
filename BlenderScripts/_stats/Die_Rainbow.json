@@ -1,0 +1,63 @@
+{
+ "id": "Die_Rainbow",
+ "category": "Dice",
+ "class": "die",
+ "voxel_studs": 0.17391304347826086,
+ "tris": 1232,
+ "budget": 1500,
+ "size_studs": {
+  "w": 4.0,
+  "d": 4.0,
+  "h": 4.0
+ },
+ "bbox_min": [
+  -2.0,
+  -1.913,
+  -1.913
+ ],
+ "bbox_max": [
+  2.0,
+  2.087,
+  2.087
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": null,
+ "symmetry_error": null,
+ "parts": [
+  {
+   "name": "Die",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 1232,
+   "dims": [
+    4.0,
+    4.0,
+    4.0
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "Pips are dark, not white as on the sheet: white is lost on the yellow band.",
+ "meta": {
+  "origin": "centre",
+  "pips": "flush, painted",
+  "faces": {
+   "top +Z": 1,
+   "bottom -Z": 6,
+   "front -Y (Roblox -Z)": 2,
+   "back +Y (Roblox +Z)": 5,
+   "Blender +X = Roblox -X (right, seen from the front)": 3,
+   "Blender -X = Roblox +X": 4
+  }
+ },
+ "uv": "voxel",
+ "tints": {},
+ "glb": "Exports/GLB/Dice/Die_Rainbow.glb",
+ "render": "Exports/Renders/Dice/Die_Rainbow.png",
+ "compare": "BlenderScripts/_review/Die_Rainbow_compare.png",
+ "seconds": 6.4
+}

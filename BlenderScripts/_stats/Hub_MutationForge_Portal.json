@@ -1,0 +1,91 @@
+{
+ "id": "Hub_MutationForge_Portal",
+ "category": "Hub",
+ "class": "building",
+ "voxel_studs": 0.5,
+ "tris": 1512,
+ "budget": 10000,
+ "size_studs": {
+  "w": 18.0,
+  "d": 11.5,
+  "h": 24.0
+ },
+ "bbox_min": [
+  -9.0,
+  -7.0,
+  0.0
+ ],
+ "bbox_max": [
+  9.0,
+  4.5,
+  24.0
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": "X",
+ "symmetry_error": {
+  "X": 0.0
+ },
+ "parts": [
+  {
+   "name": "Portal",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 1272,
+   "dims": [
+    18.0,
+    11.5,
+    24.0
+   ]
+  },
+  {
+   "name": "Glow",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 240,
+   "dims": [
+    11.0,
+    3.5,
+    16.0
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y",
+  "neon": [
+   "Glow"
+  ],
+  "alcove": {
+   "width": 7,
+   "height": 9,
+   "depth": 4,
+   "floor": 1.0
+  },
+  "platform": {
+   "centre": [
+    0,
+    -5.75,
+    1.0
+   ],
+   "size": [
+    9,
+    3
+   ]
+  }
+ },
+ "uv": "stud",
+ "tints": {},
+ "glb": "Exports/GLB/Hub/Hub_MutationForge_Portal.glb",
+ "render": "Exports/Renders/Hub/Hub_MutationForge_Portal.png",
+ "compare": "BlenderScripts/_review/Hub_MutationForge_Portal_compare.png",
+ "seconds": 3.1
+}

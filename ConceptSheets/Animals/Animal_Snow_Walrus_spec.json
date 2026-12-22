@@ -1,0 +1,32 @@
+{
+  "id": "Animal_Snow_Walrus",
+  "category": "Animals",
+  "size_studs": {
+    "w": 3.8,
+    "d": 4.05,
+    "h": 4.6
+  },
+  "voxel_studs": 0.29,
+  "palette": [
+    "#A56344",
+    "#6D4334",
+    "#CBB59B",
+    "#F6ECDB",
+    "#3674CB",
+    "#29242A"
+  ],
+  "features": [
+    "Parts: Body, Head, FlipperL, FlipperR, Tail",
+    "Fat brown body, highest at the head, steps down to the back",
+    "Wide tan muzzle with 4 dark dots on each side, black nose",
+    "2 long straight cream tusks, 1.5 blocks wide, 6 blocks long",
+    "Black square eyes with a white glint block",
+    "Blue knitted hat in 3 steps with a white pompom",
+    "2 wide dark brown front flippers on the ground",
+    "Flat 2-part dark brown tail fin on the ground at the back",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

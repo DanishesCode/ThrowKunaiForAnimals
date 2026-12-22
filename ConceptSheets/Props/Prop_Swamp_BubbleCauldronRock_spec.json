@@ -1,0 +1,28 @@
+{
+  "id": "Prop_Swamp_BubbleCauldronRock",
+  "category": "Props",
+  "size_studs": {
+    "w": 5.4,
+    "d": 5.4,
+    "h": 6.0
+  },
+  "voxel_studs": 0.35,
+  "palette": [
+    "#646E5B",
+    "#444D41",
+    "#6AB31F",
+    "#8EDB14",
+    "#E3FC8C"
+  ],
+  "features": [
+    "Parts: Rock, Bubbles",
+    "Ring of dark grey-green boulders with bright moss patches, higher at the back",
+    "Pool of lime green water one block below the rim, 5 bubble blocks on it: Neon-ready",
+    "One lime drip 3 blocks wide runs down the front to the ground",
+    "5 square bubbles float above: model them as one separate part, Bubbles, so they can bob",
+    "Round shape: build the body as deep as it is wide, even where the RIGHT view is drawn narrower"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

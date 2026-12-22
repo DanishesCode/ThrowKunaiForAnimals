@@ -1,0 +1,74 @@
+{
+ "id": "Corridor_MaxRange_EmitterPosts",
+ "category": "Corridor",
+ "class": "prop",
+ "voxel_studs": 0.5,
+ "tris": 848,
+ "budget": 1500,
+ "size_studs": {
+  "w": 6.5,
+  "d": 6.5,
+  "h": 30.0
+ },
+ "bbox_min": [
+  -3.25,
+  -3.0,
+  0.0
+ ],
+ "bbox_max": [
+  3.25,
+  3.5,
+  30.0
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": "X",
+ "symmetry_error": {
+  "X": 0.0
+ },
+ "parts": [
+  {
+   "name": "Post",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 612,
+   "dims": [
+    6.5,
+    6.5,
+    28.5
+   ]
+  },
+  {
+   "name": "Glow",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 236,
+   "dims": [
+    3.5,
+    4.0,
+    27.0
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "origin": "bottom centre",
+  "neon": [
+   "Glow"
+  ],
+  "use": "one each side of the corridor, lenses facing in"
+ },
+ "uv": "stud",
+ "tints": {},
+ "glb": "Exports/GLB/Corridor/Corridor_MaxRange_EmitterPosts.glb",
+ "render": "Exports/Renders/Corridor/Corridor_MaxRange_EmitterPosts.png",
+ "compare": "BlenderScripts/_review/Corridor_MaxRange_EmitterPosts_compare.png",
+ "seconds": 3.8
+}

@@ -1,0 +1,92 @@
+{
+ "id": "Hub_KunaiShop_Stall",
+ "category": "Hub",
+ "class": "building",
+ "voxel_studs": 0.5,
+ "tris": 2128,
+ "size_studs": {
+  "w": 33.0,
+  "d": 11.0,
+  "h": 18.0
+ },
+ "bbox_min": [
+  -16.5,
+  -6.5,
+  0.0
+ ],
+ "bbox_max": [
+  16.5,
+  4.5,
+  18.0
+ ],
+ "parts": [
+  {
+   "name": "Stall",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 2028,
+   "dims": [
+    33.0,
+    11.0,
+    18.0
+   ]
+  },
+  {
+   "name": "Lantern",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 88,
+   "dims": [
+    25.0,
+    1.5,
+    2.0
+   ]
+  },
+  {
+   "name": "Panel",
+   "joint": [
+    0.0,
+    -3.75,
+    15.5
+   ],
+   "tris": 12,
+   "dims": [
+    15.0,
+    0.5,
+    4.0
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y",
+  "neon": [
+   "Lantern"
+  ],
+  "keeper": {
+   "stand": [
+    0,
+    0.25,
+    1.0
+   ],
+   "note": "on the deck behind the counter, facing -Y"
+  },
+  "counter": {
+   "top": 4.0,
+   "front_y": -4.5
+  },
+  "panel": {
+   "width": 15,
+   "height": 4
+  }
+ },
+ "uv": "stud",
+ "tints": {}
+}

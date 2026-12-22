@@ -1,0 +1,31 @@
+{
+  "id": "Animal_Spooky_ShadowBat",
+  "category": "Animals",
+  "size_studs": {
+    "w": 4.6,
+    "d": 2.25,
+    "h": 3.8
+  },
+  "voxel_studs": 0.22,
+  "palette": [
+    "#663B94",
+    "#44266A",
+    "#A26CE3",
+    "#FB84CB",
+    "#FDDD5B",
+    "#ECECED"
+  ],
+  "features": [
+    "Parts: Body, Head, WingL, WingR, LegL, LegR, Tail",
+    "Round purple body, no neck",
+    "Very big ears, a third of the total height, pink inside",
+    "Glowing yellow square eyes with a white glint: Neon-ready",
+    "Happy open smile with a pink tongue and 2 tiny white fangs",
+    "2 stepped wings, dark edge and light purple panels, straight out to the sides",
+    "2 tiny feet, short tail stub at the lower back",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

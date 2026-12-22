@@ -1,0 +1,32 @@
+{
+  "id": "Animal_Alien_MechaCrab",
+  "category": "Animals",
+  "size_studs": {
+    "w": 5.15,
+    "d": 4.4,
+    "h": 4.8
+  },
+  "voxel_studs": 0.25,
+  "palette": [
+    "#F4652E",
+    "#BB3C22",
+    "#434A62",
+    "#BDCADD",
+    "#64F4F6",
+    "#FDEC64"
+  ],
+  "features": [
+    "Parts: Body, ClawL, ClawR, LegL, LegR",
+    "Wide rounded orange-red shell in steps, dark steel edges",
+    "Glowing cyan dome on top in a dark ring: Neon-ready",
+    "2 eyes on short steel stalks, glowing yellow squares in dark frames: Neon-ready",
+    "Silver mouth plate with a smile",
+    "2 big round pincers held in front, orange with a dark edge",
+    "3 legs on each side, 6 in total, silver joint and dark foot",
+    "No tail",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

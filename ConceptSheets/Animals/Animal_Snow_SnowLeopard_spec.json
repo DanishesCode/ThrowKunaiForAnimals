@@ -1,0 +1,32 @@
+{
+  "id": "Animal_Snow_SnowLeopard",
+  "category": "Animals",
+  "size_studs": {
+    "w": 2.55,
+    "d": 4.1,
+    "h": 5.5
+  },
+  "voxel_studs": 0.24,
+  "palette": [
+    "#EDEFF5",
+    "#CCD2E2",
+    "#727C96",
+    "#5CECFD",
+    "#48506D"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "Pale grey body, dark slate square rings 3 x 3 with a pale middle, the same on both sides",
+    "White chest and muzzle, black nose, small smile, pink tongue",
+    "Glowing cyan square eyes under a dark brow: Neon-ready",
+    "Round dark ears, white inside",
+    "3 cyan crystals on each shoulder, silver band round the neck",
+    "4 thick legs with big white paws",
+    "Very long thick tail curves up to above the head, grey with dark bands, dark end",
+    "Left and right sides mirror each other",
+    "Height includes the raised tail: 4.8 studs to the ears, 5.5 to the tail tip. The FRONT view leaves the tail out"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

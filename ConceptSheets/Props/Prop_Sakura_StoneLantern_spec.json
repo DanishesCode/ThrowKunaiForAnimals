@@ -1,0 +1,26 @@
+{
+  "id": "Prop_Sakura_StoneLantern",
+  "category": "Props",
+  "size_studs": {
+    "w": 4.1,
+    "d": 4.1,
+    "h": 7.0
+  },
+  "voxel_studs": 0.35,
+  "palette": [
+    "#A1A5B2",
+    "#7A7E8D",
+    "#C1C4CE",
+    "#FEDB65",
+    "#6DA234"
+  ],
+  "features": [
+    "Square base in 2 steps, square post, 2 greys",
+    "Square light box with a window on all 4 sides, warm yellow inside: Neon-ready",
+    "Wide roof with a raised block on each corner, 3 steps to a round knob on top",
+    "Green moss patches on the roof"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

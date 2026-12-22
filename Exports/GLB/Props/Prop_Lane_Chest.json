@@ -1,0 +1,45 @@
+{
+ "id": "Prop_Lane_Chest",
+ "category": "Props",
+ "class": "prop",
+ "voxel_studs": 0.5,
+ "tris": 164,
+ "size_studs": {
+  "w": 4.0,
+  "d": 3.0,
+  "h": 3.5
+ },
+ "bbox_min": [
+  -2.0,
+  -1.5,
+  0.0
+ ],
+ "bbox_max": [
+  2.0,
+  1.5,
+  3.5
+ ],
+ "parts": [
+  {
+   "name": "Prop_Lane_Chest",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 164,
+   "dims": [
+    4.0,
+    3.0,
+    3.5
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y"
+ },
+ "uv": "stud",
+ "tints": {}
+}

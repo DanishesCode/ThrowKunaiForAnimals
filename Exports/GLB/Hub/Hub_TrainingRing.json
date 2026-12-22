@@ -1,0 +1,48 @@
+{
+ "id": "Hub_TrainingRing",
+ "category": "Hub",
+ "class": "prop",
+ "voxel_studs": 0.25,
+ "tris": 400,
+ "size_studs": {
+  "w": 9.0,
+  "d": 9.0,
+  "h": 0.25
+ },
+ "bbox_min": [
+  -4.5,
+  -4.5,
+  0.0
+ ],
+ "bbox_max": [
+  4.5,
+  4.5,
+  0.25
+ ],
+ "parts": [
+  {
+   "name": "Ring",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 400,
+   "dims": [
+    9.0,
+    9.0,
+    0.25
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "origin": "bottom centre",
+  "neon": [
+   "Ring"
+  ],
+  "use": "training spot beside each plot; in front of both stalls"
+ },
+ "uv": "stud",
+ "tints": {}
+}

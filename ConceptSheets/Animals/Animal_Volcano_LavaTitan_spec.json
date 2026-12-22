@@ -1,0 +1,33 @@
+{
+  "id": "Animal_Volcano_LavaTitan",
+  "category": "Animals",
+  "size_studs": {
+    "w": 7.45,
+    "d": 4.1,
+    "h": 8.6
+  },
+  "voxel_studs": 0.27,
+  "palette": [
+    "#3A2D3D",
+    "#FC6C06",
+    "#FECA15",
+    "#FEEB95",
+    "#84362E"
+  ],
+  "features": [
+    "Parts: Body, Head, ArmL, ArmR, LegL, LegR",
+    "Broad rock creature on 2 short legs, dark purple-grey boulders",
+    "Orange lava seams 1 to 2 blocks wide between the rocks",
+    "Small head set low between the shoulders, glowing yellow square eyes and a calm glowing smile",
+    "Round rock shoulders with a small lava pool on top",
+    "Long arms with huge square fists, lighter rock",
+    "Red-brown volcano cone on the back, yellow lava on top, one lava stream down the back",
+    "No tail",
+    "Glowing parts are Neon-ready",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "MapReferences/Snipe_02_Hub_NPCs_Yeti_And_BountyHunter.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

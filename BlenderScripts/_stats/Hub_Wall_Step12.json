@@ -1,0 +1,84 @@
+{
+ "id": "Hub_Wall_Step12",
+ "category": "Hub",
+ "class": "wall",
+ "voxel_studs": 1.0,
+ "tris": 60,
+ "budget": 2000,
+ "size_studs": {
+  "w": 12.0,
+  "d": 13.0,
+  "h": 15.0
+ },
+ "bbox_min": [
+  -6.0,
+  -1.0,
+  0.0
+ ],
+ "bbox_max": [
+  6.0,
+  12.0,
+  15.0
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": null,
+ "symmetry_error": null,
+ "parts": [
+  {
+   "name": "Wall",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 12,
+   "dims": [
+    12.0,
+    12.0,
+    12.0
+   ]
+  },
+  {
+   "name": "Grass",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 48,
+   "dims": [
+    12.0,
+    13.0,
+    6.0
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "parts Wall and Grass are white: tint them, ColorMap = CheckerTile.png (3-stud squares)",
+ "meta": {
+  "origin": "bottom centre of the face",
+  "face": "-Y (Roblox -Z)",
+  "width": 12,
+  "height": 15,
+  "depth": 12,
+  "checker": {
+   "parts": [
+    "Wall",
+    "Grass"
+   ],
+   "tile_studs": 6,
+   "square_studs": 3
+  },
+  "use": "hub wall at Y 0, terraces at Y 13 and Y 26, each 12 further back"
+ },
+ "uv": "stud",
+ "tints": {
+  "Wall": "#4A3048",
+  "Grass": "#36AD17"
+ },
+ "glb": "Exports/GLB/Hub/Hub_Wall_Step12.glb",
+ "render": "Exports/Renders/Hub/Hub_Wall_Step12.png",
+ "compare": "BlenderScripts/_review/Hub_Wall_Step12_compare.png",
+ "seconds": 2.5
+}

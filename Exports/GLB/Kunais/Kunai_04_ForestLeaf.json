@@ -1,0 +1,89 @@
+{
+ "id": "Kunai_04_ForestLeaf",
+ "category": "Kunais",
+ "class": "kunai",
+ "voxel_studs": 0.125,
+ "tris": 1306,
+ "size_studs": {
+  "w": 1.625,
+  "d": 4.0,
+  "h": 0.625
+ },
+ "bbox_min": [
+  -0.812,
+  0.0,
+  -0.125
+ ],
+ "bbox_max": [
+  0.812,
+  4.0,
+  0.5
+ ],
+ "parts": [
+  {
+   "name": "Blade",
+   "joint": [
+    0.0,
+    1.25,
+    0.1875
+   ],
+   "tris": 884,
+   "dims": [
+    1.625,
+    2.125,
+    0.625
+   ]
+  },
+  {
+   "name": "Collar",
+   "joint": [
+    0.0,
+    1.25,
+    0.1875
+   ],
+   "tris": 132,
+   "dims": [
+    1.125,
+    0.375,
+    0.625
+   ]
+  },
+  {
+   "name": "Handle",
+   "joint": [
+    0.0,
+    1.25,
+    0.1875
+   ],
+   "tris": 178,
+   "dims": [
+    0.375,
+    1.0,
+    0.375
+   ]
+  },
+  {
+   "name": "Ring",
+   "joint": [
+    0.0,
+    1.25,
+    0.1875
+   ],
+   "tris": 112,
+   "dims": [
+    0.875,
+    0.75,
+    0.375
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "grip_centre": "origin",
+  "blade_axis": "+Y in Blender",
+  "front": "+Z in Blender",
+  "length_studs": 4.0
+ },
+ "uv": "voxel",
+ "tints": {}
+}

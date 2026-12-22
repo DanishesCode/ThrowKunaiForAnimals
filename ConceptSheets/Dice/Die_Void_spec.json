@@ -1,0 +1,30 @@
+{
+  "id": "Die_Void",
+  "category": "Dice",
+  "size_studs": {
+    "w": 4.0,
+    "d": 4.0,
+    "h": 4.0
+  },
+  "voxel_studs": 0.2,
+  "palette": [
+    "#441D6C",
+    "#882EDF",
+    "#EA64FB",
+    "#1F1232"
+  ],
+  "features": [
+    "Parts: Die",
+    "Cube, 4 x 4 x 4 studs, about 20 blocks along each side, corners rounded in 2 steps",
+    "Pips in the sheet: FRONT 2, RIGHT 3, BACK 5, TOP 6. Real dice add up to 7 on opposite faces, so on the model put 5 opposite 2, 4 opposite 3 (left side) and 1 opposite 6 (bottom)",
+    "Each pip is a 4 x 4 block disc with the corners cut, set 1 block deep",
+    "Near-black purple faces with a plain purple 2-step edge frame",
+    "All 12 cube edges stay straight and unbroken: no crack touches the edge frame, crosses an edge or touches a pip",
+    "Glowing magenta pips: Neon-ready",
+    "Thin glowing violet crack lines, 1 block wide, stepped, 1 or 2 per face, inside the face only"
+  ],
+  "references": [
+    "AnimationAndImpactReferences/10_Flight_Spinning_Weapon_3DDice_Tumble.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

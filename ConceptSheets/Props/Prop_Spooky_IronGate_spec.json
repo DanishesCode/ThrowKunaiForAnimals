@@ -1,0 +1,28 @@
+{
+  "id": "Prop_Spooky_IronGate",
+  "category": "Props",
+  "size_studs": {
+    "w": 10.7,
+    "d": 2.65,
+    "h": 9.0
+  },
+  "voxel_studs": 0.4,
+  "palette": [
+    "#34273D",
+    "#816E91",
+    "#FD852A",
+    "#FEEC6D"
+  ],
+  "features": [
+    "Parts: Pillars, GateL, GateR",
+    "2 square grey-purple pillars, darker foot and cap",
+    "Orange lantern cube with a yellow window on each pillar: Neon-ready",
+    "2 closed dark gate wings, about 4 vertical bars each, one square curl in the upper part",
+    "Curved stepped top edge with a round knob at the inner end of each wing",
+    "Pillars are square: as deep as they are wide",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

@@ -1,0 +1,159 @@
+{
+ "id": "Animal_Farm_Sheep",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.3,
+ "tris": 736,
+ "size_studs": {
+  "w": 2.7,
+  "d": 3.9,
+  "h": 4.5
+ },
+ "bbox_min": [
+  -1.35,
+  -1.8,
+  0.0
+ ],
+ "bbox_max": [
+  1.35,
+  2.1,
+  4.5
+ ],
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.3,
+    0.0
+   ],
+   "tris": 316,
+   "dims": [
+    2.7,
+    3.3,
+    2.7
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -0.6,
+    2.4
+   ],
+   "tris": 272,
+   "dims": [
+    2.7,
+    1.8,
+    2.4
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFL",
+   "joint": [
+    0.75,
+    -0.3,
+    0.6
+   ],
+   "tris": 30,
+   "dims": [
+    0.6,
+    0.6,
+    0.9
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFR",
+   "joint": [
+    -0.75,
+    -0.3,
+    0.6
+   ],
+   "tris": 30,
+   "dims": [
+    0.6,
+    0.6,
+    0.9
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBL",
+   "joint": [
+    0.75,
+    1.2,
+    0.6
+   ],
+   "tris": 30,
+   "dims": [
+    0.6,
+    0.6,
+    0.9
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBR",
+   "joint": [
+    -0.75,
+    1.2,
+    0.6
+   ],
+   "tris": 30,
+   "dims": [
+    0.6,
+    0.6,
+    0.9
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    1.8,
+    2.1
+   ],
+   "tris": 28,
+   "dims": [
+    0.9,
+    0.6,
+    0.6
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body"
+  },
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegFL": "Body",
+  "LegFR": "Body",
+  "LegBL": "Body",
+  "LegBR": "Body",
+  "Tail": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 346,
+  "CutBack": 196
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0
+}

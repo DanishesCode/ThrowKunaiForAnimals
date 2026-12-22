@@ -1,0 +1,93 @@
+{
+ "id": "Hub_ExclusivePedestal_Kunai",
+ "category": "Hub",
+ "class": "building",
+ "voxel_studs": 0.5,
+ "tris": 968,
+ "budget": 10000,
+ "size_studs": {
+  "w": 8.0,
+  "d": 8.0,
+  "h": 13.5
+ },
+ "bbox_min": [
+  -4.0,
+  -4.0,
+  0.0
+ ],
+ "bbox_max": [
+  4.0,
+  4.0,
+  13.5
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": null,
+ "symmetry_error": null,
+ "parts": [
+  {
+   "name": "Disc",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 140,
+   "dims": [
+    8.0,
+    8.0,
+    0.5
+   ]
+  },
+  {
+   "name": "Glow",
+   "joint": [
+    0.0,
+    0.0,
+    0.5
+   ],
+   "tris": 476,
+   "dims": [
+    7.0,
+    7.0,
+    0.5
+   ]
+  },
+  {
+   "name": "Item",
+   "joint": [
+    0.0,
+    0.0,
+    8.0
+   ],
+   "tris": 352,
+   "dims": [
+    7.5,
+    1.5,
+    10.5
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "untinted; Glow is Neon; Item is the floating kunai (spin or bob it about its own centre)",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y",
+  "neon": [
+   "Glow"
+  ],
+  "item": {
+   "pivot": [
+    0,
+    0,
+    8.0
+   ]
+  }
+ },
+ "uv": "stud",
+ "tints": {},
+ "glb": "Exports/GLB/Hub/Hub_ExclusivePedestal_Kunai.glb",
+ "render": "Exports/Renders/Hub/Hub_ExclusivePedestal_Kunai.png",
+ "compare": "BlenderScripts/_review/Hub_ExclusivePedestal_Kunai_compare.png",
+ "seconds": 3.4
+}

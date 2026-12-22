@@ -1,0 +1,31 @@
+{
+  "id": "Egg_Cosmic_Mystery",
+  "category": "Eggs",
+  "size_studs": {
+    "w": 3.4,
+    "d": 3.4,
+    "h": 5.0
+  },
+  "voxel_studs": 0.2,
+  "palette": [
+    "#3B1D7D",
+    "#43228C",
+    "#FC73DD",
+    "#63E4FD",
+    "#FEE53B",
+    "#F7F6F4"
+  ],
+  "features": [
+    "Parts: Egg",
+    "Round egg shape: as deep as it is wide, 16 to 17 blocks round, widest a third of the way up",
+    "Deep violet shell",
+    "Diagonal swirl bands in pink and cyan that wind round the egg, stepped edges, 1 to 2 blocks wide",
+    "Single white and yellow squares in 2 sizes on all sides",
+    "Gold band 1 block high round the middle, touches the shell",
+    "Glowing gold ball, 3 x 3, on the very top: Neon-ready"
+  ],
+  "references": [
+    "AnimalReferences/23_Animal_Egg_Voxel_Pattern_03_Mecha.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

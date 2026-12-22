@@ -1,0 +1,34 @@
+{
+  "id": "Hub_NPC_KunaiBlacksmith",
+  "category": "Hub",
+  "size_studs": {
+    "w": 3.65,
+    "d": 2.15,
+    "h": 6.0
+  },
+  "voxel_studs": 0.27,
+  "palette": [
+    "#DC8B52",
+    "#743E21",
+    "#CD2526",
+    "#F4D7A5",
+    "#42424E",
+    "#F2EAEA",
+    "#8E8B94"
+  ],
+  "features": [
+    "Parts: Body, Head, ArmL, ArmR, LegL, LegR",
+    "Stocky body, large square head",
+    "White stepped hair, thick white brows, big moustache and square beard 5 blocks deep",
+    "Red and white twisted headband, knot with 2 red ends on his left side only",
+    "Closed smiling eyes drawn as dark arches, large square nose",
+    "Cream shirt with short sleeves, thick bare forearms",
+    "Brown leather apron with 2 straps crossing over the shoulders, 2 grey buckles and a flat grey kunai emblem on the front pocket",
+    "Dark grey-blue trousers, brown boots",
+    "Square grey hammer in his right hand (left in the FRONT view)"
+  ],
+  "references": [
+    "MapReferences/Snipe_02_Hub_NPCs_Yeti_And_BountyHunter.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

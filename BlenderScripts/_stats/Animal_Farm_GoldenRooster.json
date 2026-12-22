@@ -1,0 +1,171 @@
+{
+ "id": "Animal_Farm_GoldenRooster",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.25,
+ "tris": 1484,
+ "budget": 4000,
+ "size_studs": {
+  "w": 3.0,
+  "d": 3.75,
+  "h": 6.0
+ },
+ "bbox_min": [
+  -1.5,
+  -1.75,
+  0.0
+ ],
+ "bbox_max": [
+  1.5,
+  2.0,
+  6.0
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": "X",
+ "symmetry_error": {
+  "X": 0.0
+ },
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    -0.5,
+    0.0
+   ],
+   "tris": 462,
+   "dims": [
+    2.0,
+    2.5,
+    2.25
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -0.75,
+    3.5
+   ],
+   "tris": 234,
+   "dims": [
+    1.5,
+    2.0,
+    2.75
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegL",
+   "joint": [
+    0.625,
+    -0.25,
+    1.5
+   ],
+   "tris": 80,
+   "dims": [
+    0.75,
+    1.25,
+    1.5
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegR",
+   "joint": [
+    -0.625,
+    -0.25,
+    1.5
+   ],
+   "tris": 80,
+   "dims": [
+    0.75,
+    1.25,
+    1.5
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    0.375,
+    2.5
+   ],
+   "tris": 404,
+   "dims": [
+    1.5,
+    1.75,
+    3.0
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "WingL",
+   "joint": [
+    1.0,
+    -0.625,
+    2.75
+   ],
+   "tris": 112,
+   "dims": [
+    1.0,
+    1.5,
+    1.5
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "WingR",
+   "joint": [
+    -1.0,
+    -0.625,
+    2.75
+   ],
+   "tris": 112,
+   "dims": [
+    1.0,
+    1.5,
+    1.5
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body"
+  },
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegL": "Body",
+  "LegR": "Body",
+  "Tail": "Body",
+  "WingL": "Body",
+  "WingR": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 708,
+  "CutBack": 492
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0,
+ "glb": "Exports/GLB/Animals/Animal_Farm_GoldenRooster.glb",
+ "render": "Exports/Renders/Animals/Animal_Farm_GoldenRooster.png",
+ "compare": "BlenderScripts/_review/Animal_Farm_GoldenRooster_compare.png",
+ "seconds": 4.6
+}

@@ -1,0 +1,34 @@
+{
+  "id": "Kunai_01_Rusty",
+  "category": "Kunais",
+  "size_studs": {
+    "w": 1.05,
+    "d": 0.35,
+    "h": 3.6
+  },
+  "voxel_studs": 0.105,
+  "palette": [
+    "#A79C99",
+    "#64595A",
+    "#BA5324",
+    "#7C4324",
+    "#64351C",
+    "#4B291A"
+  ],
+  "features": [
+    "Parts: Blade, Collar, Handle, Ring",
+    "Origin at the grip centre, point up in the sheet",
+    "Leaf-shaped blade 11 blocks wide, dark grey with orange rust patches and a paler grey 1-block border",
+    "One square notch, 2 x 2 blocks, missing from the left edge (left in the FRONT view)",
+    "Crooked rust-brown collar: build it as a bar that steps 1 block lower on one side",
+    "Brown wood handle 5 blocks wide, darker at the lower end",
+    "2 tan string loops 1 block high with frayed ends sticking out",
+    "Square grey ring 7 x 7 with a 4 x 4 hole, rusty orange on the right and lower sides",
+    "Not symmetrical on purpose: worn-out starter kunai"
+  ],
+  "references": [
+    "UIReferences/07_Shop_Weapon_Cards_Early_Tiers.png",
+    "AnimationAndImpactReferences/10_Flight_Spinning_Weapon_3DDice_Tumble.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

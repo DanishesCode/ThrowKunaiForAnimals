@@ -1,0 +1,57 @@
+{
+ "id": "Hub_PlotFence_Post",
+ "category": "Hub",
+ "class": "prop",
+ "voxel_studs": 0.25,
+ "tris": 36,
+ "budget": 1500,
+ "size_studs": {
+  "w": 2.0,
+  "d": 2.0,
+  "h": 4.5
+ },
+ "bbox_min": [
+  -1.0,
+  -1.0,
+  0.0
+ ],
+ "bbox_max": [
+  1.0,
+  1.0,
+  4.5
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": null,
+ "symmetry_error": null,
+ "parts": [
+  {
+   "name": "Post",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 36,
+   "dims": [
+    2.0,
+    2.0,
+    4.5
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "untinted: colours are baked",
+ "meta": {
+  "origin": "bottom centre of the post",
+  "pitch": 8,
+  "run": "+X in Blender = Roblox -X at yaw 0",
+  "outer_side": "-Y (Roblox -Z at yaw 0)"
+ },
+ "uv": "stud",
+ "tints": {},
+ "glb": "Exports/GLB/Hub/Hub_PlotFence_Post.glb",
+ "render": "Exports/Renders/Hub/Hub_PlotFence_Post.png",
+ "compare": "BlenderScripts/_review/Hub_PlotFence_Post_compare.png",
+ "seconds": 2.4
+}

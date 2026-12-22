@@ -1,0 +1,26 @@
+{
+  "id": "Prop_Snow_IglooMini",
+  "category": "Props",
+  "size_studs": {
+    "w": 7.5,
+    "d": 6.85,
+    "h": 6.0
+  },
+  "voxel_studs": 0.75,
+  "palette": [
+    "#E4EDF6",
+    "#A3D0F4",
+    "#6CB2EC",
+    "#2C6AB6",
+    "#F9C24F"
+  ],
+  "features": [
+    "Stepped dome of 7 layers, white with pale blue bricks",
+    "Square entrance that sticks out 2 blocks at the front: royal blue frame, warm yellow-orange glow inside, white roof block",
+    "Small stepped snow heap on each side of the entrance"
+  ],
+  "references": [
+    "MapReferences/Snipe_14_Biome_Snow_IceWalls_FrozenArches.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

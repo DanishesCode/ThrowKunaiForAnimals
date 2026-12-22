@@ -1,0 +1,35 @@
+{
+  "id": "Animal_Farm_Chick",
+  "category": "Animals",
+  "size_studs": {
+    "w": 2.85,
+    "d": 2.65,
+    "h": 3.5
+  },
+  "voxel_studs": 0.3,
+  "palette": [
+    "#FED21C",
+    "#EC9D11",
+    "#FA6E15",
+    "#232429",
+    "#D52326",
+    "#EDEDED"
+  ],
+  "features": [
+    "Parts: Body, Head, LegL, LegR, WingL, WingR, Tail (Head is the top half: tuft, headband, eyes and beak)",
+    "Exactly 2 orange legs, 1 block thick, each with 2 forward toe blocks",
+    "Boxy yellow body 8 blocks wide, with an amber band along the belly edge",
+    "3-step pyramid tuft on top of the head",
+    "Red headband 1 block high all the way round, 2 short tails tied at the back",
+    "2 black eyes, 1.5 blocks wide and 2 high, each with 1 white highlight block at the top inner corner",
+    "Orange beak 2.5 blocks wide that sticks out 1 block",
+    "Amber wings 3 wide x 2 high, flat on the sides",
+    "Tail nub: 1 yellow block low on the back",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/12_Animal_Index_Farm_Chick_Bull_Silhouettes.png",
+    "MapReferences/Snipe_10_Biome_Farm_GreenStuds_Trees_Fences.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

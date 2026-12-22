@@ -1,0 +1,30 @@
+{
+  "id": "Animal_Ocean_SeaTurtle",
+  "category": "Animals",
+  "size_studs": {
+    "w": 4.1,
+    "d": 4.1,
+    "h": 3.2
+  },
+  "voxel_studs": 0.2,
+  "palette": [
+    "#3DB384",
+    "#057D5C",
+    "#DEEA83",
+    "#8E5424",
+    "#FAC253",
+    "#1B1D1E"
+  ],
+  "features": [
+    "Parts: Body, Head, FinFL, FinFR, FinBL, FinBR, Tail",
+    "Stepped shell with brown and gold square plates in turn, pale lime rim that sticks out",
+    "Teal-green head with pale yellow spots, black eyes with a white glint, wide smile",
+    "Pink spiral seashell 5 blocks wide on top of the shell",
+    "2 long front flippers out to the sides and down, pale yellow spots; 2 short back flippers",
+    "Short pointed tail between the back flippers",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

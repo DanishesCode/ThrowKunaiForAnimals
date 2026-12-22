@@ -1,0 +1,32 @@
+{
+  "id": "Kunai_04_ForestLeaf",
+  "category": "Kunais",
+  "size_studs": {
+    "w": 1.55,
+    "d": 0.4,
+    "h": 4.0
+  },
+  "voxel_studs": 0.125,
+  "palette": [
+    "#22AC53",
+    "#127243",
+    "#93E345",
+    "#D2F7AB",
+    "#7B4B25",
+    "#54311B"
+  ],
+  "features": [
+    "Parts: Blade, Collar, Handle, Ring",
+    "Origin at the grip centre, point up in the sheet",
+    "Blade is one plump leaf, 14 blocks wide, jade green with a darker green stepped border",
+    "Pale green vein down the middle and 3 pairs of stepped side veins, raised 1 block on the front and back",
+    "Collar of 2 bright green square curls, one on each side",
+    "Brown twig handle 3 to 4 blocks wide with one green vine winding round it twice, drawn as diagonal steps",
+    "Dark brown round ring 8 x 7 with an open hole",
+    "Left and right sides mirror each other apart from the winding vine"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png",
+    "AnimationAndImpactReferences/10_Flight_Spinning_Weapon_3DDice_Tumble.png"
+  ]
+}

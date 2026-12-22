@@ -1,0 +1,27 @@
+{
+  "id": "Prop_Forest_PinkTree",
+  "category": "Props",
+  "size_studs": {
+    "w": 7.0,
+    "d": 7.0,
+    "h": 13.0
+  },
+  "voxel_studs": 0.65,
+  "palette": [
+    "#F156A6",
+    "#CF3A89",
+    "#FEABDB",
+    "#A44D1F",
+    "#7B3515"
+  ],
+  "features": [
+    "5 stacked square slabs, 2 blocks high each, from 8 blocks wide at the bottom to 2 at the top",
+    "The slabs alternate between mid pink and darker pink, with a lighter top edge",
+    "Square red-brown trunk 2.5 blocks wide on a 2-step root foot",
+    "The FRONT is wider than the SIDE in the sheet: build it square, as wide as the FRONT"
+  ],
+  "references": [
+    "MapReferences/Snipe_11_Biome_Forest_PinkTrees_Mushrooms.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

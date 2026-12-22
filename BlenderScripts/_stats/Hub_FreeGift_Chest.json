@@ -1,0 +1,86 @@
+{
+ "id": "Hub_FreeGift_Chest",
+ "category": "Hub",
+ "class": "building",
+ "voxel_studs": 0.5,
+ "tris": 1476,
+ "budget": 10000,
+ "size_studs": {
+  "w": 16.0,
+  "d": 16.0,
+  "h": 8.0
+ },
+ "bbox_min": [
+  -9.0,
+  -8.5,
+  0.0
+ ],
+ "bbox_max": [
+  7.0,
+  7.5,
+  8.0
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": null,
+ "symmetry_error": null,
+ "parts": [
+  {
+   "name": "BoxBig",
+   "joint": [
+    1.5,
+    0.0,
+    0.0
+   ],
+   "tris": 112,
+   "dims": [
+    7.0,
+    7.0,
+    8.0
+   ]
+  },
+  {
+   "name": "BoxSmall",
+   "joint": [
+    -5.25,
+    -3.25,
+    0.0
+   ],
+   "tris": 116,
+   "dims": [
+    4.0,
+    4.0,
+    5.0
+   ]
+  },
+  {
+   "name": "Ring",
+   "joint": [
+    -1.0,
+    -0.5,
+    0.0
+   ],
+   "tris": 1248,
+   "dims": [
+    16.0,
+    16.0,
+    0.25
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "untinted; Ring is Neon",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y",
+  "neon": [
+   "Ring"
+  ]
+ },
+ "uv": "stud",
+ "tints": {},
+ "glb": "Exports/GLB/Hub/Hub_FreeGift_Chest.glb",
+ "render": "Exports/Renders/Hub/Hub_FreeGift_Chest.png",
+ "compare": "BlenderScripts/_review/Hub_FreeGift_Chest_compare.png",
+ "seconds": 3.8
+}

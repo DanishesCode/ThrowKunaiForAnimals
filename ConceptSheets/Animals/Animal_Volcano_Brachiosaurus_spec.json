@@ -1,0 +1,30 @@
+{
+  "id": "Animal_Volcano_Brachiosaurus",
+  "category": "Animals",
+  "size_studs": {
+    "w": 3.85,
+    "d": 8.05,
+    "h": 10.5
+  },
+  "voxel_studs": 0.32,
+  "palette": [
+    "#9B81E2",
+    "#5C42AD",
+    "#E4D2FC",
+    "#6CCA24",
+    "#221C33"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "Very long straight neck, half of the total height",
+    "Lilac purple body, pale lilac strip from the chin to the belly, darker purple squares on the back",
+    "Small rounded head, gentle smile, black square eyes with a white glint block",
+    "Green leafy twig in the mouth: a small separate piece that sticks out at one side",
+    "4 column legs with cream toenails",
+    "Tail slopes down to the ground in steps",
+    "Left and right sides mirror each other apart from the twig"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

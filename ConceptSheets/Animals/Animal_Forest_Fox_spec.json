@@ -1,0 +1,32 @@
+{
+  "id": "Animal_Forest_Fox",
+  "category": "Animals",
+  "size_studs": {
+    "w": 2.05,
+    "d": 3.15,
+    "h": 4.0
+  },
+  "voxel_studs": 0.28,
+  "palette": [
+    "#EC6611",
+    "#FCE2BE",
+    "#2E232D",
+    "#8ABA31"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "Slim bright orange body, cream chest patch in a stepped point",
+    "Large pointed ears with black tips, cream inside",
+    "Long narrow cream muzzle that sticks out 4 blocks, black nose, wide cream cheeks that stick out at the sides",
+    "Big black square eyes with a white glint block",
+    "Leaf-green cape 1 block thick over the shoulders and back, closed at the front of the neck",
+    "4 legs with black socks 2 blocks high",
+    "Huge tail, as thick as the head: rises up behind to ear height, cream tip",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png",
+    "MapReferences/Snipe_11_Biome_Forest_PinkTrees_Mushrooms.png",
+    "AnimalReferences/12_Animal_Index_Farm_Chick_Bull_Silhouettes.png"
+  ]
+}

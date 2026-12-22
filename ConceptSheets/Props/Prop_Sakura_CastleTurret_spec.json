@@ -1,0 +1,28 @@
+{
+  "id": "Prop_Sakura_CastleTurret",
+  "category": "Props",
+  "size_studs": {
+    "w": 10.4,
+    "d": 7.95,
+    "h": 15.0
+  },
+  "voxel_studs": 0.75,
+  "palette": [
+    "#ECECED",
+    "#CAD7EB",
+    "#355482",
+    "#818693",
+    "#FDC32B",
+    "#FA7CAE"
+  ],
+  "features": [
+    "Sloped grey stone base in 4 steps",
+    "2 white floors with small dark square windows on all sides",
+    "2 dark blue stepped roofs with a gold block on each corner",
+    "Plain pink cloth on a gold rod on the front, no pattern",
+    "2 small gold fish on the top roof, turned toward each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

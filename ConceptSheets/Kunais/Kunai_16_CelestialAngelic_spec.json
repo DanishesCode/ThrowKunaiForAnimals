@@ -1,0 +1,33 @@
+{
+  "id": "Kunai_16_CelestialAngelic",
+  "category": "Kunais",
+  "size_studs": {
+    "w": 2.2,
+    "d": 0.75,
+    "h": 5.0
+  },
+  "voxel_studs": 0.12,
+  "palette": [
+    "#F2F2F4",
+    "#ADE4FB",
+    "#FBB30C",
+    "#C37402",
+    "#85CCF6",
+    "#FEF6BC"
+  ],
+  "features": [
+    "Parts: Blade, Halo, Collar, Handle, Ring",
+    "Origin at the grip centre, point up in the sheet",
+    "Pearl-white leaf-shaped blade 11 blocks wide with a 1-block gold border, gold centre line and pale blue-white shading on the outer lower part",
+    "Pale gold halo ring 10 blocks across, lies flat round the blade just below the tip, touches nothing",
+    "2 large stepped feather wings from the collar, up and outward, white feathers in 4 rows with gold edges, about 13 blocks tall",
+    "Sky-blue plus-shaped gem in a round gold collar, sticks out 1 block on the front and back",
+    "White handle 4 blocks wide with a gold band winding round it 2.5 times, drawn as diagonal steps",
+    "Gold ring 8 x 8 with a 5 x 5 hole and 2 tiny white and gold wings",
+    "Left and right sides mirror each other apart from the winding band"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png",
+    "AnimationAndImpactReferences/10_Flight_Spinning_Weapon_3DDice_Tumble.png"
+  ]
+}

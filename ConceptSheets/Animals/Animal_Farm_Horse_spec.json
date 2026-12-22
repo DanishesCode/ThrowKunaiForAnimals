@@ -1,0 +1,35 @@
+{
+  "id": "Animal_Farm_Horse",
+  "category": "Animals",
+  "size_studs": {
+    "w": 2.15,
+    "d": 4.9,
+    "h": 7.0
+  },
+  "voxel_studs": 0.34,
+  "palette": [
+    "#9B3811",
+    "#7D2A0B",
+    "#FAD99D",
+    "#EDEBEE",
+    "#1C5FC4",
+    "#231D24"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "4 long legs, 2 x 2 blocks: brown, then white socks 2 high, then black hooves 1 high",
+    "Upright neck and long head, cream muzzle block at the end of the snout with 2 nostrils",
+    "Forehead mark is ONE plain straight white stripe, 1.5 to 2 blocks wide, from the mane down to the muzzle and along the top of the snout. Never a plus or cross shape",
+    "Black eyes 2 wide x 2 high with a white block, on the front corners of the head",
+    "2 upright ears, 1 x 2 blocks",
+    "Cream mane 2 blocks wide, steps down from between the ears to the back",
+    "Thick cream tail 3 wide x 7 high, narrower at the end",
+    "Blue saddle blanket with a 1-block cream edge, over the back and 4 blocks down each side",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png",
+    "AnimalReferences/12_Animal_Index_Farm_Chick_Bull_Silhouettes.png",
+    "MapReferences/Snipe_10_Biome_Farm_GreenStuds_Trees_Fences.png"
+  ]
+}

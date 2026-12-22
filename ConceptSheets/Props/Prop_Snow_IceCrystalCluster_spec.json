@@ -1,0 +1,27 @@
+{
+  "id": "Prop_Snow_IceCrystalCluster",
+  "category": "Props",
+  "size_studs": {
+    "w": 5.4,
+    "d": 5.4,
+    "h": 8.0
+  },
+  "voxel_studs": 0.45,
+  "palette": [
+    "#53DCFD",
+    "#34BBFA",
+    "#DDF5FD",
+    "#1C7CD4",
+    "#F6F9FB"
+  ],
+  "features": [
+    "One tall square crystal in the middle, stepped tip",
+    "6 shorter crystals lean outward around it at about 25 degrees",
+    "Each crystal fades from deep blue at the foot to nearly white at the tip",
+    "Square snow base in 2 steps",
+    "Round shape: build the body as deep as it is wide, even where the RIGHT view is drawn narrower"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

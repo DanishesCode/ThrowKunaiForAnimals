@@ -1,0 +1,89 @@
+{
+ "id": "Kunai_13_Dragonbone",
+ "category": "Kunais",
+ "class": "kunai",
+ "voxel_studs": 0.12,
+ "tris": 852,
+ "size_studs": {
+  "w": 1.32,
+  "d": 4.56,
+  "h": 0.6
+ },
+ "bbox_min": [
+  -0.66,
+  0.0,
+  -0.12
+ ],
+ "bbox_max": [
+  0.66,
+  4.56,
+  0.48
+ ],
+ "parts": [
+  {
+   "name": "Blade",
+   "joint": [
+    0.0,
+    1.14,
+    0.18
+   ],
+   "tris": 412,
+   "dims": [
+    1.08,
+    2.16,
+    0.36
+   ]
+  },
+  {
+   "name": "Collar",
+   "joint": [
+    0.0,
+    1.14,
+    0.18
+   ],
+   "tris": 252,
+   "dims": [
+    1.32,
+    1.2,
+    0.48
+   ]
+  },
+  {
+   "name": "Handle",
+   "joint": [
+    0.0,
+    1.14,
+    0.18
+   ],
+   "tris": 76,
+   "dims": [
+    0.36,
+    0.84,
+    0.6
+   ]
+  },
+  {
+   "name": "Ring",
+   "joint": [
+    0.0,
+    1.14,
+    0.18
+   ],
+   "tris": 112,
+   "dims": [
+    0.84,
+    0.72,
+    0.36
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "grip_centre": "origin",
+  "blade_axis": "+Y in Blender",
+  "front": "+Z in Blender",
+  "length_studs": 4.56
+ },
+ "uv": "voxel",
+ "tints": {}
+}

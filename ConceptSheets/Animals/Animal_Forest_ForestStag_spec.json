@@ -1,0 +1,34 @@
+{
+  "id": "Animal_Forest_ForestStag",
+  "category": "Animals",
+  "size_studs": {
+    "w": 3.85,
+    "d": 4.15,
+    "h": 8.0
+  },
+  "voxel_studs": 0.32,
+  "palette": [
+    "#BC6B2B",
+    "#552E1B",
+    "#FDE2B3",
+    "#8BD31E",
+    "#EAFC5D",
+    "#FD8DB1"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "Slim warm brown body with square cream spots along the back",
+    "Cream chest strip from the chin down, cream belly",
+    "Tall upright neck, small head with a cream muzzle and dark nose, sideways ears",
+    "Glowing lime square eyes and a small glowing lime leaf mark on the forehead: Neon-ready",
+    "Antlers are dark branches with 2 forks per side; each tip has a green leaf cluster and one pink plus-shaped blossom",
+    "4 long slim legs with cream socks and dark hooves",
+    "Short cream tail",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png",
+    "MapReferences/Snipe_11_Biome_Forest_PinkTrees_Mushrooms.png",
+    "AnimalReferences/03_Animal_Pink_Elephant_Big_Reveal.png"
+  ]
+}

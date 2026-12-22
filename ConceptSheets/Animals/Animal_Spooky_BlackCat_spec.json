@@ -1,0 +1,31 @@
+{
+  "id": "Animal_Spooky_BlackCat",
+  "category": "Animals",
+  "size_studs": {
+    "w": 2.45,
+    "d": 3.15,
+    "h": 4.8
+  },
+  "voxel_studs": 0.22,
+  "palette": [
+    "#33293B",
+    "#ADF137",
+    "#FE8D25",
+    "#8A33D1",
+    "#FC9DC3"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "Smooth black body, big square head",
+    "Glowing lime square eyes with a white glint: Neon-ready",
+    "Pink nose, 2 grey whisker blocks on each side, ears pink inside",
+    "Purple pointed hat with an orange band and a wide brim, tip bent to one side",
+    "Orange collar with a round gold bell",
+    "4 legs",
+    "Tail goes up behind and hooks at the end like a question mark",
+    "Left and right sides mirror each other apart from the hat tip"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

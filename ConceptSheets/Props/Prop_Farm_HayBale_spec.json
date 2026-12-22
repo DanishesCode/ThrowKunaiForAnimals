@@ -1,0 +1,25 @@
+{
+  "id": "Prop_Farm_HayBale",
+  "category": "Props",
+  "size_studs": {
+    "w": 4.55,
+    "d": 2.25,
+    "h": 4.0
+  },
+  "voxel_studs": 0.5,
+  "palette": [
+    "#FBC505",
+    "#DE8B02",
+    "#C47202",
+    "#D22A1D"
+  ],
+  "features": [
+    "Box bale of light and dark gold straw blocks in rows",
+    "2 thick red rope bands, 1 block wide, over the top, front and back; on the short ends they show as 2 horizontal bands: use the vertical bands only",
+    "5 loose straw blocks stick out: 3 on top, 1 on each side"
+  ],
+  "references": [
+    "MapReferences/Snipe_10_Biome_Farm_GreenStuds_Trees_Fences.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

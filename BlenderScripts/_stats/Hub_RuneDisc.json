@@ -1,0 +1,72 @@
+{
+ "id": "Hub_RuneDisc",
+ "category": "Hub",
+ "class": "prop",
+ "voxel_studs": 0.5,
+ "tris": 616,
+ "budget": 1500,
+ "size_studs": {
+  "w": 8.0,
+  "d": 8.0,
+  "h": 1.0
+ },
+ "bbox_min": [
+  -4.0,
+  -4.0,
+  0.0
+ ],
+ "bbox_max": [
+  4.0,
+  4.0,
+  1.0
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": null,
+ "symmetry_error": null,
+ "parts": [
+  {
+   "name": "Disc",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 140,
+   "dims": [
+    8.0,
+    8.0,
+    0.5
+   ]
+  },
+  {
+   "name": "Glow",
+   "joint": [
+    0.0,
+    0.0,
+    0.5
+   ],
+   "tris": 476,
+   "dims": [
+    7.0,
+    7.0,
+    0.5
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "untinted; Glow is Neon",
+ "meta": {
+  "origin": "bottom centre",
+  "neon": [
+   "Glow"
+  ],
+  "use": "under the two exclusive showcases"
+ },
+ "uv": "stud",
+ "tints": {},
+ "glb": "Exports/GLB/Hub/Hub_RuneDisc.glb",
+ "render": "Exports/Renders/Hub/Hub_RuneDisc.png",
+ "compare": "BlenderScripts/_review/Hub_RuneDisc_compare.png",
+ "seconds": 2.4
+}

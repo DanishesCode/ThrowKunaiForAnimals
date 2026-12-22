@@ -1,0 +1,27 @@
+{
+  "id": "Prop_Forest_PineTree",
+  "category": "Props",
+  "size_studs": {
+    "w": 7.35,
+    "d": 7.35,
+    "h": 15.0
+  },
+  "voxel_studs": 0.75,
+  "palette": [
+    "#1A9633",
+    "#07541B",
+    "#834A1E",
+    "#542E16"
+  ],
+  "features": [
+    "4 stacked green tiers, each about 3 blocks high, narrowing upward, and a single block tip",
+    "A lighter green row along the top edge of each tier",
+    "Lower edge of each tier is notched: corners and middle hang down 1 block",
+    "Square trunk 2 blocks wide, brown above and dark brown below",
+    "Build it square, as wide as the FRONT"
+  ],
+  "references": [
+    "MapReferences/Snipe_11_Biome_Forest_PinkTrees_Mushrooms.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

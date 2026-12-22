@@ -1,0 +1,55 @@
+{
+ "id": "Prop_Lane_Crate",
+ "category": "Props",
+ "class": "prop",
+ "voxel_studs": 0.5,
+ "tris": 224,
+ "budget": 1500,
+ "size_studs": {
+  "w": 3.0,
+  "d": 3.0,
+  "h": 3.0
+ },
+ "bbox_min": [
+  -1.5,
+  -1.5,
+  0.0
+ ],
+ "bbox_max": [
+  1.5,
+  1.5,
+  3.0
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": null,
+ "symmetry_error": null,
+ "parts": [
+  {
+   "name": "Prop_Lane_Crate",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 224,
+   "dims": [
+    3.0,
+    3.0,
+    3.0
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y"
+ },
+ "uv": "stud",
+ "tints": {},
+ "glb": "Exports/GLB/Props/Prop_Lane_Crate.glb",
+ "render": "Exports/Renders/Props/Prop_Lane_Crate.png",
+ "compare": "BlenderScripts/_review/Prop_Lane_Crate_compare.png",
+ "seconds": 6.2
+}

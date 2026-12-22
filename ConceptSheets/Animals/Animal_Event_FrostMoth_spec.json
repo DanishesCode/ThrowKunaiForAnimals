@@ -1,0 +1,31 @@
+{
+  "id": "Animal_Event_FrostMoth",
+  "category": "Animals",
+  "size_studs": {
+    "w": 5.7,
+    "d": 2.9,
+    "h": 4.6
+  },
+  "voxel_studs": 0.2,
+  "palette": [
+    "#BDE3F3",
+    "#6CC2F5",
+    "#F2F3F6",
+    "#7E9BF9",
+    "#F9E6B3",
+    "#2F2B43"
+  ],
+  "features": [
+    "Parts: Body, Head, WingL, WingR, Wing2L, Wing2R",
+    "Round fluffy white body in steps, short round white tail end at the back",
+    "Sweet face: black square eyes with a white glint block, open smile, pale yellow cheeks",
+    "2 white antennae, a stem with a bent square tip",
+    "Violet-blue fur collar in steps, 1 to 2 blocks thick",
+    "2 big upper wings and 2 small lower wings: icy blue, white edge, a few white squares",
+    "6 tiny white feet under the body",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

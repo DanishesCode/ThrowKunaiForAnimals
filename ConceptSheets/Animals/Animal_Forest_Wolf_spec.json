@@ -1,0 +1,33 @@
+{
+  "id": "Animal_Forest_Wolf",
+  "category": "Animals",
+  "size_studs": {
+    "w": 2.25,
+    "d": 4.6,
+    "h": 5.0
+  },
+  "voxel_studs": 0.28,
+  "palette": [
+    "#5B6A8A",
+    "#D5DCEC",
+    "#3A455D",
+    "#F7C53A",
+    "#3C89EC"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "Slate blue body, thick pale stepped neck ruff all round the neck and chest",
+    "Long pale muzzle that sticks out 4 blocks, black nose",
+    "Amber square eyes with a black pupil under a dark slanted brow: stern, not scary",
+    "Upright pointed ears, pale inside",
+    "Dark cord with one large blue crystal on the chest, 3 x 4 blocks",
+    "4 strong legs with pale paws",
+    "Bushy tail held low, steps down behind, pale tip",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png",
+    "MapReferences/Snipe_11_Biome_Forest_PinkTrees_Mushrooms.png",
+    "AnimalReferences/12_Animal_Index_Farm_Chick_Bull_Silhouettes.png"
+  ]
+}

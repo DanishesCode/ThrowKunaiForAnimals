@@ -1,0 +1,93 @@
+{
+ "id": "Hub_Leaderboard_Frame",
+ "category": "Hub",
+ "class": "building",
+ "voxel_studs": 0.5,
+ "tris": 212,
+ "budget": 10000,
+ "size_studs": {
+  "w": 13.0,
+  "d": 3.0,
+  "h": 15.5
+ },
+ "bbox_min": [
+  -6.5,
+  -1.5,
+  0.0
+ ],
+ "bbox_max": [
+  6.5,
+  1.5,
+  15.5
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": "X",
+ "symmetry_error": {
+  "X": 0.0
+ },
+ "parts": [
+  {
+   "name": "Frame",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 172,
+   "dims": [
+    13.0,
+    3.0,
+    15.5
+   ]
+  },
+  {
+   "name": "Header",
+   "joint": [
+    0.0,
+    -0.75,
+    13.5
+   ],
+   "tris": 20,
+   "dims": [
+    10.0,
+    0.5,
+    2.0
+   ]
+  },
+  {
+   "name": "Panel",
+   "joint": [
+    0.0,
+    -0.75,
+    8.0
+   ],
+   "tris": 20,
+   "dims": [
+    10.0,
+    0.5,
+    8.0
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "untinted; Header and Panel are blank and stud-free (SurfaceGui, Face = Front)",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y",
+  "header": {
+   "width": 10,
+   "height": 2
+  },
+  "panel": {
+   "width": 10,
+   "height": 8
+  }
+ },
+ "uv": "stud",
+ "tints": {},
+ "glb": "Exports/GLB/Hub/Hub_Leaderboard_Frame.glb",
+ "render": "Exports/Renders/Hub/Hub_Leaderboard_Frame.png",
+ "compare": "BlenderScripts/_review/Hub_Leaderboard_Frame_compare.png",
+ "seconds": 3.8
+}

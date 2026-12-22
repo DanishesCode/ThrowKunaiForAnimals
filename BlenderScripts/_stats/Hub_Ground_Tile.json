@@ -1,0 +1,64 @@
+{
+ "id": "Hub_Ground_Tile",
+ "category": "Hub",
+ "class": "tile",
+ "voxel_studs": 1.0,
+ "tris": 192,
+ "budget": 2000,
+ "size_studs": {
+  "w": 36.0,
+  "d": 36.0,
+  "h": 2.0
+ },
+ "bbox_min": [
+  -18.0,
+  -18.0,
+  -2.0
+ ],
+ "bbox_max": [
+  18.0,
+  18.0,
+  0.0
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": "X",
+ "symmetry_error": {
+  "X": 0.0
+ },
+ "parts": [
+  {
+   "name": "Ground",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 192,
+   "dims": [
+    36.0,
+    36.0,
+    2.0
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "origin": "top centre",
+  "colours": [
+   "#36AD17",
+   "#186806"
+  ],
+  "reads_in_studio": "about #35B52C / #1B6E1A by day",
+  "squares": 6,
+  "tint": "none: colours are baked",
+  "use": "X centres -126..126 step 36, Z centres 30, 66, 102"
+ },
+ "uv": "stud",
+ "tints": {},
+ "glb": "Exports/GLB/Hub/Hub_Ground_Tile.glb",
+ "render": "Exports/Renders/Hub/Hub_Ground_Tile.png",
+ "compare": "BlenderScripts/_review/Hub_Ground_Tile_compare.png",
+ "seconds": 7.2
+}

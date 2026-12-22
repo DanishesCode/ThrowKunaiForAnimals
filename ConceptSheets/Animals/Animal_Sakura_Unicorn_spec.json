@@ -1,0 +1,32 @@
+{
+  "id": "Animal_Sakura_Unicorn",
+  "category": "Animals",
+  "size_studs": {
+    "w": 3.45,
+    "d": 5.85,
+    "h": 8.0
+  },
+  "voxel_studs": 0.3,
+  "palette": [
+    "#F6F1F9",
+    "#FDC3DD",
+    "#FD6DBA",
+    "#BA84FB",
+    "#94E1FD",
+    "#FDBD14"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "White horse body, pale lilac shade blocks on the belly and legs",
+    "Stepped golden horn, 5 blocks long, leans forward a little",
+    "Long mane in wide bands of pink, lilac and light blue on both sides of the neck",
+    "Black square eyes with a white glint and 2 short lashes, pink muzzle with a small smile",
+    "Garland of pink blossoms with yellow middles round the neck",
+    "4 legs with golden hooves",
+    "Long tail in the same 3 colours, hangs almost to the ground",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

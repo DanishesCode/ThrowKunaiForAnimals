@@ -1,0 +1,96 @@
+{
+ "id": "Egg_Mystery",
+ "category": "Eggs",
+ "class": "prop",
+ "voxel_studs": 0.25,
+ "tris": 1134,
+ "size_studs": {
+  "w": 2.5,
+  "d": 2.5,
+  "h": 3.0
+ },
+ "bbox_min": [
+  -1.25,
+  -1.25,
+  0.0
+ ],
+ "bbox_max": [
+  1.25,
+  1.25,
+  3.0
+ ],
+ "parts": [
+  {
+   "name": "ShellBottom",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 526,
+   "dims": [
+    2.5,
+    2.5,
+    1.75
+   ]
+  },
+  {
+   "name": "ShellTop",
+   "joint": [
+    0.0,
+    0.0,
+    1.5
+   ],
+   "tris": 548,
+   "dims": [
+    2.5,
+    2.5,
+    1.75
+   ]
+  },
+  {
+   "name": "SpotsBottom",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 24,
+   "dims": [
+    2.0,
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "SpotsTop",
+   "joint": [
+    0.0,
+    0.0,
+    1.5
+   ],
+   "tris": 36,
+   "dims": [
+    2.0,
+    1.5,
+    0.75
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "origin": "bottom centre",
+  "crack_height": 1.5,
+  "inside": "#1A2142",
+  "spots": 5,
+  "parents": {
+   "SpotsTop": "ShellTop",
+   "SpotsBottom": "ShellBottom"
+  }
+ },
+ "uv": "voxel",
+ "tints": {
+  "SpotsTop": "#FFC928",
+  "SpotsBottom": "#FFC928"
+ }
+}

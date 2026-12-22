@@ -1,0 +1,28 @@
+{
+  "id": "Prop_Ocean_SeaweedCluster",
+  "category": "Props",
+  "size_studs": {
+    "w": 5.0,
+    "d": 5.0,
+    "h": 9.0
+  },
+  "voxel_studs": 0.3,
+  "palette": [
+    "#36AD4C",
+    "#227B3E",
+    "#9DD94E",
+    "#23968A",
+    "#EECD92"
+  ],
+  "features": [
+    "Parts: Weed, Bubbles",
+    "About 9 ribbons 1 to 2 blocks wide that step left and right as they rise",
+    "4 colours: dark green, green, lime, teal",
+    "Tallest in the middle, shortest at the outside",
+    "Sand mound in 3 steps",
+    "2 pale blue bubbles beside the top: separate part, Bubbles"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

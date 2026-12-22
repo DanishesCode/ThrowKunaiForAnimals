@@ -1,0 +1,67 @@
+{
+ "id": "Corridor_Floor_Strip",
+ "category": "Corridor",
+ "class": "tile",
+ "voxel_studs": 1.0,
+ "tris": 20,
+ "budget": 2000,
+ "size_studs": {
+  "w": 90.0,
+  "d": 30.0,
+  "h": 1.0
+ },
+ "bbox_min": [
+  -45.0,
+  -15.0,
+  -1.0
+ ],
+ "bbox_max": [
+  45.0,
+  15.0,
+  0.0
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": "X",
+ "symmetry_error": {
+  "X": 0.0
+ },
+ "parts": [
+  {
+   "name": "Floor",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 20,
+   "dims": [
+    90.0,
+    30.0,
+    1.0
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "origin": "top centre",
+  "checker": {
+   "parts": [
+    "Floor"
+   ],
+   "tile_studs": 10,
+   "square_studs": 5
+  },
+  "second_tone": "tint x 0.62",
+  "use": "4 per biome along Z; the middle 50 studs stay clear"
+ },
+ "uv": "stud",
+ "tints": {
+  "Floor": "#7FD63F"
+ },
+ "glb": "Exports/GLB/Corridor/Corridor_Floor_Strip.glb",
+ "render": "Exports/Renders/Corridor/Corridor_Floor_Strip.png",
+ "compare": "BlenderScripts/_review/Corridor_Floor_Strip_compare.png",
+ "seconds": 2.3
+}

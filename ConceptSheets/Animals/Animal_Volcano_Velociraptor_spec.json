@@ -1,0 +1,33 @@
+{
+  "id": "Animal_Volcano_Velociraptor",
+  "category": "Animals",
+  "size_studs": {
+    "w": 2.25,
+    "d": 3.95,
+    "h": 5.0
+  },
+  "voxel_studs": 0.25,
+  "palette": [
+    "#F6641C",
+    "#BD3D13",
+    "#FCD492",
+    "#452D3E",
+    "#1BCCC1",
+    "#F2F2F3"
+  ],
+  "features": [
+    "Parts: Body, Head, ArmL, ArmR, LegL, LegR, Tail",
+    "Upright orange raptor, body leans forward, cream belly strip",
+    "Dark red stripes on the head sides, thighs, back and tail",
+    "Long open snout, 2 square white teeth above, dark red mouth, cream lower jaw",
+    "Black square eyes with a white glint block",
+    "3 turquoise feather blocks on top of the head, the middle one higher",
+    "2 short arms with dark hands",
+    "2 strong legs with a bent knee, 3 dark toes each",
+    "Tail as long as the body, straight back, striped",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

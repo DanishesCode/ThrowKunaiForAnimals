@@ -1,0 +1,32 @@
+{
+  "id": "Animal_Snow_PolarBear",
+  "category": "Animals",
+  "size_studs": {
+    "w": 3.5,
+    "d": 4.6,
+    "h": 5.8
+  },
+  "voxel_studs": 0.29,
+  "palette": [
+    "#EAF1FC",
+    "#ABCCF4",
+    "#6C94C4",
+    "#1D5BD4",
+    "#FCC334",
+    "#252132"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "Massive white body, pale blue shade blocks on the belly and legs",
+    "Small head on a thick neck, square muzzle, big black nose, open smile with a pink tongue",
+    "Black square eyes with a white glint block",
+    "Small ears, pale blue inside",
+    "Royal blue scarf with gold edges round the neck, 2 ends hang in front",
+    "4 thick legs, 3 black claw blocks on each paw",
+    "White tail 2 x 2 blocks sticks out at the back",
+    "Left and right sides mirror each other apart from the scarf ends"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

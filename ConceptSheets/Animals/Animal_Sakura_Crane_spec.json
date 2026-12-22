@@ -1,0 +1,31 @@
+{
+  "id": "Animal_Sakura_Crane",
+  "category": "Animals",
+  "size_studs": {
+    "w": 2.25,
+    "d": 3.25,
+    "h": 7.0
+  },
+  "voxel_studs": 0.24,
+  "palette": [
+    "#ECEDF6",
+    "#292D43",
+    "#DE2C2F",
+    "#FDB52A",
+    "#FC84C5"
+  ],
+  "features": [
+    "Parts: Body, Head, WingL, WingR, LegL, LegR, Tail",
+    "Slim white bird, stands upright",
+    "S-shaped neck, black in front and white behind",
+    "Red cap in 2 steps, black square eyes with a white glint block",
+    "Long thin golden beak, 1 to 2 blocks thick, sticks out 6 blocks",
+    "2 folded wings: white, then a band of pink feathers, then black tips",
+    "2 long thin black legs, 1.5 blocks thick, flat feet",
+    "Black tail feathers hang down behind in steps",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

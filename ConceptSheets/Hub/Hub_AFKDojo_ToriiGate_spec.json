@@ -1,0 +1,33 @@
+{
+  "id": "Hub_AFKDojo_ToriiGate",
+  "category": "Hub",
+  "size_studs": {
+    "w": 21.15,
+    "d": 5.1,
+    "h": 22.0
+  },
+  "voxel_studs": 0.75,
+  "palette": [
+    "#CC2E25",
+    "#B4241D",
+    "#FBBB0D",
+    "#332C35",
+    "#F7ECDD",
+    "#FEF47D"
+  ],
+  "features": [
+    "Opening about 11 studs wide and 15 high, empty: players walk through",
+    "2 red square pillars 3 studs wide on 2-step black feet with a gold band above",
+    "Lower red crossbeam that passes 2 studs beyond each pillar",
+    "Upper red beam with a black top cap that steps up at both ends, gold end caps",
+    "Blank gold-framed plaque in the middle between the beams: front only",
+    "Straw rope sagging under the lower beam, 3 white zigzag paper tags",
+    "1 yellow lantern with black caps on a gold bracket on the outer side of each pillar",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "MapReferences/ThrowAxe_02_Hub_WeaponShop_WeatherBoard_ExclusivePedestal.png",
+    "MapReferences/ThrowAxe_04_Hub_FreeGift_Pedestal_And_PlotSign.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

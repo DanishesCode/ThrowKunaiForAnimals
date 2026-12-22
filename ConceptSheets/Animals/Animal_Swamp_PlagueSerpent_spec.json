@@ -1,0 +1,32 @@
+{
+  "id": "Animal_Swamp_PlagueSerpent",
+  "category": "Animals",
+  "size_studs": {
+    "w": 5.45,
+    "d": 5.55,
+    "h": 8.0
+  },
+  "voxel_studs": 0.27,
+  "palette": [
+    "#547D23",
+    "#304C1F",
+    "#D1F835",
+    "#B450B4",
+    "#EBDDA5",
+    "#252624"
+  ],
+  "features": [
+    "Parts: Body, Neck, Head, Tail",
+    "No legs. Flat dark green coil on the ground, 3 blocks high",
+    "Neck rises in an S, cream belly plates",
+    "Wide cobra hood in green and magenta with one glowing lime square on each side, front and back",
+    "Square head with a closed smile, glowing lime eyes, 2 short cream horns: Neon-ready",
+    "6 small lime mushrooms on the coil",
+    "Tail rises at the back and ends in 3 stacked lime bulbs",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/04_Animal_Feathered_Serpent_Legendary_Reveal.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

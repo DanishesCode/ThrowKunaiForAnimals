@@ -1,0 +1,107 @@
+{
+ "id": "Dummy_05_IceCrystal",
+ "category": "Dummies",
+ "class": "dummy",
+ "voxel_studs": 0.25,
+ "tris": 1180,
+ "budget": 3000,
+ "size_studs": {
+  "w": 4.75,
+  "d": 2.25,
+  "h": 8.25
+ },
+ "bbox_min": [
+  -2.375,
+  -1.0,
+  0.0
+ ],
+ "bbox_max": [
+  2.375,
+  1.25,
+  8.25
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": "X",
+ "symmetry_error": {
+  "X": 0.0
+ },
+ "parts": [
+  {
+   "name": "Base",
+   "joint": [
+    0.0,
+    0.125,
+    0.0
+   ],
+   "tris": 352,
+   "dims": [
+    3.75,
+    2.25,
+    1.25
+   ]
+  },
+  {
+   "name": "Post",
+   "joint": [
+    0.0,
+    0.125,
+    0.75
+   ],
+   "tris": 28,
+   "dims": [
+    0.75,
+    0.75,
+    1.75
+   ]
+  },
+  {
+   "name": "Torso",
+   "joint": [
+    0.0,
+    0.125,
+    2.25
+   ],
+   "tris": 596,
+   "dims": [
+    4.75,
+    2.25,
+    3.0
+   ]
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    0.125,
+    5.25
+   ],
+   "tris": 204,
+   "dims": [
+    1.75,
+    1.75,
+    3.0
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "target": {
+   "centre": [
+    0,
+    -1.0,
+    3.875
+   ],
+   "size": 1.75
+  },
+  "front": "-Y",
+  "joints": "Post on Base, Torso on Post (wobble pivot), Head on Torso"
+ },
+ "uv": "voxel",
+ "tints": {},
+ "glb": "Exports/GLB/Dummies/Dummy_05_IceCrystal.glb",
+ "render": "Exports/Renders/Dummies/Dummy_05_IceCrystal.png",
+ "compare": "BlenderScripts/_review/Dummy_05_IceCrystal_compare.png",
+ "seconds": 3.8
+}

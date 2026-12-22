@@ -1,0 +1,25 @@
+{
+  "id": "Prop_Spooky_TwistedDeadTree",
+  "category": "Props",
+  "size_studs": {
+    "w": 9.0,
+    "d": 9.0,
+    "h": 12.0
+  },
+  "voxel_studs": 0.5,
+  "palette": [
+    "#55266B",
+    "#FD8514",
+    "#AC67FA"
+  ],
+  "features": [
+    "Thick dark purple trunk, a lighter purple band of bark winds round it",
+    "4 crooked branches with short twigs, no leaves",
+    "Knot hole on the front with a tiny glowing orange smile",
+    "Small orange lantern on a lilac cord hangs from the left branch",
+    "6 stepped roots all round"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

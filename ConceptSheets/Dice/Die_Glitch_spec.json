@@ -1,0 +1,30 @@
+{
+  "id": "Die_Glitch",
+  "category": "Dice",
+  "size_studs": {
+    "w": 4.0,
+    "d": 4.0,
+    "h": 4.0
+  },
+  "voxel_studs": 0.18,
+  "palette": [
+    "#04D6C4",
+    "#036573",
+    "#FB34AB",
+    "#F5F5F5",
+    "#013845"
+  ],
+  "features": [
+    "Parts: Die",
+    "Cube, 4 x 4 x 4 studs, about 22 blocks along each side, corners rounded in 2 to 3 steps",
+    "Pips in the sheet: FRONT 2, RIGHT 3, BACK 5, TOP 6. Real dice add up to 7 on opposite faces, so on the model put 5 opposite 2, 4 opposite 3 (left side) and 1 opposite 6 (bottom)",
+    "Each pip is a 4 x 4 block disc with the corners cut, set 1 block deep",
+    "Bright teal faces with a dark teal edge frame",
+    "White pips",
+    "Hot pink and white glitch strips, 1 block high and 3 to 8 blocks long, starting at the edges in pairs, 4 to 5 per face; a few run over the edge frame"
+  ],
+  "references": [
+    "AnimationAndImpactReferences/10_Flight_Spinning_Weapon_3DDice_Tumble.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

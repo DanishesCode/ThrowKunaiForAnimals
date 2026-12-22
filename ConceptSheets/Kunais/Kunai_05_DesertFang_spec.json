@@ -1,0 +1,32 @@
+{
+  "id": "Kunai_05_DesertFang",
+  "category": "Kunais",
+  "size_studs": {
+    "w": 1.2,
+    "d": 0.6,
+    "h": 4.0
+  },
+  "voxel_studs": 0.17,
+  "palette": [
+    "#FDC54C",
+    "#DC7B14",
+    "#A3530A",
+    "#FED57C",
+    "#22BEB5",
+    "#74391A"
+  ],
+  "features": [
+    "Parts: Blade, Collar, Handle, Ring",
+    "Origin at the grip centre, point up in the sheet",
+    "Amber sandstone blade that narrows to the tip in 4 big square saw steps on each side, about 11 blocks wide at the base",
+    "3 darker orange and 2 pale sand bands across the blade",
+    "Wide stepped sandstone collar with a square turquoise gem in the middle, raised 1 block on the front and back",
+    "Dark brown handle 4 blocks wide with 2 turquoise bands",
+    "Square amber ring 6 x 6 with an open square hole",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png",
+    "AnimationAndImpactReferences/10_Flight_Spinning_Weapon_3DDice_Tumble.png"
+  ]
+}

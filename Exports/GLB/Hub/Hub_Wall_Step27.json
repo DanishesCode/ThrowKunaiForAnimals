@@ -1,0 +1,75 @@
+{
+ "id": "Hub_Wall_Step27",
+ "category": "Hub",
+ "class": "wall",
+ "voxel_studs": 1.0,
+ "tris": 186,
+ "size_studs": {
+  "w": 28.0,
+  "d": 14.0,
+  "h": 15.0
+ },
+ "bbox_min": [
+  -28.0,
+  -1.0,
+  0.0
+ ],
+ "bbox_max": [
+  0.0,
+  13.0,
+  15.0
+ ],
+ "parts": [
+  {
+   "name": "Wall",
+   "joint": [
+    -13.5,
+    0.0,
+    0.0
+   ],
+   "tris": 12,
+   "dims": [
+    27.0,
+    12.0,
+    12.0
+   ]
+  },
+  {
+   "name": "Grass",
+   "joint": [
+    -13.5,
+    0.0,
+    0.0
+   ],
+   "tris": 174,
+   "dims": [
+    28.0,
+    14.0,
+    9.0
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "origin": "bottom centre of the face",
+  "face": "-Y (Roblox -Z)",
+  "width": 27,
+  "height": 15,
+  "depth": 12,
+  "checker": {
+   "parts": [
+    "Wall",
+    "Grass"
+   ],
+   "tile_studs": 6,
+   "square_studs": 3
+  },
+  "use": "hub wall at Y 0, terraces at Y 13 and Y 26, each 12 further back",
+  "note": "finished on the front, the back and the Roblox +X end; yaw 180 on the east side of the lane, yaw 0 (back face showing) on the west side"
+ },
+ "uv": "stud",
+ "tints": {
+  "Wall": "#4A3048",
+  "Grass": "#36AD17"
+ }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "Animal_Event_SolarPhoenix",
+  "category": "Animals",
+  "size_studs": {
+    "w": 6.35,
+    "d": 4.2,
+    "h": 7.4
+  },
+  "voxel_studs": 0.26,
+  "palette": [
+    "#FD7C0A",
+    "#EC342E",
+    "#FED40A",
+    "#FEF39D",
+    "#372E3B"
+  ],
+  "features": [
+    "Parts: Body, Head, WingL, WingR, LegL, LegR, Tail",
+    "Bright orange bird, stands upright, golden yellow chest",
+    "Crest of stepped flame feathers: red outside, yellow and pale yellow in the middle",
+    "Short golden beak, black square eyes with a white glint block",
+    "Plain round golden plate on the chest, 1 block thick",
+    "2 large open wings, layers from red on top through orange to yellow and pale yellow below: Neon-ready tips",
+    "2 golden legs with toes",
+    "5 long tail feathers fan out and hang down behind: red outside, orange, pale yellow in the middle",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/04_Animal_Feathered_Serpent_Legendary_Reveal.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

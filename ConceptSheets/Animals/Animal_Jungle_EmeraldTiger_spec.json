@@ -1,0 +1,35 @@
+{
+  "id": "Animal_Jungle_EmeraldTiger",
+  "category": "Animals",
+  "size_studs": {
+    "w": 2.6,
+    "d": 5.65,
+    "h": 5.2
+  },
+  "voxel_studs": 0.27,
+  "palette": [
+    "#04B46B",
+    "#037445",
+    "#02452D",
+    "#E6F8E4",
+    "#F2D525",
+    "#94FCBC"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "Emerald green body with dark green stepped stripes 2 blocks wide, the same on both sides, banded legs",
+    "White chest, cheeks and muzzle, dark nose, 2 white fangs 2 blocks long",
+    "Glowing yellow square eyes: Neon-ready",
+    "Round dark ears, white inside",
+    "Gold band round the forehead with a square green gem",
+    "3 pale mint crystal spikes in a row on the shoulders, tallest at the front: build the points as steps",
+    "4 thick legs with pale paws",
+    "Tail straight back, green and dark bands, white tip",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png",
+    "MapReferences/Snipe_13_Biome_Jungle_TealGrid_Palms.png",
+    "AnimalReferences/04_Animal_Feathered_Serpent_Legendary_Reveal.png"
+  ]
+}

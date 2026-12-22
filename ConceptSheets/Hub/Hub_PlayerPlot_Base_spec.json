@@ -1,0 +1,30 @@
+{
+  "id": "Hub_PlayerPlot_Base",
+  "category": "Hub",
+  "size_studs": {
+    "w": 48.0,
+    "d": 48.0,
+    "h": 1.0
+  },
+  "voxel_studs": 1,
+  "palette": [
+    "#5BD514",
+    "#3CAC08",
+    "#6D4325",
+    "#532D16",
+    "#FAFCFA"
+  ],
+  "features": [
+    "Flat tile 48 x 48 x 1, top at the origin height of the plot",
+    "Checkerboard of 4-stud squares in two greens",
+    "1-stud white border line, set in 1.5 studs from the edge",
+    "Dirt-brown side, 0.6 studs of brown under 0.4 of green",
+    "Dark brown 6 x 6 pad in the front left corner: the training dummy stands there",
+    "Can be built from one repeating 1 x 1 stud top tile"
+  ],
+  "references": [
+    "MapReferences/ThrowAxe_04_Hub_FreeGift_Pedestal_And_PlotSign.png",
+    "MapReferences/Snipe_10_Biome_Farm_GreenStuds_Trees_Fences.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

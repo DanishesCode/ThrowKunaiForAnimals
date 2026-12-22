@@ -1,0 +1,30 @@
+{
+  "id": "Animal_Ocean_Kraken",
+  "category": "Animals",
+  "size_studs": {
+    "w": 5.75,
+    "d": 4.5,
+    "h": 8.0
+  },
+  "voxel_studs": 0.26,
+  "palette": [
+    "#7C35BC",
+    "#C58CF3",
+    "#FEAC13",
+    "#65F9F6",
+    "#231B3D"
+  ],
+  "features": [
+    "Parts: Body, Head, ArmL, ArmR, Arm3, Arm4, Arm5, Arm6, Arm7, Arm8",
+    "Tall square purple head that narrows to a point, 1 darker fin on each side near the top",
+    "Gold band with 3 stepped shells on the front",
+    "Glowing cyan square eyes under slanted dark brows, open cheeky smile with a pink tongue",
+    "2 raised arms, one on each side, curl inward, lilac square suckers on the front",
+    "6 arms on the ground: 2 in front, 1 on each side, 2 at the back, pale lilac tips",
+    "No tail",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "Hub_WeatherForecast_Board",
+  "category": "Hub",
+  "size_studs": {
+    "w": 8.15,
+    "d": 2.05,
+    "h": 14.0
+  },
+  "voxel_studs": 0.65,
+  "palette": [
+    "#8D4921",
+    "#522A1C",
+    "#FDC314",
+    "#2AAEFD",
+    "#F2F1F4",
+    "#BDE3FD"
+  ],
+  "features": [
+    "Parts: Frame, Panel",
+    "2 square legs with a gold band and 2-step dark feet",
+    "Dark header beam across the top with a gold corner block at each end: weather title goes here",
+    "Blank bright sky-blue panel about 7 x 6 studs with 4 gold corner blocks: SurfaceGui face, keep it free of studs",
+    "On top: white stepped cloud with a pale blue edge, and a yellow sun with 1-block rays behind its right side",
+    "Sun is on the right in the FRONT view, so it is on the left in the BACK view",
+    "Back: plain wood"
+  ],
+  "references": [
+    "MapReferences/ThrowAxe_02_Hub_WeaponShop_WeatherBoard_ExclusivePedestal.png",
+    "MapReferences/Snipe_01_Hub_Spawn_Plots_And_FirstGoal.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

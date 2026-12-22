@@ -1,0 +1,26 @@
+{
+  "id": "Prop_Swamp_LilyPad",
+  "category": "Props",
+  "size_studs": {
+    "w": 6.3,
+    "d": 4.8,
+    "h": 2.8
+  },
+  "voxel_studs": 0.4,
+  "palette": [
+    "#56B34B",
+    "#357A36",
+    "#96DC56",
+    "#F583B3",
+    "#FEEC7B"
+  ],
+  "features": [
+    "Big flat leaf 2 blocks thick with cut corners, dark green with a light green rim, square notch 3 blocks wide at the front",
+    "1 small leaf beside it on the right, 5 blocks wide",
+    "Pink water lily on the big leaf in 2 rings of square petals, yellow middle",
+    "Lies flat on the water"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

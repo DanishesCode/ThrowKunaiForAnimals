@@ -1,0 +1,29 @@
+{
+  "id": "Prop_Forest_MossLog",
+  "category": "Props",
+  "size_studs": {
+    "w": 3.25,
+    "d": 4.75,
+    "h": 4.0
+  },
+  "voxel_studs": 0.4,
+  "palette": [
+    "#7B4B27",
+    "#E3AD6D",
+    "#6EB323",
+    "#3E842B",
+    "#DC3426"
+  ],
+  "features": [
+    "Hollow log lying on the ground, long axis runs front to back",
+    "FRONT end is open: cream ring 1 to 2 blocks wide round a dark square-cornered hole; BACK end is closed with 3 square growth rings",
+    "Dark brown bark in long planks with a few darker grooves",
+    "Green moss over the top, 1 block thick, stepped drips down both sides",
+    "Broken branch stub on top near the back, 3 blocks high with a cream end",
+    "2 small red mushrooms with cream stems low on one side"
+  ],
+  "references": [
+    "MapReferences/Snipe_11_Biome_Forest_PinkTrees_Mushrooms.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "Animal_Alien_CloudDragon",
+  "category": "Animals",
+  "size_studs": {
+    "w": 3.9,
+    "d": 8.4,
+    "h": 7.2
+  },
+  "voxel_studs": 0.24,
+  "palette": [
+    "#E4ECF8",
+    "#A4D0FC",
+    "#FC9DD2",
+    "#B494F6",
+    "#FCCB5C",
+    "#7DD1FC"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "Long wavy body in light blue with a white edge, white cloud blocks along the back",
+    "Friendly dragon head, black square eyes with a white glint block, open smile with a pink tongue, light blue whiskers",
+    "Fluffy cloud mane in pink and lilac round the head",
+    "2 golden antlers with 2 to 3 points each",
+    "Cream belly plates on the neck",
+    "4 short legs with white cloud feet, no wings",
+    "Tail curves up and ends in a round pink and lilac cloud",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/04_Animal_Feathered_Serpent_Legendary_Reveal.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "Animal_Volcano_DemonBull",
+  "category": "Animals",
+  "size_studs": {
+    "w": 4.05,
+    "d": 6.6,
+    "h": 6.4
+  },
+  "voxel_studs": 0.27,
+  "palette": [
+    "#643332",
+    "#FC640A",
+    "#FECD0B",
+    "#FBDDB2",
+    "#241F2B"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "Heavy dark brown body with orange lava cracks 1 block wide",
+    "Thick cream horns: out, then straight up 5 blocks, orange tips",
+    "Stern brow, glowing yellow square eyes, tan muzzle, thick gold nose ring",
+    "Mane of orange and yellow stepped flames from the head to the middle of the back",
+    "4 thick legs, a yellow and an orange band above black hooves",
+    "Thin tail with a flame tuft: build the flame as a drop shape, wide below and pointed on top",
+    "Glowing parts are Neon-ready",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/12_Animal_Index_Farm_Chick_Bull_Silhouettes.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

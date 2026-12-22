@@ -1,0 +1,27 @@
+{
+  "id": "Prop_Savanna_DryBoulder",
+  "category": "Props",
+  "size_studs": {
+    "w": 5.4,
+    "d": 3.35,
+    "h": 5.0
+  },
+  "voxel_studs": 0.4,
+  "palette": [
+    "#F5BB73",
+    "#DD8A42",
+    "#FDCB84",
+    "#92542D",
+    "#F3C524"
+  ],
+  "features": [
+    "Stepped sandstone boulder, 4 levels, lopsided: higher toward the back",
+    "Bands of tan and darker brown, lighter top edges",
+    "One dark crack 1 to 2 blocks wide zigzags down the front from the top to the ground",
+    "3 small tufts of yellow grass at the foot"
+  ],
+  "references": [
+    "MapReferences/Snipe_12_Biome_Savanna_YellowGrass_AcaciaTrees.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

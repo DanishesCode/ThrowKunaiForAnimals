@@ -1,0 +1,100 @@
+{
+ "id": "Kunai_02_Bamboo",
+ "category": "Kunais",
+ "class": "kunai",
+ "voxel_studs": 0.09,
+ "tris": 980,
+ "budget": 2500,
+ "size_studs": {
+  "w": 1.53,
+  "d": 4.32,
+  "h": 0.45
+ },
+ "bbox_min": [
+  -0.765,
+  0.0,
+  -0.09
+ ],
+ "bbox_max": [
+  0.765,
+  4.32,
+  0.36
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": "X",
+ "symmetry_error": {
+  "X": 0.0
+ },
+ "parts": [
+  {
+   "name": "Blade",
+   "joint": [
+    0.0,
+    1.26,
+    0.135
+   ],
+   "tris": 444,
+   "dims": [
+    1.53,
+    1.89,
+    0.27
+   ]
+  },
+  {
+   "name": "Collar",
+   "joint": [
+    0.0,
+    1.26,
+    0.135
+   ],
+   "tris": 188,
+   "dims": [
+    0.63,
+    0.72,
+    0.45
+   ]
+  },
+  {
+   "name": "Handle",
+   "joint": [
+    0.0,
+    1.26,
+    0.135
+   ],
+   "tris": 236,
+   "dims": [
+    0.63,
+    0.9,
+    0.45
+   ]
+  },
+  {
+   "name": "Ring",
+   "joint": [
+    0.0,
+    1.26,
+    0.135
+   ],
+   "tris": 112,
+   "dims": [
+    0.81,
+    0.81,
+    0.27
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "grip_centre": "origin",
+  "blade_axis": "+Y in Blender",
+  "length_studs": 4.32
+ },
+ "uv": "voxel",
+ "tints": {},
+ "glb": "Exports/GLB/Kunais/Kunai_02_Bamboo.glb",
+ "render": "Exports/Renders/Kunais/Kunai_02_Bamboo.png",
+ "compare": "BlenderScripts/_review/Kunai_02_Bamboo_compare.png",
+ "seconds": 6.2
+}

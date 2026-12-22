@@ -1,0 +1,32 @@
+{
+  "id": "Hub_LaunchStrip_Platform",
+  "category": "Hub",
+  "size_studs": {
+    "w": 30.0,
+    "d": 12.0,
+    "h": 12.0
+  },
+  "voxel_studs": 0.95,
+  "palette": [
+    "#FCA618",
+    "#FC7B05",
+    "#D4BD05",
+    "#63321B",
+    "#DE3225",
+    "#FEFDFD"
+  ],
+  "features": [
+    "Parts: Slab, Rail, Banners",
+    "Repeating section: must be exactly 30 wide x 12 deep, slab 2 studs high, flat left and right ends so sections join",
+    "Top is an orange and gold checkerboard of about 3.5-stud squares, glowing",
+    "Bright yellow glowing strip along one long edge: this is the FRONT in the sheet and faces the hub, where players step on",
+    "Dark wood rail along the opposite long edge, facing the corridor: 3 square posts with 2 thin rails, players throw over it",
+    "Red swallow-tail pennant with a white ring on the 2 outer posts, on the hub side",
+    "Outer posts sit half a post in from the ends: when chaining, keep one post per joint"
+  ],
+  "references": [
+    "MapReferences/ThrowAxe_05_Corridor_LaunchStrip_Overview.png",
+    "MapReferences/ThrowAxe_04_Hub_FreeGift_Pedestal_And_PlotSign.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "Animal_Alien_CyberHound",
+  "category": "Animals",
+  "size_studs": {
+    "w": 2.4,
+    "d": 4.05,
+    "h": 5.4
+  },
+  "voxel_studs": 0.25,
+  "palette": [
+    "#2C365B",
+    "#3C4C7C",
+    "#55F7F5",
+    "#FA5CD4",
+    "#BDCAE0",
+    "#D5DDEC"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "Friendly robot dog in dark blue plates",
+    "Wide glowing pink visor instead of eyes, white muzzle, dark nose, open smile with a pink tongue",
+    "Pointed ears, cyan inside",
+    "Cyan lines 1 block wide on the head sides, back and legs: Neon-ready",
+    "Silver chest plate with one square cyan light",
+    "4 legs with silver joints and paws",
+    "Antenna tail straight up: dark blue, silver, pink cube on top",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

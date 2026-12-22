@@ -1,0 +1,35 @@
+{
+  "id": "Animal_Forest_Boar",
+  "category": "Animals",
+  "size_studs": {
+    "w": 2.55,
+    "d": 4.35,
+    "h": 4.2
+  },
+  "voxel_studs": 0.27,
+  "palette": [
+    "#8B5234",
+    "#4B2B21",
+    "#DB8F63",
+    "#F6E4C7",
+    "#1E1D1D",
+    "#63A315"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "Heavy brown body, highest at the shoulders",
+    "Dark brown stepped mane ridge 3 blocks wide from the forehead to the middle of the back",
+    "Square snout that sticks out 3 blocks with a pink-tan flat nose and 2 nostrils",
+    "2 thick cream tusks that curve up in an L beside the snout",
+    "Pointed ears, pink-tan inside; black square eyes with a glint",
+    "2 small green leaves stuck in the mane, 1 at the top and 1 further back",
+    "4 short legs with dark hooves",
+    "Short tail with a dark tuft",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png",
+    "MapReferences/Snipe_11_Biome_Forest_PinkTrees_Mushrooms.png",
+    "AnimalReferences/12_Animal_Index_Farm_Chick_Bull_Silhouettes.png"
+  ]
+}

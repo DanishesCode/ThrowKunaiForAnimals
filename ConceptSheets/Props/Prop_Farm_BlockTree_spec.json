@@ -1,0 +1,29 @@
+{
+  "id": "Prop_Farm_BlockTree",
+  "category": "Props",
+  "size_studs": {
+    "w": 7.4,
+    "d": 5.75,
+    "h": 12.0
+  },
+  "voxel_studs": 0.65,
+  "palette": [
+    "#6EC409",
+    "#4C9D0A",
+    "#9DEA2A",
+    "#A3501A",
+    "#733513",
+    "#E42916"
+  ],
+  "features": [
+    "3 stacked square canopy slabs, 6 x 6, 4.5 x 4.5 and 2.5 x 2.5 blocks wide, dark green at the bottom and lighter on top",
+    "Square brown trunk 1.5 blocks wide with a 2-step cross-shaped root flare",
+    "4 red apple blocks hang from the lowest slab, one near each corner",
+    "1 short side branch on the right with a single light-green leaf block",
+    "No collision detail needed above the trunk"
+  ],
+  "references": [
+    "MapReferences/Snipe_10_Biome_Farm_GreenStuds_Trees_Fences.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

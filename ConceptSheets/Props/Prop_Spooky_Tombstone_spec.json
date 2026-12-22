@@ -1,0 +1,28 @@
+{
+  "id": "Prop_Spooky_Tombstone",
+  "category": "Props",
+  "size_studs": {
+    "w": 4.4,
+    "d": 2.25,
+    "h": 6.0
+  },
+  "voxel_studs": 0.3,
+  "palette": [
+    "#8C8BA6",
+    "#5C5C75",
+    "#B4B2CA",
+    "#6BB131",
+    "#8B57F0"
+  ],
+  "features": [
+    "Rounded grey-lilac slab, 4 blocks thick, on a 2-step base",
+    "Smiling ghost shape in relief on the front, 1 block deep: 2 square eyes and an open smile",
+    "Dark crack lines on the front, chipped top corner",
+    "Green moss on the top left and on the base",
+    "Small purple mushroom at the front right",
+    "No writing and no other signs; the back is plain"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

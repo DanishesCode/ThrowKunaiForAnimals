@@ -1,0 +1,32 @@
+{
+  "id": "Hub_NPC_BountyHunter",
+  "category": "Hub",
+  "size_studs": {
+    "w": 3.3,
+    "d": 2.75,
+    "h": 6.5
+  },
+  "voxel_studs": 0.27,
+  "palette": [
+    "#2D2634",
+    "#483951",
+    "#CC3029",
+    "#E6B362",
+    "#F1D3B4",
+    "#FAF9F9"
+  ],
+  "features": [
+    "Parts: Body, Head, ArmL, ArmR, LegL, LegR",
+    "Wide square straw hat in 5 steps to a single top block, hides the brow",
+    "Dark face strip with 2 white square eyes 2 x 2 blocks",
+    "Red scarf over the lower face; 2 long stepped tails hang down the back to the hips",
+    "Dark navy wrapped tunic with a lighter diagonal collar strip, short skirt",
+    "Red waist sash with 2 hanging ends in front, left of centre",
+    "Forearm wraps in cream, 3 bands, tan hands, purple-dark boots",
+    "Big rolled cream scroll across the upper back, left to right, sticks out past both shoulders, with red end caps and 2 dark straps"
+  ],
+  "references": [
+    "MapReferences/Snipe_02_Hub_NPCs_Yeti_And_BountyHunter.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

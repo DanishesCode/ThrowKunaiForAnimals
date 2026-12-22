@@ -1,0 +1,31 @@
+{
+  "id": "Animal_Spooky_NightmareSteed",
+  "category": "Animals",
+  "size_studs": {
+    "w": 2.3,
+    "d": 6.15,
+    "h": 7.6
+  },
+  "voxel_studs": 0.29,
+  "palette": [
+    "#3C225A",
+    "#33F2DB",
+    "#9C63F6",
+    "#E2CEF8",
+    "#FBC425"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "Slim midnight purple horse, single lilac square dots spread evenly",
+    "Pale lilac muzzle with 2 nostrils, no fangs",
+    "Glowing turquoise square eyes: Neon-ready",
+    "Tall mane in slanted bands of turquoise and violet, from the forehead to the shoulders",
+    "Violet saddle cloth with a plain gold edge",
+    "4 legs, stepped turquoise hooves",
+    "Big tail in the same turquoise and violet bands",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

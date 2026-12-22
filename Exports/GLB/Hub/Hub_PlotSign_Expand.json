@@ -1,0 +1,63 @@
+{
+ "id": "Hub_PlotSign_Expand",
+ "category": "Hub",
+ "class": "prop",
+ "voxel_studs": 0.5,
+ "tris": 296,
+ "size_studs": {
+  "w": 9.0,
+  "d": 3.0,
+  "h": 8.0
+ },
+ "bbox_min": [
+  -4.5,
+  -1.5,
+  0.0
+ ],
+ "bbox_max": [
+  4.5,
+  1.5,
+  8.0
+ ],
+ "parts": [
+  {
+   "name": "Sign",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 284,
+   "dims": [
+    9.0,
+    3.0,
+    8.0
+   ]
+  },
+  {
+   "name": "Panel",
+   "joint": [
+    0.0,
+    -0.75,
+    4.0
+   ],
+   "tris": 12,
+   "dims": [
+    6.0,
+    0.5,
+    4.0
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "origin": "bottom centre",
+  "panel": {
+   "width": 6,
+   "height": 4,
+   "face": "-Y (Roblox -Z)"
+  }
+ },
+ "uv": "stud",
+ "tints": {}
+}

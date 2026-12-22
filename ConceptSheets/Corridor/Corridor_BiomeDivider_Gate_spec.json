@@ -1,0 +1,33 @@
+{
+  "id": "Corridor_BiomeDivider_Gate",
+  "category": "Corridor",
+  "size_studs": {
+    "w": 90.0,
+    "d": 6.5,
+    "h": 34.0
+  },
+  "voxel_studs": 1.5,
+  "palette": [
+    "#5293DE",
+    "#95D1F9",
+    "#424355",
+    "#D9332C",
+    "#F9BA2B",
+    "#2B2735",
+    "#F5E9C2",
+    "#FEFDAC"
+  ],
+  "features": [
+    "Spans the whole corridor: outer width exactly 90 studs, opening about 66 wide and 24 high, nothing blocks the way through",
+    "2 pale ice-blue pillars 9 wide x 6.5 deep with darker inset panels, dark stone feet and a wider blue cap",
+    "Dark charcoal beam with a red beam on top; the red beam steps up 2 blocks at each end like a torii",
+    "Gold-framed blank cream plaque in the middle, 8.5 x 8 studs: the biome name goes here as a SurfaceGui",
+    "1 gold lantern on a dark bracket on the inner side of each pillar",
+    "Front and back look the same"
+  ],
+  "references": [
+    "MapReferences/ThrowAxe_06_Corridor_WallArches_BiomeStrips.png",
+    "MapReferences/Snipe_10_Biome_Farm_GreenStuds_Trees_Fences.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "Dummy_06_SamuraiShogun",
+  "category": "Dummies",
+  "size_studs": {
+    "w": 4.75,
+    "d": 2.9,
+    "h": 9.0
+  },
+  "voxel_studs": 0.27,
+  "palette": [
+    "#B41E21",
+    "#74151D",
+    "#FDB415",
+    "#2E232C",
+    "#FCDEAA"
+  ],
+  "features": [
+    "Parts: Base, Post, Torso, Head",
+    "Dark helmet with a gold front plate and 2 tall gold horns that curve up like a crescent",
+    "Stepped crimson and gold neck guard on the sides and back",
+    "Black face with 2 white square eyes and a gold moustache",
+    "Crimson plate torso with gold edge lines, layered crimson and gold shoulder plates, dark arm stubs",
+    "Target on the chest: square rings, sticks out 1 block, crimson and cream",
+    "Twisted gold rope belt with a knot and 2 short ends in front: build the rope as alternating blocks",
+    "Dark wood post on a 2-step wood base with gold corner blocks",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "CoreLoopAndFeatureReferences/07_Progression_Training_Dummies_Knight.png",
+    "MapReferences/Snipe_02_Hub_NPCs_Yeti_And_BountyHunter.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "Animal_Snow_FrostYeti",
+  "category": "Animals",
+  "size_studs": {
+    "w": 5.5,
+    "d": 3.1,
+    "h": 7.8
+  },
+  "voxel_studs": 0.28,
+  "palette": [
+    "#E4F1FD",
+    "#4583D2",
+    "#19356D",
+    "#74E2FA"
+  ],
+  "features": [
+    "Parts: Body, Head, ArmL, ArmR, LegL, LegR, Tail",
+    "Stands upright, very broad shaggy icy white fur in hanging steps",
+    "Blue square face, friendly smile with 2 small white teeth pointing up",
+    "Black square eyes with a white glint block",
+    "2 cyan horns curve out and up",
+    "3 cyan crystals on each shoulder",
+    "Dark blue chest patch in a stepped rounded triangle",
+    "Long heavy arms with blue fists, short legs with big blue feet, 3 toes",
+    "Round white fur tail 3 x 3 on the lower back",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "MapReferences/Snipe_02_Hub_NPCs_Yeti_And_BountyHunter.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "Animal_Spooky_PumpkinOwl",
+  "category": "Animals",
+  "size_studs": {
+    "w": 3.25,
+    "d": 2.65,
+    "h": 4.8
+  },
+  "voxel_studs": 0.22,
+  "palette": [
+    "#FC7C0E",
+    "#C4510A",
+    "#7C4622",
+    "#F6C61D",
+    "#56A219",
+    "#352931"
+  ],
+  "features": [
+    "Parts: Body, Head, WingL, WingR, LegL, LegR, Tail",
+    "Round orange pumpkin body with darker vertical grooves",
+    "2 huge glowing yellow square eyes with a white glint in brown square discs: Neon-ready",
+    "Small dark beak, 2 brown-orange feather tufts",
+    "Green curly stem and one leaf on top",
+    "2 folded brown wings flat on the sides",
+    "Yellow feet with 2 toes",
+    "3 short brown tail feathers low at the back",
+    "Left and right sides mirror each other apart from the stem"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

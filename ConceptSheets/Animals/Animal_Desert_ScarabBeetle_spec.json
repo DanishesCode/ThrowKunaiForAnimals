@@ -1,0 +1,29 @@
+{
+  "id": "Animal_Desert_ScarabBeetle",
+  "category": "Animals",
+  "size_studs": {
+    "w": 3.55,
+    "d": 4.0,
+    "h": 3.6
+  },
+  "voxel_studs": 0.26,
+  "palette": [
+    "#1CACAA",
+    "#046465",
+    "#F9AD05",
+    "#312A49",
+    "#5DE4DD"
+  ],
+  "features": [
+    "Parts: Body, Head, ShellL, ShellR, LegL, LegR",
+    "Tall rounded shell in 5 steps, 2 shades of turquoise, gold line 1 to 2 blocks wide down the middle",
+    "Gold rim round the shell, gold stepped edge from the front corners upward",
+    "Shell splits at the gold line into ShellL and ShellR",
+    "Small dark indigo head with a gold plate and 3 square points, light turquoise eyes with a white glint, pink smile",
+    "3 short dark legs on each side, 6 in total",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

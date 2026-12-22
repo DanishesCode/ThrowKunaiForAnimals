@@ -1,0 +1,120 @@
+{
+ "id": "Kunai_14_VoidReaper",
+ "category": "Kunais",
+ "class": "kunai",
+ "voxel_studs": 0.115,
+ "tris": 1228,
+ "size_studs": {
+  "w": 1.495,
+  "d": 4.485,
+  "h": 0.575
+ },
+ "bbox_min": [
+  -0.748,
+  0.0,
+  -0.115
+ ],
+ "bbox_max": [
+  0.748,
+  4.485,
+  0.46
+ ],
+ "parts": [
+  {
+   "name": "Blade",
+   "joint": [
+    0.0,
+    1.265,
+    0.1725
+   ],
+   "tris": 324,
+   "dims": [
+    1.495,
+    1.61,
+    0.345
+   ]
+  },
+  {
+   "name": "Orb",
+   "joint": [
+    0.0,
+    1.265,
+    0.1725
+   ],
+   "tris": 128,
+   "dims": [
+    0.805,
+    0.805,
+    0.575
+   ]
+  },
+  {
+   "name": "Collar",
+   "joint": [
+    0.0,
+    1.265,
+    0.1725
+   ],
+   "tris": 156,
+   "dims": [
+    1.265,
+    0.575,
+    0.575
+   ]
+  },
+  {
+   "name": "Handle",
+   "joint": [
+    0.0,
+    1.265,
+    0.1725
+   ],
+   "tris": 288,
+   "dims": [
+    0.575,
+    1.15,
+    0.575
+   ]
+  },
+  {
+   "name": "Ring",
+   "joint": [
+    0.0,
+    1.265,
+    0.1725
+   ],
+   "tris": 124,
+   "dims": [
+    0.805,
+    0.69,
+    0.345
+   ]
+  },
+  {
+   "name": "Glow",
+   "joint": [
+    0.0,
+    1.265,
+    0.1725
+   ],
+   "tris": 208,
+   "dims": [
+    0.805,
+    1.265,
+    0.345
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "neon": [
+   "Glow"
+  ],
+  "grip_centre": "origin",
+  "blade_axis": "+Y in Blender",
+  "front": "+Z in Blender",
+  "length_studs": 4.6000000000000005
+ },
+ "uv": "voxel",
+ "tints": {}
+}

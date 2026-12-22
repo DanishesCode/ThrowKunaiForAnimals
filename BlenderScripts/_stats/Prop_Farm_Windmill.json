@@ -1,0 +1,78 @@
+{
+ "id": "Prop_Farm_Windmill",
+ "category": "Props",
+ "class": "building",
+ "voxel_studs": 0.5,
+ "tris": 660,
+ "budget": 10000,
+ "size_studs": {
+  "w": 14.0,
+  "d": 6.0,
+  "h": 18.5
+ },
+ "bbox_min": [
+  -7.0,
+  -3.0,
+  0.0
+ ],
+ "bbox_max": [
+  7.0,
+  3.0,
+  18.5
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": null,
+ "symmetry_error": null,
+ "parts": [
+  {
+   "name": "Tower",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 520,
+   "dims": [
+    6.0,
+    6.0,
+    15.0
+   ]
+  },
+  {
+   "name": "Sails",
+   "joint": [
+    0.0,
+    -2.75,
+    11.5
+   ],
+   "tris": 140,
+   "dims": [
+    14.0,
+    1.0,
+    14.0
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y",
+  "sails": {
+   "pivot": [
+    0,
+    -2.75,
+    11.5
+   ],
+   "axis": "Y (Blender) = Z of the part in Roblox",
+   "radius": 7.0
+  }
+ },
+ "uv": "stud",
+ "tints": {},
+ "glb": "Exports/GLB/Props/Prop_Farm_Windmill.glb",
+ "render": "Exports/Renders/Props/Prop_Farm_Windmill.png",
+ "compare": "BlenderScripts/_review/Prop_Farm_Windmill_compare.png",
+ "seconds": 2.6
+}

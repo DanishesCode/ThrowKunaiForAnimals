@@ -1,0 +1,25 @@
+{
+  "id": "Prop_Volcano_FernTree",
+  "category": "Props",
+  "size_studs": {
+    "w": 10.0,
+    "d": 10.0,
+    "h": 13.5
+  },
+  "voxel_studs": 0.7,
+  "palette": [
+    "#4AA233",
+    "#236D26",
+    "#9CD62C",
+    "#7A442C",
+    "#442A20"
+  ],
+  "features": [
+    "Straight trunk 4 blocks thick, 2 browns in a checker pattern",
+    "Crown of 8 wide stepped fronds that hang down, dark green in the middle, lime tips",
+    "2 lime fern curls on top, turned away from each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

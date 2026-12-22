@@ -1,0 +1,27 @@
+{
+  "id": "Prop_Ocean_GiantClam",
+  "category": "Props",
+  "size_studs": {
+    "w": 4.05,
+    "d": 2.95,
+    "h": 5.0
+  },
+  "voxel_studs": 0.35,
+  "palette": [
+    "#865CC2",
+    "#66439B",
+    "#E9CBF1",
+    "#EB7EA9",
+    "#EBEAED",
+    "#ECCC95"
+  ],
+  "features": [
+    "2 thick purple shells in steps, wide open to the front, lilac ridges and edges",
+    "Pink inside",
+    "Round white pearl 6 blocks wide in the middle",
+    "Low sand base in 2 steps"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

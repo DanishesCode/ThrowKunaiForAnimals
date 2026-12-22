@@ -1,0 +1,30 @@
+{
+  "id": "Animal_Ocean_HammerheadShark",
+  "category": "Animals",
+  "size_studs": {
+    "w": 3.65,
+    "d": 4.05,
+    "h": 4.6
+  },
+  "voxel_studs": 0.24,
+  "palette": [
+    "#5385C5",
+    "#355C93",
+    "#D5E4F3",
+    "#EB534F",
+    "#2E2B3A"
+  ],
+  "features": [
+    "Parts: Body, Head, FinL, FinR, Tail",
+    "Wide flat hammer head, 3 blocks high, one eye at each end: white with a black pupil and glint",
+    "Small grin with 3 white square teeth and a red tongue",
+    "Red scarf round the neck, knot with 2 ends at the back",
+    "Chubby blue body, white belly in steps, 3 dark gill stripes on each side",
+    "Tall top fin behind the head, 1 fin on each side",
+    "Tail bends up and ends in a 2-part fin, darker blue",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

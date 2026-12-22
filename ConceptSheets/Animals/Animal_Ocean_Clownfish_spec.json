@@ -1,0 +1,30 @@
+{
+  "id": "Animal_Ocean_Clownfish",
+  "category": "Animals",
+  "size_studs": {
+    "w": 2.85,
+    "d": 3.2,
+    "h": 3.6
+  },
+  "voxel_studs": 0.2,
+  "palette": [
+    "#FC7213",
+    "#F8F3F5",
+    "#332933",
+    "#FDB62B"
+  ],
+  "features": [
+    "Parts: Body, Head, FinL, FinR, Tail",
+    "Chubby orange fish, taller than it is long",
+    "3 white bands with thin black edges round the body",
+    "Black eyes with a white glint, small smile",
+    "Top fin in steps, orange-yellow with a black edge, small one at the bottom",
+    "Yellow side fins with a black edge",
+    "Yellow tail fin with a notch and a black edge",
+    "Swims: no legs, body bottom about 1 stud above the ground in game",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

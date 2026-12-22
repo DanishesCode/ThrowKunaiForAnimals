@@ -1,0 +1,31 @@
+{
+  "id": "Die_Rainbow",
+  "category": "Dice",
+  "size_studs": {
+    "w": 4.0,
+    "d": 4.0,
+    "h": 4.0
+  },
+  "voxel_studs": 0.2,
+  "palette": [
+    "#EC4B44",
+    "#FA8D1B",
+    "#FDDB2C",
+    "#4BC655",
+    "#3DACF5",
+    "#955BEB",
+    "#ECECF1"
+  ],
+  "features": [
+    "Parts: Die",
+    "Cube, 4 x 4 x 4 studs, about 20 blocks along each side, corners rounded in 2 steps",
+    "Pips in the sheet: FRONT 2, RIGHT 3, BACK 5, TOP 6. Real dice add up to 7 on opposite faces, so on the model put 5 opposite 2, 4 opposite 3 (left side) and 1 opposite 6 (bottom)",
+    "Each pip is a 4 x 4 block disc with the corners cut, set 1 block deep",
+    "Each face has 6 diagonal bands, red at the top left to purple at the bottom right: red, orange, yellow, green, blue, purple, each about 3 to 4 blocks wide",
+    "White edge frame and white pips"
+  ],
+  "references": [
+    "AnimationAndImpactReferences/10_Flight_Spinning_Weapon_3DDice_Tumble.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

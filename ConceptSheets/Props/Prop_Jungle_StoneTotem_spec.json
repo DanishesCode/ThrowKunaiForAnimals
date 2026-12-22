@@ -1,0 +1,29 @@
+{
+  "id": "Prop_Jungle_StoneTotem",
+  "category": "Props",
+  "size_studs": {
+    "w": 5.35,
+    "d": 2.9,
+    "h": 11.0
+  },
+  "voxel_studs": 0.4,
+  "palette": [
+    "#B3CCBC",
+    "#607D6E",
+    "#3D594B",
+    "#56B51E",
+    "#F6CB16"
+  ],
+  "features": [
+    "3 stacked stone blocks, each with a cartoon face on the front: smiling, toothy and grumpy from top to bottom",
+    "Square glowing yellow eyes in dark sockets: Neon-ready",
+    "2 small stepped stone wings or ears on the sides of the top block",
+    "Darker stone rims between the blocks, 1-step base",
+    "Green moss on top and on each rim, one vine 1 block wide runs down one side of the front"
+  ],
+  "references": [
+    "MapReferences/Snipe_13_Biome_Jungle_TealGrid_Palms.png",
+    "MapReferences/ThrowAxe_06_Corridor_WallArches_BiomeStrips.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

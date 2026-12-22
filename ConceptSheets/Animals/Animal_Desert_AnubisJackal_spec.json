@@ -1,0 +1,31 @@
+{
+  "id": "Animal_Desert_AnubisJackal",
+  "category": "Animals",
+  "size_studs": {
+    "w": 2.1,
+    "d": 4.55,
+    "h": 6.4
+  },
+  "voxel_studs": 0.26,
+  "palette": [
+    "#2B2A3D",
+    "#FCBC22",
+    "#3CA4D5",
+    "#ECEBF1"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "A plain animal: a slim dark navy dog-like jackal on 4 legs",
+    "Very tall ears, a third of the head height again, gold inside",
+    "Long thin muzzle that sticks out 5 blocks, white nose tip",
+    "Glowing gold square eyes with a 2-block gold stripe under each: Neon-ready",
+    "Collar of gold, sky blue and gold bands",
+    "Gold cape plate over the shoulders and along the back, stepped lower edge",
+    "Gold ankle bands and white paws on all 4 legs",
+    "Tail hangs down behind with 3 gold bands and a gold tip",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

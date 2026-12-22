@@ -1,0 +1,31 @@
+{
+  "id": "Kunai_14_VoidReaper",
+  "category": "Kunais",
+  "size_studs": {
+    "w": 1.55,
+    "d": 0.7,
+    "h": 4.6
+  },
+  "voxel_studs": 0.115,
+  "palette": [
+    "#1E1434",
+    "#391A7B",
+    "#9C32F8",
+    "#F88DFD",
+    "#BD9AF1"
+  ],
+  "features": [
+    "Parts: Blade, Orb, Collar, Handle, Ring",
+    "Origin at the grip centre, point up in the sheet",
+    "Near-black crescent-moon blade on the left of the FRONT view, curving over the top to the right, with a glowing violet and pink inner edge 1 to 2 blocks wide: Neon-ready",
+    "1 short straight dark point on the right of the collar for balance",
+    "Round violet orb 7 blocks across at the collar with a pale square spiral on it, held by 3 dark claws. Put the spiral on the back as well",
+    "Handle 5 blocks wide in 2 purples, wrapped in diagonal steps, pale lilac band at both ends",
+    "Near-black crescent ring, open at the bottom by 2 blocks",
+    "Not symmetrical on purpose: the back view is the front mirrored"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png",
+    "AnimationAndImpactReferences/10_Flight_Spinning_Weapon_3DDice_Tumble.png"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+ "id": "Hub_PlotFence_Post",
+ "category": "Hub",
+ "class": "prop",
+ "voxel_studs": 0.25,
+ "tris": 36,
+ "size_studs": {
+  "w": 2.0,
+  "d": 2.0,
+  "h": 4.5
+ },
+ "bbox_min": [
+  -1.0,
+  -1.0,
+  0.0
+ ],
+ "bbox_max": [
+  1.0,
+  1.0,
+  4.5
+ ],
+ "parts": [
+  {
+   "name": "Post",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 36,
+   "dims": [
+    2.0,
+    2.0,
+    4.5
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "origin": "bottom centre of the post",
+  "pitch": 8,
+  "run": "+X in Blender = Roblox -X at yaw 0",
+  "outer_side": "-Y (Roblox -Z at yaw 0)"
+ },
+ "uv": "stud",
+ "tints": {}
+}

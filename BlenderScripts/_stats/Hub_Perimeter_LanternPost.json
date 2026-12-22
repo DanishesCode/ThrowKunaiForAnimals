@@ -1,0 +1,72 @@
+{
+ "id": "Hub_Perimeter_LanternPost",
+ "category": "Hub",
+ "class": "prop",
+ "voxel_studs": 0.5,
+ "tris": 290,
+ "budget": 1500,
+ "size_studs": {
+  "w": 4.5,
+  "d": 3.0,
+  "h": 10.5
+ },
+ "bbox_min": [
+  -1.5,
+  -1.5,
+  0.0
+ ],
+ "bbox_max": [
+  3.0,
+  1.5,
+  10.5
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": null,
+ "symmetry_error": null,
+ "parts": [
+  {
+   "name": "Post",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 246,
+   "dims": [
+    4.5,
+    3.0,
+    10.5
+   ]
+  },
+  {
+   "name": "Lantern",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 44,
+   "dims": [
+    2.0,
+    2.0,
+    2.0
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "origin": "bottom centre",
+  "collision": "none; add a box collider only where players walk",
+  "neon": [
+   "Lantern"
+  ]
+ },
+ "uv": "stud",
+ "tints": {},
+ "glb": "Exports/GLB/Hub/Hub_Perimeter_LanternPost.glb",
+ "render": "Exports/Renders/Hub/Hub_Perimeter_LanternPost.png",
+ "compare": "BlenderScripts/_review/Hub_Perimeter_LanternPost_compare.png",
+ "seconds": 4.1
+}

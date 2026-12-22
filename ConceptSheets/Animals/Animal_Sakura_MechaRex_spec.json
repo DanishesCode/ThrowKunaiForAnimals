@@ -1,0 +1,32 @@
+{
+  "id": "Animal_Sakura_MechaRex",
+  "category": "Animals",
+  "size_studs": {
+    "w": 4.65,
+    "d": 5.75,
+    "h": 8.4
+  },
+  "voxel_studs": 0.3,
+  "palette": [
+    "#CED4E3",
+    "#949BB5",
+    "#CB231E",
+    "#F9C31B",
+    "#64FBFC",
+    "#2F3553"
+  ],
+  "features": [
+    "Parts: Body, Head, ArmL, ArmR, LegL, LegR, Tail",
+    "Robot T-rex that stands upright: white and steel-grey plates, crimson panels, gold edges",
+    "Square white dinosaur head, red helmet with a gold frame, glowing cyan visor, open jaw with square steel teeth",
+    "Cyan light bars on the chest, 2 round cyan thrusters on the back: Neon-ready",
+    "2 small arms with dark hands",
+    "2 big armoured legs, 4 light grey toe blocks",
+    "Tail of 5 crimson segments with cyan and yellow joints, gold tip",
+    "No weapons",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "Animal_Event_OmegaShinobiDragon",
+  "category": "Animals",
+  "size_studs": {
+    "w": 8.4,
+    "d": 10.65,
+    "h": 9.5
+  },
+  "voxel_studs": 0.27,
+  "palette": [
+    "#2D2944",
+    "#BD1C2B",
+    "#ECB425",
+    "#4CF4F7",
+    "#EBEAEB"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail, WingL, WingR",
+    "Boss dragon in dark navy, glowing cyan belly plates and square eyes: Neon-ready",
+    "Red cloth mask over the snout, red headband with a plain gold plate and 2 long ends at the back",
+    "2 golden horns",
+    "Black armour plates with gold edges on the shoulders and back, gold bands on the legs",
+    "2 large wings, dark frame, crimson panels, held to the back",
+    "4 strong legs, white claws",
+    "Armoured tail with gold bands, red cloth bow and a gold tip",
+    "No weapons",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/04_Animal_Feathered_Serpent_Legendary_Reveal.png",
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

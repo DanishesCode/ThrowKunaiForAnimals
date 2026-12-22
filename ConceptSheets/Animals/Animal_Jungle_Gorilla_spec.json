@@ -1,0 +1,33 @@
+{
+  "id": "Animal_Jungle_Gorilla",
+  "category": "Animals",
+  "size_studs": {
+    "w": 4.4,
+    "d": 3.9,
+    "h": 6.0
+  },
+  "voxel_studs": 0.29,
+  "palette": [
+    "#36364B",
+    "#1D1E2D",
+    "#7B809C",
+    "#555A76",
+    "#C52D26",
+    "#FDCD3A"
+  ],
+  "features": [
+    "Parts: Body, Head, ArmL, ArmR, LegL, LegR",
+    "Leans on its knuckles: huge shoulders and arms, short back legs",
+    "Charcoal body with a silver stepped patch across the back and a paler chest plate",
+    "Small head with a tall stepped crest, heavy brow, grey face with a wide flat nose",
+    "Small black eyes with a white glint, small square ears",
+    "Red cloth wraps with gold edges on both wrists",
+    "Big grey fists on the ground, grey feet",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png",
+    "MapReferences/Snipe_13_Biome_Jungle_TealGrid_Palms.png",
+    "AnimalReferences/04_Animal_Feathered_Serpent_Legendary_Reveal.png"
+  ]
+}

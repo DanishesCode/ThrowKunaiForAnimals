@@ -1,0 +1,171 @@
+{
+ "id": "Animal_Farm_Pig",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.31,
+ "tris": 548,
+ "budget": 4000,
+ "size_studs": {
+  "w": 2.79,
+  "d": 4.34,
+  "h": 4.03
+ },
+ "bbox_min": [
+  -1.395,
+  -2.17,
+  0.0
+ ],
+ "bbox_max": [
+  1.395,
+  2.17,
+  4.03
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": "X",
+ "symmetry_error": {
+  "X": 0.0
+ },
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 132,
+   "dims": [
+    2.79,
+    1.86,
+    2.79
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -0.62,
+    1.86
+   ],
+   "tris": 296,
+   "dims": [
+    2.79,
+    1.86,
+    3.41
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFL",
+   "joint": [
+    1.085,
+    -0.93,
+    0.62
+   ],
+   "tris": 12,
+   "dims": [
+    0.62,
+    0.62,
+    0.62
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFR",
+   "joint": [
+    -1.085,
+    -0.93,
+    0.62
+   ],
+   "tris": 12,
+   "dims": [
+    0.62,
+    0.62,
+    0.62
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBL",
+   "joint": [
+    1.085,
+    0.93,
+    0.62
+   ],
+   "tris": 30,
+   "dims": [
+    0.62,
+    0.62,
+    0.93
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBR",
+   "joint": [
+    -1.085,
+    0.93,
+    0.62
+   ],
+   "tris": 30,
+   "dims": [
+    0.62,
+    0.62,
+    0.93
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    1.24,
+    2.635
+   ],
+   "tris": 36,
+   "dims": [
+    0.31,
+    1.24,
+    0.93
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body"
+  },
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegFL": "Body",
+  "LegFR": "Body",
+  "LegBL": "Body",
+  "LegBR": "Body",
+  "Tail": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 276,
+  "CutBack": 172
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0,
+ "glb": "Exports/GLB/Animals/Animal_Farm_Pig.glb",
+ "render": "Exports/Renders/Animals/Animal_Farm_Pig.png",
+ "compare": "BlenderScripts/_review/Animal_Farm_Pig_compare.png",
+ "seconds": 4.3
+}

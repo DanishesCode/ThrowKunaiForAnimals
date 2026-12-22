@@ -1,0 +1,33 @@
+{
+  "id": "Animal_Forest_Raccoon",
+  "category": "Animals",
+  "size_studs": {
+    "w": 2.5,
+    "d": 3.25,
+    "h": 4.0
+  },
+  "voxel_studs": 0.26,
+  "palette": [
+    "#7C7D8F",
+    "#4C4E5C",
+    "#2B2835",
+    "#E2E2EB",
+    "#BC7B49"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "Wide grey head, black mask band across the eyes and round the sides, white brow blocks",
+    "White muzzle with a black nose and a small pink tongue",
+    "Upright ears with white edges, black inside",
+    "Chubby grey body, white chest",
+    "Brown satchel strap across the chest from his left shoulder, a pouch with a white button on each side of the body in the sheet: one pouch on his right is enough",
+    "4 short legs with black paws",
+    "Fat tail 4 blocks wide, upright, with 5 bands of dark and light grey",
+    "Left and right sides mirror each other apart from the strap"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png",
+    "MapReferences/Snipe_11_Biome_Forest_PinkTrees_Mushrooms.png",
+    "AnimalReferences/12_Animal_Index_Farm_Chick_Bull_Silhouettes.png"
+  ]
+}

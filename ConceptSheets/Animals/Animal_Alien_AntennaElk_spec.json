@@ -1,0 +1,32 @@
+{
+  "id": "Animal_Alien_AntennaElk",
+  "category": "Animals",
+  "size_studs": {
+    "w": 3.5,
+    "d": 4.2,
+    "h": 8.6
+  },
+  "voxel_studs": 0.33,
+  "palette": [
+    "#22C6B9",
+    "#09767C",
+    "#CCFDED",
+    "#FD5C9E",
+    "#FED535",
+    "#181B2C"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "Turquoise body with single pale mint squares, pale mint strip down the chest",
+    "Pink antennae in place of antlers: each splits in 2 to 3 stalks with a glowing yellow cube on every tip: Neon-ready",
+    "White muzzle, pink nose, black square eyes with a white glint block",
+    "Dark turquoise ears straight out to the sides",
+    "Pink leaf collar in steps",
+    "4 long legs with a mint band and dark hooves",
+    "Short tail with a glowing yellow cube, held up",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png"
+  ]
+}

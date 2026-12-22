@@ -1,0 +1,57 @@
+{
+ "id": "Hub_PlayerPlot_Base",
+ "category": "Hub",
+ "class": "tile",
+ "voxel_studs": 0.5,
+ "tris": 758,
+ "size_studs": {
+  "w": 48.0,
+  "d": 48.0,
+  "h": 1.0
+ },
+ "bbox_min": [
+  -24.0,
+  -24.0,
+  -1.0
+ ],
+ "bbox_max": [
+  24.0,
+  24.0,
+  0.0
+ ],
+ "parts": [
+  {
+   "name": "Base",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 758,
+   "dims": [
+    48.0,
+    48.0,
+    1.0
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "origin": "top centre",
+  "front": "-Y",
+  "dummy_pad": {
+   "centre_xy": [
+    -18.75,
+    -18.75
+   ],
+   "size": 6
+  },
+  "inner_area": {
+   "half": 21.5,
+   "note": "inside the white line"
+  },
+  "use": "top 0.5 above the hub ground, front toward the avenue"
+ },
+ "uv": "stud",
+ "tints": {}
+}

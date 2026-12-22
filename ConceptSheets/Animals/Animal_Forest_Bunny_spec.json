@@ -1,0 +1,34 @@
+{
+  "id": "Animal_Forest_Bunny",
+  "category": "Animals",
+  "size_studs": {
+    "w": 2.0,
+    "d": 2.15,
+    "h": 4.0
+  },
+  "voxel_studs": 0.22,
+  "palette": [
+    "#CB915B",
+    "#A57345",
+    "#FCE6C5",
+    "#FD9EB2",
+    "#82B53B",
+    "#2E2834"
+  ],
+  "features": [
+    "Parts: Body, Head, LegFL, LegFR, LegBL, LegBR, Tail",
+    "2 tall upright ears, 3 blocks wide, pink inside, the tip of each folds outward and forward by 2 blocks",
+    "Rounded light brown body, cream belly panel on the chest, cream cheek blocks",
+    "Pink nose 2 blocks wide that sticks out, 2 white front teeth under it",
+    "Big black square eyes with a white glint block",
+    "Green clover between the ears: a plus shape, 1 block thick",
+    "4 short legs with cream feet",
+    "White plus-shaped cotton tail that sticks out 2 blocks",
+    "Left and right sides mirror each other"
+  ],
+  "references": [
+    "AnimalReferences/01_Animal_Horse_Voxel_FullReveal.png",
+    "MapReferences/Snipe_11_Biome_Forest_PinkTrees_Mushrooms.png",
+    "AnimalReferences/12_Animal_Index_Farm_Chick_Bull_Silhouettes.png"
+  ]
+}
