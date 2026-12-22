@@ -1,0 +1,55 @@
+{
+ "id": "Prop_Sakura_BlossomTree",
+ "category": "Props",
+ "class": "prop",
+ "voxel_studs": 0.6,
+ "tris": 1118,
+ "budget": 1500,
+ "size_studs": {
+  "w": 13.2,
+  "d": 13.2,
+  "h": 17.4
+ },
+ "bbox_min": [
+  -6.6,
+  -6.6,
+  0.0
+ ],
+ "bbox_max": [
+  6.6,
+  6.6,
+  17.4
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": null,
+ "symmetry_error": null,
+ "parts": [
+  {
+   "name": "Prop_Sakura_BlossomTree",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 1118,
+   "dims": [
+    13.2,
+    13.2,
+    17.4
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y"
+ },
+ "uv": "stud",
+ "tints": {},
+ "glb": "Exports/GLB/Props/Prop_Sakura_BlossomTree.glb",
+ "render": "Exports/Renders/Props/Prop_Sakura_BlossomTree.png",
+ "compare": "BlenderScripts/_review/Prop_Sakura_BlossomTree_compare.png",
+ "seconds": 20.4
+}

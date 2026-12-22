@@ -57,6 +57,18 @@ local SETS: { [string]: Set } = {
 		High = { { "TwistedDeadTree", 1.5 }, { "TwistedDeadTree", 1.3 } },
 		Back = { { "TwistedDeadTree", 2 }, { "TwistedDeadTree", 1.8 } },
 		Hero = { "IronGate", 1.2 } },
+	Sakura = { Index = 11,
+		Low = { { "StoneLantern", 0.9 }, { "BlossomTree", 0.35 } },
+		Mid = { { "BlossomTree", 0.8 }, { "StoneLantern", 1.3 }, { "BlossomTree", 0.65 } },
+		High = { { "BlossomTree", 1.1 }, { "CastleTurret", 0.9 }, { "BlossomTree", 1.25 } },
+		Back = { { "BlossomTree", 1.6 }, { "PagodaTower", 1.4 }, { "BlossomTree", 1.4 } },
+		Hero = { "PagodaTower", 1 } },
+	Alien = { Index = 12,
+		Low = { { "NeonSpiralPlant", 0.6 }, { "FloatingCrystal", 0.6 } },
+		Mid = { { "FloatingCrystal", 1 }, { "NeonSpiralPlant", 1 }, { "PlasmaPillar", 0.8 } },
+		High = { { "PlasmaPillar", 1.2 }, { "FloatingCrystal", 1.5 }, { "NeonSpiralPlant", 1.5 } },
+		Back = { { "PlasmaPillar", 1.7 }, { "FloatingCrystal", 2.1 } },
+		Hero = { "UFOWreck", 1.4 } },
 }
 
 -- x from the lane's middle, ledge height, spacing, first z

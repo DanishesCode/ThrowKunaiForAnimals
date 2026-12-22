@@ -1,0 +1,55 @@
+{
+ "id": "Prop_Sakura_CastleTurret",
+ "category": "Props",
+ "class": "prop",
+ "voxel_studs": 0.75,
+ "tris": 606,
+ "budget": 1500,
+ "size_studs": {
+  "w": 10.5,
+  "d": 7.5,
+  "h": 14.25
+ },
+ "bbox_min": [
+  -5.25,
+  -3.75,
+  0.0
+ ],
+ "bbox_max": [
+  5.25,
+  3.75,
+  14.25
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": null,
+ "symmetry_error": null,
+ "parts": [
+  {
+   "name": "Prop_Sakura_CastleTurret",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 606,
+   "dims": [
+    10.5,
+    7.5,
+    14.25
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y"
+ },
+ "uv": "stud",
+ "tints": {},
+ "glb": "Exports/GLB/Props/Prop_Sakura_CastleTurret.glb",
+ "render": "Exports/Renders/Props/Prop_Sakura_CastleTurret.png",
+ "compare": "BlenderScripts/_review/Prop_Sakura_CastleTurret_compare.png",
+ "seconds": 5.7
+}

@@ -1,0 +1,59 @@
+{
+ "id": "Prop_Alien_PlasmaPillar",
+ "category": "Props",
+ "class": "prop",
+ "voxel_studs": 0.6,
+ "tris": 560,
+ "size_studs": {
+  "w": 5.4,
+  "d": 5.4,
+  "h": 13.2
+ },
+ "bbox_min": [
+  -2.7,
+  -2.4,
+  0.0
+ ],
+ "bbox_max": [
+  2.7,
+  3.0,
+  13.2
+ ],
+ "parts": [
+  {
+   "name": "Frame",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 516,
+   "dims": [
+    5.4,
+    5.4,
+    13.2
+   ]
+  },
+  {
+   "name": "Plasma",
+   "joint": [
+    0.0,
+    0.3,
+    6.0
+   ],
+   "tris": 44,
+   "dims": [
+    3.0,
+    3.0,
+    7.8
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y"
+ },
+ "uv": "stud",
+ "tints": {}
+}

@@ -1,0 +1,45 @@
+{
+ "id": "Prop_Sakura_StoneLantern",
+ "category": "Props",
+ "class": "prop",
+ "voxel_studs": 0.35,
+ "tris": 418,
+ "size_studs": {
+  "w": 3.85,
+  "d": 3.85,
+  "h": 7.0
+ },
+ "bbox_min": [
+  -1.925,
+  -1.75,
+  0.0
+ ],
+ "bbox_max": [
+  1.925,
+  2.1,
+  7.0
+ ],
+ "parts": [
+  {
+   "name": "Prop_Sakura_StoneLantern",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 418,
+   "dims": [
+    3.85,
+    3.85,
+    7.0
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y"
+ },
+ "uv": "stud",
+ "tints": {}
+}

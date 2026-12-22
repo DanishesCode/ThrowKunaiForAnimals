@@ -1,0 +1,55 @@
+{
+ "id": "Prop_Alien_UFOWreck",
+ "category": "Props",
+ "class": "prop",
+ "voxel_studs": 0.65,
+ "tris": 1070,
+ "budget": 1500,
+ "size_studs": {
+  "w": 9.75,
+  "d": 11.7,
+  "h": 6.5
+ },
+ "bbox_min": [
+  -4.875,
+  -6.5,
+  0.0
+ ],
+ "bbox_max": [
+  4.875,
+  5.2,
+  6.5
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": null,
+ "symmetry_error": null,
+ "parts": [
+  {
+   "name": "Prop_Alien_UFOWreck",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 1070,
+   "dims": [
+    9.75,
+    11.7,
+    6.5
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y"
+ },
+ "uv": "stud",
+ "tints": {},
+ "glb": "Exports/GLB/Props/Prop_Alien_UFOWreck.glb",
+ "render": "Exports/Renders/Props/Prop_Alien_UFOWreck.png",
+ "compare": "BlenderScripts/_review/Prop_Alien_UFOWreck_compare.png",
+ "seconds": 12.2
+}

@@ -1,0 +1,87 @@
+{
+ "id": "Prop_Alien_FloatingCrystal",
+ "category": "Props",
+ "class": "prop",
+ "voxel_studs": 0.4,
+ "tris": 856,
+ "size_studs": {
+  "w": 6.8,
+  "d": 4.4,
+  "h": 10.0
+ },
+ "bbox_min": [
+  -3.4,
+  -2.0,
+  0.0
+ ],
+ "bbox_max": [
+  3.4,
+  2.4,
+  10.0
+ ],
+ "parts": [
+  {
+   "name": "Ring",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 436,
+   "dims": [
+    4.4,
+    4.4,
+    1.6
+   ]
+  },
+  {
+   "name": "Crystal",
+   "joint": [
+    0.0,
+    0.2,
+    6.0
+   ],
+   "tris": 268,
+   "dims": [
+    2.8,
+    2.8,
+    7.6
+   ]
+  },
+  {
+   "name": "CrystalL",
+   "joint": [
+    2.8,
+    0.2,
+    5.2
+   ],
+   "tris": 76,
+   "dims": [
+    1.2,
+    1.2,
+    2.0
+   ]
+  },
+  {
+   "name": "CrystalR",
+   "joint": [
+    -2.8,
+    0.2,
+    5.2
+   ],
+   "tris": 76,
+   "dims": [
+    1.2,
+    1.2,
+    2.0
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y"
+ },
+ "uv": "stud",
+ "tints": {}
+}
