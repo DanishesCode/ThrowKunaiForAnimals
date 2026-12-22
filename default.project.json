@@ -1,0 +1,24 @@
+{
+  "name": "ThrowKunaiForAnimals",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$ignoreUnknownInstances": true,
+      "Shared": { "$path": "src/ReplicatedStorage/Shared" },
+      "VFX": { "$path": "src/ReplicatedStorage/VFX" },
+      "Audio": { "$path": "src/ReplicatedStorage/Audio" },
+      "Anim": { "$path": "src/ReplicatedStorage/Anim" }
+    },
+    "ServerScriptService": {
+      "$ignoreUnknownInstances": true,
+      "Server": { "$path": "src/ServerScriptService" }
+    },
+    "StarterPlayer": {
+      "$ignoreUnknownInstances": true,
+      "StarterPlayerScripts": {
+        "$ignoreUnknownInstances": true,
+        "Client": { "$path": "src/StarterPlayer/StarterPlayerScripts" }
+      }
+    }
+  }
+}
