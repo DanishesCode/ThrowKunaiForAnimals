@@ -229,13 +229,22 @@ def stag():
     return r.model()
 
 
+def _dust(fn, hexcol):
+    """meta.body_colour: the one body colour the hatch dust uses (Hatch.BODY)."""
+    def build():
+        m = fn()
+        m.meta["body_colour"] = hexcol
+        return m
+    return build
+
+
 REGISTRY = {
-    "Animal_Forest_Bunny": bunny,
-    "Animal_Forest_Fox": fox,
-    "Animal_Forest_Raccoon": raccoon,
-    "Animal_Forest_Boar": boar,
-    "Animal_Forest_Wolf": wolf,
-    "Animal_Forest_GrizzlyBear": grizzly,
-    "Animal_Forest_Moose": moose,
-    "Animal_Forest_ForestStag": stag,
+    "Animal_Forest_Bunny": _dust(bunny, "#CB915B"),
+    "Animal_Forest_Fox": _dust(fox, "#EC6611"),
+    "Animal_Forest_Raccoon": _dust(raccoon, "#7C7D8F"),
+    "Animal_Forest_Boar": _dust(boar, "#8B5234"),
+    "Animal_Forest_Wolf": _dust(wolf, "#5B6A8A"),
+    "Animal_Forest_GrizzlyBear": _dust(grizzly, "#8B4A25"),
+    "Animal_Forest_Moose": _dust(moose, "#743F25"),
+    "Animal_Forest_ForestStag": _dust(stag, "#BC6B2B"),
 }

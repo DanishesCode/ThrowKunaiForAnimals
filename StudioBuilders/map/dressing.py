@@ -14,14 +14,16 @@ SHADOW = set(BIG + [TREE, PINE, PINK, "Prop_Farm_RedBarnMini", "Prop_Farm_Silo",
 
 
 class _D:
-    def __init__(self):
-        self.items = []; self.n = {}
+    def __init__(self, shadow=False):
+        self.items = []; self.n = {}; self.shadow = shadow
 
     def add(self, id, x, y, z, yaw=0, s=None, n=None):
         short = id.split("_")[-1]
         self.n[short] = self.n.get(short, 0) + 1
         kw = {"decor": True}
-        if id in SHADOW:                                # only trees and buildings cast a shadow
+        # Only trees and buildings cast a shadow, and only in the hub: over the lane (z < -4) every prop has
+        # CastShadow off, or the rim trees throw a jagged shadow band down the middle of the lane floor (lead).
+        if id in SHADOW and self.shadow and z >= -4:
             kw["shadow"] = True
         if s:
             kw["s"] = s
@@ -37,7 +39,7 @@ group("Hub/Sky", PLAIN, _sky)
 
 # ---- hub ledges: level 1 (Y 15) flowers, mushrooms, bushes; level 2 (Y 28) picket fence and round trees;
 # ---- level 3 (Y 41) pines; the flats behind it a second, taller tree line
-h = _D()
+h = _D(shadow=True)
 for k, x in enumerate(range(-138, 139, 12)):                       # back ledge
     h.add((FLOWER, SHROOM, FLOWER, BUSH)[k % 4], x, 15, 126 + (k % 3) - 1, yaw=(k * 90) % 360)
 for k, z in enumerate(range(18, 115, 12)):                         # side ledges

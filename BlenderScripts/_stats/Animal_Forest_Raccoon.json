@@ -139,6 +139,7 @@
    "Head": "Body",
    "Tail": "Body"
   },
+  "body_colour": "#7C7D8F",
   "cut_plane_y": 0.0
  },
  "uv": "voxel",
@@ -165,5 +166,5 @@
  "glb": "Exports/GLB/Animals/Animal_Forest_Raccoon.glb",
  "render": "Exports/Renders/Animals/Animal_Forest_Raccoon.png",
  "compare": "BlenderScripts/_review/Animal_Forest_Raccoon_compare.png",
- "seconds": 9.3
+ "seconds": 4.2
 }

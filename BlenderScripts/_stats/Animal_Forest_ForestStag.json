@@ -141,6 +141,7 @@
    "Head": "Body",
    "Tail": "Body"
   },
+  "body_colour": "#BC6B2B",
   "cut_plane_y": 0.0
  },
  "uv": "voxel",
@@ -167,5 +168,5 @@
  "glb": "Exports/GLB/Animals/Animal_Forest_ForestStag.glb",
  "render": "Exports/Renders/Animals/Animal_Forest_ForestStag.png",
  "compare": "BlenderScripts/_review/Animal_Forest_ForestStag_compare.png",
- "seconds": 10.5
+ "seconds": 6.6
 }

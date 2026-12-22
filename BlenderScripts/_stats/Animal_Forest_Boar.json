@@ -141,6 +141,7 @@
    "Head": "Body",
    "Tail": "Body"
   },
+  "body_colour": "#8B5234",
   "cut_plane_y": 0.0
  },
  "uv": "voxel",
@@ -167,5 +168,5 @@
  "glb": "Exports/GLB/Animals/Animal_Forest_Boar.glb",
  "render": "Exports/Renders/Animals/Animal_Forest_Boar.png",
  "compare": "BlenderScripts/_review/Animal_Forest_Boar_compare.png",
- "seconds": 24.9
+ "seconds": 19.3
 }

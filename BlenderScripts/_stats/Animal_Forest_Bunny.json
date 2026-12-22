@@ -141,6 +141,7 @@
    "Head": "Body",
    "Tail": "Body"
   },
+  "body_colour": "#CB915B",
   "cut_plane_y": 0.0
  },
  "uv": "voxel",
@@ -167,5 +168,5 @@
  "glb": "Exports/GLB/Animals/Animal_Forest_Bunny.glb",
  "render": "Exports/Renders/Animals/Animal_Forest_Bunny.png",
  "compare": "BlenderScripts/_review/Animal_Forest_Bunny_compare.png",
- "seconds": 25.3
+ "seconds": 21.9
 }

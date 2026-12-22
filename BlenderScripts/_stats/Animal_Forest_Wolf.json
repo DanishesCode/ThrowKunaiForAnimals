@@ -141,6 +141,7 @@
    "Head": "Body",
    "Tail": "Body"
   },
+  "body_colour": "#5B6A8A",
   "cut_plane_y": 0.0
  },
  "uv": "voxel",
@@ -167,5 +168,5 @@
  "glb": "Exports/GLB/Animals/Animal_Forest_Wolf.glb",
  "render": "Exports/Renders/Animals/Animal_Forest_Wolf.png",
  "compare": "BlenderScripts/_review/Animal_Forest_Wolf_compare.png",
- "seconds": 13.5
+ "seconds": 5.2
 }

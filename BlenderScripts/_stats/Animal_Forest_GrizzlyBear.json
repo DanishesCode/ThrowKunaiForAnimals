@@ -141,6 +141,7 @@
    "Head": "Body",
    "Tail": "Body"
   },
+  "body_colour": "#8B4A25",
   "cut_plane_y": 0.0
  },
  "uv": "voxel",
@@ -167,5 +168,5 @@
  "glb": "Exports/GLB/Animals/Animal_Forest_GrizzlyBear.glb",
  "render": "Exports/Renders/Animals/Animal_Forest_GrizzlyBear.png",
  "compare": "BlenderScripts/_review/Animal_Forest_GrizzlyBear_compare.png",
- "seconds": 4.8
+ "seconds": 5.0
 }

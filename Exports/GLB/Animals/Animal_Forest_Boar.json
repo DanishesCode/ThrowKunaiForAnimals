@@ -133,6 +133,7 @@
    "Head": "Body",
    "Tail": "Body"
   },
+  "body_colour": "#8B5234",
   "cut_plane_y": 0.0
  },
  "uv": "voxel",
