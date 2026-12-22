@@ -12,19 +12,20 @@ To change a contract, ask the lead. Never change one silently.
 - Never publish the game. Never invent an asset id: unknown ids are `"rbxassetid://0"` with a `-- TODO asset` comment and a row in `Exports/asset_ids.json`.
 
 ## 2. Ownership (one writer per path)
-- **SA-1 Core:** `src/ReplicatedStorage/Shared/**` (except `IconRegistry`), `src/ServerScriptService/Services/{PlayerData,Plot,CorridorSpawn,Throw,DummyTraining,EconomyShop}Service.luau`, `src/ServerScriptService/Main.server.luau`
-- **SA-2 UI:** `StudioBuilders/ui/**`, `src/ReplicatedStorage/Shared/IconRegistry.luau`, `src/StarterPlayer/StarterPlayerScripts/Controllers/{HUD,ShopAndIndex,PlotPlacement}Controller.luau`, everything in `StarterGui`
+Paths starting with a Roblox service are places in the open Studio place. The rest are folders in this repo.
+- **SA-1 Core:** `ReplicatedStorage/Shared/**` (except `IconRegistry`), `ServerScriptService/Services/{PlayerData,Plot,CorridorSpawn,Throw,DummyTraining,EconomyShop}Service`, `ServerScriptService/Main` (Script)
+- **SA-2 UI:** `StudioBuilders/ui/**`, `ReplicatedStorage/Shared/IconRegistry`, `StarterPlayer/StarterPlayerScripts/Controllers/{HUD,ShopAndIndex,PlotPlacement}Controller`, everything in `StarterGui`
 - **SA-3 Sheets and icons (runs Codex):** `ConceptSheets/**`, `Exports/Images/**`
 - **SA-4 Blender:** `BlenderScripts/**`, `Exports/GLB/**`, `Exports/Renders/**`, `StudioBuilders/map/**`, `Workspace.Map`, `ReplicatedStorage.Assets`
-- **SA-5 VFX and SFX (runs Codex):** `src/ReplicatedStorage/VFX/**`, `src/ReplicatedStorage/Audio/**`, `Exports/Audio/**`
-- **SA-6 Throw feel:** `src/ReplicatedStorage/Anim/**`, `src/StarterPlayer/StarterPlayerScripts/Controllers/{AimAndThrow,ThrowCutsceneAndReveal,DummyQTE}Controller.luau`
-- **SA-7 Retention:** `src/ServerScriptService/Services/{GoalChain,WeatherEvent,MutationForge,PlaytimeRewards,AfkDojo,Metrics,Streak,Bounty,Rebirth,OfflineVault}Service.luau`, `src/StarterPlayer/StarterPlayerScripts/Controllers/{GoalGuide,EscapeMenuPopup,AfkDojo,MetricsTab,Retention}Controller.luau`
-- **Lead:** this file, `default.project.json`, `src/StarterPlayer/StarterPlayerScripts/Main.client.luau`, `.agents/`, git commits, playtests, uploads, passes and products.
+- **SA-5 VFX and SFX (runs Codex):** `ReplicatedStorage/VFX/**`, `ReplicatedStorage/Audio/**`, `Exports/Audio/**`
+- **SA-6 Throw feel:** `ReplicatedStorage/Anim/**`, `StarterPlayer/StarterPlayerScripts/Controllers/{AimAndThrow,ThrowCutsceneAndReveal,DummyQTE}Controller`
+- **SA-7 Retention:** `ServerScriptService/Services/{GoalChain,WeatherEvent,MutationForge,PlaytimeRewards,AfkDojo,Metrics,Streak,Bounty,Rebirth,OfflineVault}Service`, `StarterPlayer/StarterPlayerScripts/Controllers/{GoalGuide,EscapeMenuPopup,AfkDojo,MetricsTab,Retention}Controller`
+- **Lead:** this file, `StarterPlayer/StarterPlayerScripts/Main` (LocalScript), `.agents/`, git commits, playtests, uploads, passes and products.
 
 ## 3. Working rules
-- **Studio lock:** before any Studio write, `mkdir .agents/studio.lock` (atomic). If it exists, do file work and try again later. Remove it when done and hold it for as short a time as possible. A lock older than 15 minutes: ask the lead. Only the lead starts or stops Play.
+- **Studio lock:** before a bulk Studio build (UI, map, asset inserts), `mkdir .agents/studio.lock` (atomic). Editing a script you own needs no lock. If it exists, do file work and try again later. Remove it when done and hold it for as short a time as possible. A lock older than 15 minutes: ask the lead. Only the lead starts or stops Play.
 - **Re-read a file right before editing it.** Don't edit another owner's path; message them or the lead.
-- **Scripts are files first.** Write them in `src/`; the lead pushes them to Studio.
+- **Scripts live in Studio. Do not use Rojo.** Create and edit them with the Roblox Studio MCP: `multi_edit` (with `className` for a new script), `script_read`, `script_grep`. Studio is the only copy, so read before you edit and never overwrite a whole script you don't own. After writing a module, check that it compiles and requires cleanly with `execute_luau` on a clone.
 - **Luau:** `--!strict`, tabs, one table per module. Services and controllers expose `Init()` (no yielding, wire up) then `Start()`. `Main` requires them all, runs every `Init`, then every `Start`, each in its own `xpcall`.
 - **Check Roblox APIs** with `get_best_practices` / `http_get` rather than memory, and query the vault with `python "C:/Vaults/fwjelaa/fwjelaa vault/_tools/vault.py" "<question>"`.
 - **Speed:** run independent work at the same time, keep check scripts to about a minute, at most 3 Blender processes at once. Never skip a check to save time.
@@ -53,7 +54,7 @@ To change a contract, ask the lead. Never change one silently.
 - Renders for the user: `Exports/Renders/<Category>/<Id>.png`, 1024 px, 3/4 view.
 
 ## 6. Data
-Configs return arrays in progression order plus a `ById` map. Money and Range are plain numbers; `Shared/Format.luau` prints `1.5K, 3.2M, 4B, 1T, Qa, Qi, Sx, Sp`.
+Configs return arrays in progression order plus a `ById` map. Money and Range are plain numbers; `Shared/Format` prints `1.5K, 3.2M, 4B, 1T, Qa, Qi, Sx, Sp`.
 - `AnimalsConfig`: `{Id, Name, Biome, Rarity, Income, SpawnWeight, Limited?}`
 - `BiomesConfig`: `{Id, Index, Name, Emoji, RangeMin, RangeMax, FloorColors, TrailId, TrailStat, TrailBonus}`
 - `KunaisConfig`: `{Id, Name, Rarity, Dice = {"Normal","Gold",...}, Price?, RangeUnlock?, Robux?, SizeBonus?}`
@@ -65,7 +66,7 @@ Configs return arrays in progression order plus a `ById` map. Money and Range ar
 - `PlayerDataService`: `Get(player)`, `Update(player, fn)`, `Changed` signal, `WaitForLoaded(player)`. All other services go through it.
 - Currency only through `EconomyShopService.Grant(player, currency, amount, reason)` and `Spend(...)`, so analytics and metrics see everything.
 
-## 7. Network (`Shared/Net.luau`)
+## 7. Network (`Shared/Net`)
 Typed wrapper: `Net.Event(name)`, `Net.Function(name)`; server handlers get type checks and a per-player rate limit. The client only ever sends intent.
 - **State to client:** `ProfileInit`, `ProfilePatch {path, value}`, `Notify {kind, text, icon?}`, `GoalUpdate`, `WeatherUpdate`, `ServerAnnounce`, `PlotUpdate`, `CorridorAnimals`
 - **Throw:** `RequestThrow {animalUid, lucky} -> ThrowResult {ok, throwId, animalId, luck, dice = {{type, face}}, sizeSteps, mutation?, income, oneIn, isNew, uid}`, `RevealDone {throwId}`, `SpectateThrow`
