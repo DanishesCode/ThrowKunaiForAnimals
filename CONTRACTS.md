@@ -8,6 +8,7 @@ To change a contract, ask the lead. Never change one silently.
 - **All visible 3D is made in Blender.** No visible Parts, Unions or generated Roblox meshes in the map or on props. Allowed in Studio: invisible collision and trigger parts, attachments, lights, particles, beams, decals and SurfaceGuis.
 - **First throw by about 10 s**, reveal finished by about 25 s for a new player.
 - **Prices:** Bamboo $500, Iron $1,000. **Savanna** unlocks at 1.5K Range. **Index total** is 104.
+- **Robux prices:** normal-looking numbers ending in 5 or 9 (user, 2026-12-23), not the odd Throw Axe ones. Change both `ShopConfig.Robux` and the live product; the 2x CLAIM button shows no price.
 - **Pace:** fast and rewarding for the first 20 minutes (something new every 1-5 minutes), then linear: something new every 5-20 minutes up to the last biome, no walls. Check price changes with `python tools/pacing_sim.py`.
 - **SFX** use `Sound` + `SoundGroup` (pooled). The Esc ding uses the Audio API, as its skill ships it.
 - **Kid-friendly only (user's rule).** Nothing sexual, suggestive, gory, hateful or otherwise inappropriate in any picture, model, sound, name or text. Look at every picture and listen to or read the title of every sound before it is used; anything doubtful is dropped, not reworded. Only the lead uploads, after looking at each file.
