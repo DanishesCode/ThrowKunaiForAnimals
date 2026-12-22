@@ -45,7 +45,7 @@ Paths starting with a Roblox service are places in the open Studio place. The re
 - `DayNightController` (client) owns ClockTime, Ambient, OutdoorAmbient and the Atmosphere: 12-minute cycle from the server clock, 60% day. Nothing else writes those.
 - `Workspace.Map` holds `Hub`, `Corridor.Biome01..12`, `Plots.Plot1..5`, `Anchors`, `Triggers`.
 - Each `PlotN` has attribute `PlotId` and children `Fence`, `SignExpand` (with `Panel`), `SignDummy` (the round upgrade pad), `DummyAnchor` (outside the fence), `AnimalArea` (invisible part), `OwnerAnchor`, `SpawnAnchor`. No base.
-- **Carried kunai:** on the back (`KunaiRig.Carry`), in the hand only while aiming, throwing or training; all copies are shown at 0.75 of the asset (3 studs).
+- **Carried kunai:** on the back (`KunaiRig.Carry`), in the hand only while aiming, throwing or training; copies are shown at half the asset (2 studs), and a thrown one grows back to 4 studs in flight (`KunaiRig.Grow`).
 - **Streaming:** `Map.Corridor` is a Persistent Model so the lane floor and walls always load; `StreamingTargetRadius` is 2048 because the lane is about 1,800 studs long. Keep both when the map is rebuilt.
 - **Training:** stepping into `TrainingRing` starts it: the dummy hops from `DummyAnchor` 4 studs back, the camera goes to the shoulder (client attribute `TrainingView`), and the player throws without clicks. Walking off ends it. Speed is `Economy.ShotsPerSecond(player)`: 4/3 a second, 8/3 while `RushUntil` (server, 5 s after a PERFECT) or `FrenzyUntil` is ahead.
 - World labels: `StarterGui.WorldLabelsGui` + `HubLabelsController`. Signs need a flat part named `Panel` in `Hub.Shops.{KunaiShop,SellStall,WeatherBoard,UpdateBoard}`, Front face toward the player.
