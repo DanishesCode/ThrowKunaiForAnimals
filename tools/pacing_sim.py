@@ -17,11 +17,11 @@ A=[ [(3,C),(4,C),(4,C),(6,U),(7,U),(8,U),(14,Ra),(17,Ra)],
  [(8e9,My),(9.7e9,My),(17e9,Di),(20e9,Di),(35e9,Et),(42e9,Et),(70e9,Co),(84e9,Co)] ]
 sizes=[1,1.5,2.25,3.4,5,7.5,11,17]; sw=[1,.7,.25,.045,.004,.00018,4e-6,4.5e-8]
 muts=[1,1.5,2,2.5,3,5,10,20]; mw=[1,.10,.04,.015,.006,.002,.0005,.00005]
-faces={"N":range(1,7),"G":range(5,11)}
-KP=[("Rusty","N",0),("Bamboo","G",500),("Iron","GN",1000),("Leaf","GG",50e3),("Fang","GGN",1e6),("Viper","GGG",35e6),("Frost","GGGN",1.2e9),("Tidal","GGGG",13e9),("Storm","G"*5,250e9),("Hex","G"*6,2.5e12),("Overdrive","G"*7,45e12),("Magma","G"*8,550e12),("Dragonbone","G"*9,1.2e15)]
+faces={"N":range(1,7),"G":range(5,11),"R":range(11,21),"V":range(21,31),"X":range(31,41)} # X = Glitch
+KP=[("Rusty","N",0),("Bamboo","G",500),("Iron","GN",1000),("Leaf","RN",50e3),("Fang","RG",1e6),("Viper","VR",35e6),("Frost","VRN",1.2e9),("Tidal","VRG",13e9),("Storm","XVV",250e9),("Hex","VVRR",2.5e12),("Overdrive","XXVV",45e12),("Magma","XVVVR",550e12),("Dragonbone","XXXXX",1.2e15)]
 DP=[(3,0),(6,7.5e3),(12,90e3),(30,1.2e6),(60,18e6),(200,550e6),(1400,50e9),(15e3,650e9),(150e3,30e12),(5e6,400e12)]
 EP=[(8,0),(10,500e3),(12,250e6),(14,95e9),(16,25e12),(18,300e12),(20,900e12)]
-def sim(seed,K=KP,D=DP,E=EP,bm=bmin,An=A,maxmin=9000,train=.5,throwgap=14,rate=1.9,rebirth=False,hit=.85):
+def sim(seed,K=KP,D=DP,E=EP,bm=bmin,An=A,maxmin=9000,train=.5,throwgap=19,rate=1.9,rebirth=False,hit=.85):
     rnd=random.Random(seed)
     t=25.;rng=50.;cash=0.;k=d=e=0;rank=0
     inc=[];times={};log=[];b=1;clock=throwgap;first=True;gift=False

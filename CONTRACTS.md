@@ -22,7 +22,7 @@ Paths starting with a Roblox service are places in the open Studio place. The re
 - **SA-4 Blender:** `BlenderScripts/**`, `Exports/GLB/**`, `Exports/Renders/**`, `StudioBuilders/map/**`, `Workspace.Map`, `ReplicatedStorage.Assets`
 - **SA-5 VFX and SFX (runs Codex):** `ReplicatedStorage/VFX/**`, `ReplicatedStorage/Audio/**`, `Exports/Audio/**`
 - **SA-6 Throw feel:** `ReplicatedStorage/Anim/**` (except `AnimalRig`, which is the lead's), `StarterPlayer/StarterPlayerScripts/Controllers/{AimAndThrow,ThrowCutsceneAndReveal,DummyQTE}Controller`
-- **SA-7 Retention:** `ReplicatedStorage/Shared/Config/{RetentionConfig,MetricBenchmarks}`, `ServerScriptService/Services/{GoalChain,WeatherEvent,MutationForge,PlaytimeRewards,AfkDojo,Metrics,Streak,Bounty,Rebirth,OfflineVault}Service`, `StarterPlayer/StarterPlayerScripts/Controllers/{GoalGuide,EscapeMenuPopup,AfkDojo,MetricsTab,Retention}Controller`
+- **SA-7 Retention:** `ReplicatedStorage/Shared/Config/{RetentionConfig,MetricBenchmarks}`, `ServerScriptService/Services/{GoalChain,WeatherEvent,MutationForge,PlaytimeRewards,AfkDojo,Metrics,Admin,Streak,Bounty,Rebirth,OfflineVault}Service`, `StarterPlayer/StarterPlayerScripts/Controllers/{GoalGuide,EscapeMenuPopup,AfkDojo,Admin,Retention}Controller`
 - **Lead:** this file, `StarterPlayer/StarterPlayerScripts/Main` (LocalScript), `.agents/`, git commits, playtests, uploads, passes and products.
 
 ## 3. Working rules
@@ -100,9 +100,9 @@ Typed wrapper: `Net.Event(name)`, `Net.Function(name)`; server handlers get type
 - **State to client:** `ProfileInit`, `ProfilePatch {path, value}`, `Notify {kind, text, icon?}`, `GoalUpdate`, `WeatherUpdate`, `ServerAnnounce`, `PlotUpdate`, `CorridorAnimals`
 - **Throw:** `RequestThrow {animalUid, lucky} -> ThrowResult {ok, throwId, animalId, luck, dice = {{type, face}}, sizeSteps, mutation?, income, oneIn, isNew, uid}`, `RevealDone {throwId}`, `SpectateThrow`
 - **Training:** `DummyHit {}`, `DummyQTE {qteId, clientTime}`, `QTEStart`
-- **Plot:** `PlaceAnimal {uid, slot?}`, `AutoPlace {uid}`, `PickUp {uid}`, `Sell {uid}`, `SellAll`, `EquipBest`, `ExpandPlot`, `UpgradeDummy`
+- **Plot:** `PlaceAnimal {uid, x?, z?}` (studs from the middle of the plot's area; without them a free slot's spot), `HoldPet {uid?}` (event: the animal in the hands, shown to everyone through the player attribute `HeldPet`), `AutoPlace {uid}`, `PickUp {uid}`, `Sell {uid}`, `SellAll`, `EquipBest`, `ExpandPlot`, `UpgradeDummy`
 - **Shop:** `BuyKunai {id}`, `EquipKunai {id}`, `EquipTrail {id}`, `SetRangeCap {value}`, `SetSetting {key, value}`, `RedeemCode {code}`, `PromptProduct {key, giftTo?}`, `GetOdds {key}`
-- **Retention:** `ClaimGoal`, `ClaimPlaytime {tier}`, `ClaimFirstGift`, `ClaimOffline`, `ClaimStreak`, `ClaimBounty {id}`, `ForgeMutate {uid, tier}`, `Rebirth`, `AfkSet {on}`, `GetMetrics {range}`, `AfkRejoin` (function; server checks the player is in AFK mode and idle, and only ever teleports that player to this same place)
+- **Retention:** `ClaimGoal`, `ClaimPlaytime {tier}`, `ClaimFirstGift`, `ClaimOffline`, `ClaimStreak`, `ClaimBounty {id}`, `ForgeMutate {uid, tier}`, `Rebirth`, `AfkSet {on}`, `GetMetrics {range}`, `Admin {action}` (owner only, checked on every call), `AfkRejoin` (function; server checks the player is in AFK mode and idle, and only ever teleports that player to this same place)
 - **Retention to client:** `Retention {kind, data}` (event: SA-7 state views, AFK payouts, Frenzy)
 
 ### Payloads and the shared client profile
@@ -120,11 +120,17 @@ The server decides the throw result before any cutscene plays, saves it at once,
 - Controllers find elements by those names. Runtime `Instance.new("ScreenGui")` is forbidden, and so is building menus in code.
 - **The HUD stays as empty as Throw Axe (user's decision, wins over spec section 5).** Same layout on every device, matching `UIReferences/01` and `04`.
   - Always: Shop and Index on the left; Animals and Auto on the right; a small Lucky Throw with Details at the top right; a gift icon and a settings gear in the top bar row; Range and Cash as small text at the bottom left; the goal as one line of outlined text at the top centre.
-  - Only when needed: the Range bar (replaces the goal line) and 2x Range while training; Frenzy while charging or active; AUTO PLACE while holding an animal; weather text in the last 60 s before an event and during it.
+  - Only when needed: the Range bar (replaces the goal line) and 2x Range while training; Frenzy while charging or active; PLACE HERE and AUTO while holding an animal; weather text in the last 60 s before an event and during it.
+  - Always at the bottom (user, 2026-12-23): the hotbar, hidden only while training. Slot 1 is the kunai, then backpack animals (tap or number key takes one into the hands), and the backpack is always last on key 0.
   - Quests, Daily, Playtime, Rebirth, Invite and AFK Dojo are rows in the menu the gift icon opens. Starter Pack is the first card in the Robux shop.
   - The whole HUD hides while a screen is open and during aiming and reveals. New HUD elements need the lead's OK.
 - **Icons:** use the vault's `80 Reference Library/ui-icons` wherever a similar one exists (user's request), `_Glossy` versions first. Codex draws only what the vault lacks. No emoji in the finished UI. Files to upload go to `Exports/Images/Icons/<Key>.png`.
 - MAX RANGE wall: one invisible, non-colliding part carrying SA-2's `MaxRangeWall` SurfaceGui. It is an effect, so no Blender mesh is needed.
+- **Aiming (user, 2026-12-23):** a crosshair fixed in the middle of the screen, the player looks around. W / S (up / down arrows on touch) move farther and back. A click or tap up to 10% of the screen from an animal still counts.
+- **Training ring:** presses before the green zone are ignored, a press in it is PERFECT. The next dummy is sold on the training screen; the plot pad's button hides meanwhile.
+- **Hub circles:** stepping into the Kunai Shop or Sell circle opens its window. BUY banners and goals take the player there (`Anim.Travel`).
+- **Guide arrows** are billboards of a stemless arrowhead (`GuideArrow` icon).
+- StarterGui is the master for the UI. `_UIBuilder` has not followed the changes of 2026-12-23: never rebuild a screen from it without porting them.
 - Aim mode always has a visible `ExitAimButton` of at least 44 px.
 - Font: Fredoka One. Ink `#141122`. Text at least 12 px, touch targets at least 44 px. Check 1920x1080, 667x375 and 390x844.
 - One shared open/close path: `HUDController.OpenScreen(name)` / `CloseScreen(name)`; one modal at a time, none during the first 5 tutorial steps or a reveal.
@@ -142,4 +148,14 @@ SA-6 owns the timeline and fires named markers. SA-5 supplies the effects:
 - SA-5 owns the only Highlight on the revealed animal (silhouette, rim, tint, unmask). SA-6 owns its scale and position. The egg (or orb) lands 0.40 s after CoreDrop. The stage (coloured wall, dark floor, black of the leap) belongs to `Anim.ThrowStage`; SizeUp has no flash.
 - IrisOut: SA-5 fades the reveal effects; SA-6 plays the wipe with `CircularIrisWipe`. Speedlines and flashes are drawn in the world, so `ImpactFrameOverlay` stays empty.
 - Debris uses the Blender mesh `ReplicatedStorage.Assets.Props.VFX_Chunk` (SA-4). Pooled client-only cubes are the fallback until it is imported.
-- Everything must be skippable: `KunaiVFX.Stop(throwId)` cleans up at any point. Honour the Reduced Motion setting: no full-screen flashes.
+- **Skip (user, 2026-12-23):** never during the throw; from CoreDrop on, and only when the caught animal was already in the Index. A new one shows a locked button.
+- **Music:** hub 1846088038, more intense track while aiming (`KunaiSFX.Mood`), turned down during a throw (`KunaiSFX.Duck`).
+- Effects must stop cleanly: `KunaiVFX.Stop(throwId)` cleans up at any point. Honour the Reduced Motion setting: no full-screen flashes.
+
+## Admin panel (owner only)
+
+- `StarterGui.AdminMetricsGui`, opened from Settings > Admin Panel or with K. Tabs TESTS and METRICS. `AdminController` sends the `Action` attribute of the pressed button; `AdminService` holds the only list of allowed actions.
+- Reset and undo: `PlayerDataService.ResetProgress` / `RestoreProgress` run on `Releasing`, in the last save before the rejoin. The first old save stays in `data.AdminBackup` until it is restored. Receipts, passes, gifts, paid Lucky Throws and settings are never reset.
+- `data.AdminUsed`: that profile no longer writes to the global leaderboards. Currency with reason `admin` is not sent to AnalyticsService.
+- Forced weather: Workspace attributes `ForcedWeather` and `ForcedWeatherUntil`, read by `RetentionConfig.WeatherAt`. Forced throw: `ThrowService.Next[player]`.
+- Onboarding metrics: `GoalChainService.StepDone` is counted as `ob:<step id>` on the day the player first joined.
