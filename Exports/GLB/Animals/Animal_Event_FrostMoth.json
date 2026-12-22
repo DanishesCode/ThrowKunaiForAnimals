@@ -1,0 +1,112 @@
+{
+ "id": "Animal_Event_FrostMoth",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.2,
+ "tris": 1984,
+ "size_studs": {
+  "w": 5.8,
+  "d": 2.4,
+  "h": 5.0
+ },
+ "bbox_min": [
+  -2.9,
+  -1.2,
+  0.0
+ ],
+ "bbox_max": [
+  2.9,
+  1.2,
+  5.0
+ ],
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 518,
+   "dims": [
+    2.2,
+    2.2,
+    2.2
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -0.2,
+    2.2
+   ],
+   "tris": 594,
+   "dims": [
+    2.2,
+    2.0,
+    3.0
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "WingL",
+   "joint": [
+    0.9,
+    0.0,
+    2.0
+   ],
+   "tris": 436,
+   "dims": [
+    2.2,
+    0.8,
+    3.8
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "WingR",
+   "joint": [
+    -0.9,
+    0.0,
+    2.0
+   ],
+   "tris": 436,
+   "dims": [
+    2.2,
+    0.8,
+    3.8
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "rig": "Fly",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body"
+  },
+  "body_colour": "#F2F3F6",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Fly",
+ "parents": {
+  "Head": "Body",
+  "WingL": "Body",
+  "WingR": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 950,
+  "CutBack": 1290
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0
+}

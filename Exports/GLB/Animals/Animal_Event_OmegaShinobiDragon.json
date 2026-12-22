@@ -1,0 +1,192 @@
+{
+ "id": "Animal_Event_OmegaShinobiDragon",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.27,
+ "tris": 2416,
+ "size_studs": {
+  "w": 7.83,
+  "d": 9.99,
+  "h": 9.45
+ },
+ "bbox_min": [
+  -3.915,
+  -4.86,
+  0.0
+ ],
+ "bbox_max": [
+  3.915,
+  5.13,
+  9.45
+ ],
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    -0.81,
+    0.0
+   ],
+   "tris": 312,
+   "dims": [
+    2.97,
+    3.51,
+    2.16
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -2.43,
+    3.51
+   ],
+   "tris": 492,
+   "dims": [
+    1.89,
+    4.59,
+    6.48
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFL",
+   "joint": [
+    0.81,
+    -1.755,
+    1.89
+   ],
+   "tris": 48,
+   "dims": [
+    0.81,
+    0.81,
+    2.16
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFR",
+   "joint": [
+    -0.81,
+    -1.755,
+    1.89
+   ],
+   "tris": 48,
+   "dims": [
+    0.81,
+    0.81,
+    2.16
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBL",
+   "joint": [
+    0.81,
+    0.405,
+    1.89
+   ],
+   "tris": 48,
+   "dims": [
+    0.81,
+    0.81,
+    2.16
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBR",
+   "joint": [
+    -0.81,
+    0.405,
+    1.89
+   ],
+   "tris": 48,
+   "dims": [
+    0.81,
+    0.81,
+    2.16
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    1.08,
+    2.97
+   ],
+   "tris": 316,
+   "dims": [
+    1.89,
+    4.32,
+    1.89
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "WingL",
+   "joint": [
+    1.215,
+    -1.35,
+    3.51
+   ],
+   "tris": 552,
+   "dims": [
+    2.7,
+    2.97,
+    5.94
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "WingR",
+   "joint": [
+    -1.215,
+    -1.35,
+    3.51
+   ],
+   "tris": 552,
+   "dims": [
+    2.7,
+    2.97,
+    5.94
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body"
+  },
+  "body_colour": "#2D2944",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegFL": "Body",
+  "LegFR": "Body",
+  "LegBL": "Body",
+  "LegBR": "Body",
+  "Tail": "Body",
+  "WingL": "Body",
+  "WingR": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 1118,
+  "CutBack": 990
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0
+}

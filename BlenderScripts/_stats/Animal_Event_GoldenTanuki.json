@@ -1,0 +1,171 @@
+{
+ "id": "Animal_Event_GoldenTanuki",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.25,
+ "tris": 1182,
+ "budget": 4000,
+ "size_studs": {
+  "w": 3.75,
+  "d": 3.75,
+  "h": 5.5
+ },
+ "bbox_min": [
+  -1.875,
+  -1.75,
+  0.0
+ ],
+ "bbox_max": [
+  1.875,
+  2.0,
+  5.5
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": null,
+ "symmetry_error": null,
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    -0.25,
+    0.0
+   ],
+   "tris": 424,
+   "dims": [
+    2.75,
+    2.5,
+    2.5
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -0.25,
+    3.0
+   ],
+   "tris": 308,
+   "dims": [
+    2.75,
+    2.5,
+    2.75
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegL",
+   "joint": [
+    0.5,
+    -0.125,
+    0.75
+   ],
+   "tris": 50,
+   "dims": [
+    0.75,
+    1.0,
+    1.0
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegR",
+   "joint": [
+    -0.5,
+    -0.125,
+    0.75
+   ],
+   "tris": 50,
+   "dims": [
+    0.75,
+    1.0,
+    1.0
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    0.875,
+    1.25
+   ],
+   "tris": 310,
+   "dims": [
+    1.75,
+    1.5,
+    2.75
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "ArmL",
+   "joint": [
+    1.375,
+    -0.25,
+    2.125
+   ],
+   "tris": 20,
+   "dims": [
+    0.75,
+    0.75,
+    1.0
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "ArmR",
+   "joint": [
+    -1.375,
+    -0.25,
+    2.125
+   ],
+   "tris": 20,
+   "dims": [
+    0.75,
+    0.75,
+    1.0
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body",
+   "Arm": "Body"
+  },
+  "body_colour": "#FDB20D",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegL": "Body",
+  "LegR": "Body",
+  "Tail": "Body",
+  "ArmL": "Body",
+  "ArmR": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 586,
+  "CutBack": 548
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0,
+ "glb": "Exports/GLB/Animals/Animal_Event_GoldenTanuki.glb",
+ "render": "Exports/Renders/Animals/Animal_Event_GoldenTanuki.png",
+ "compare": "BlenderScripts/_review/Animal_Event_GoldenTanuki_compare.png",
+ "seconds": 12.1
+}

@@ -1,0 +1,206 @@
+{
+ "id": "Animal_Event_CelestialKitsune",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.25,
+ "tris": 1008,
+ "budget": 4000,
+ "size_studs": {
+  "w": 3.25,
+  "d": 5.75,
+  "h": 6.5
+ },
+ "bbox_min": [
+  -1.625,
+  -2.75,
+  0.0
+ ],
+ "bbox_max": [
+  1.625,
+  3.0,
+  6.5
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": "X",
+ "symmetry_error": {
+  "X": 0.0
+ },
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.25,
+    0.0
+   ],
+   "tris": 248,
+   "dims": [
+    2.25,
+    3.25,
+    1.75
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -0.75,
+    3.5
+   ],
+   "tris": 288,
+   "dims": [
+    2.25,
+    2.5,
+    3.25
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFL",
+   "joint": [
+    0.625,
+    -0.5,
+    1.75
+   ],
+   "tris": 48,
+   "dims": [
+    0.5,
+    0.5,
+    2.0
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFR",
+   "joint": [
+    -0.625,
+    -0.5,
+    1.75
+   ],
+   "tris": 48,
+   "dims": [
+    0.5,
+    0.5,
+    2.0
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBL",
+   "joint": [
+    0.625,
+    1.25,
+    1.75
+   ],
+   "tris": 48,
+   "dims": [
+    0.5,
+    0.5,
+    2.0
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBR",
+   "joint": [
+    -0.625,
+    1.25,
+    1.75
+   ],
+   "tris": 48,
+   "dims": [
+    0.5,
+    0.5,
+    2.0
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    1.75,
+    2.875
+   ],
+   "tris": 128,
+   "dims": [
+    0.75,
+    1.5,
+    3.0
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail2",
+   "joint": [
+    0.625,
+    1.75,
+    2.5
+   ],
+   "tris": 76,
+   "dims": [
+    1.25,
+    1.5,
+    2.5
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail3",
+   "joint": [
+    -0.625,
+    1.75,
+    2.5
+   ],
+   "tris": 76,
+   "dims": [
+    1.25,
+    1.5,
+    2.5
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body",
+   "Tail2": "Body",
+   "Tail3": "Body"
+  },
+  "body_colour": "#34367C",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegFL": "Body",
+  "LegFR": "Body",
+  "LegBL": "Body",
+  "LegBR": "Body",
+  "Tail": "Body",
+  "Tail2": "Body",
+  "Tail3": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 440,
+  "CutBack": 410
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0,
+ "glb": "Exports/GLB/Animals/Animal_Event_CelestialKitsune.glb",
+ "render": "Exports/Renders/Animals/Animal_Event_CelestialKitsune.png",
+ "compare": "BlenderScripts/_review/Animal_Event_CelestialKitsune_compare.png",
+ "seconds": 6.6
+}

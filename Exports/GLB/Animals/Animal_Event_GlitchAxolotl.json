@@ -1,0 +1,160 @@
+{
+ "id": "Animal_Event_GlitchAxolotl",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.23,
+ "tris": 864,
+ "size_studs": {
+  "w": 4.37,
+  "d": 5.06,
+  "h": 3.22
+ },
+ "bbox_min": [
+  -2.185,
+  -2.53,
+  0.0
+ ],
+ "bbox_max": [
+  2.185,
+  2.53,
+  3.22
+ ],
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 160,
+   "dims": [
+    2.3,
+    1.84,
+    1.15
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -0.92,
+    1.38
+   ],
+   "tris": 444,
+   "dims": [
+    4.37,
+    2.07,
+    2.3
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFL",
+   "joint": [
+    0.69,
+    -0.345,
+    0.92
+   ],
+   "tris": 38,
+   "dims": [
+    0.69,
+    0.69,
+    1.15
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFR",
+   "joint": [
+    -0.69,
+    -0.345,
+    0.92
+   ],
+   "tris": 38,
+   "dims": [
+    0.69,
+    0.69,
+    1.15
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBL",
+   "joint": [
+    0.69,
+    0.575,
+    0.92
+   ],
+   "tris": 32,
+   "dims": [
+    0.69,
+    0.69,
+    1.15
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBR",
+   "joint": [
+    -0.69,
+    0.575,
+    0.92
+   ],
+   "tris": 32,
+   "dims": [
+    0.69,
+    0.69,
+    1.15
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    1.15,
+    1.38
+   ],
+   "tris": 120,
+   "dims": [
+    0.69,
+    1.61,
+    1.84
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body"
+  },
+  "body_colour": "#FC84C9",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegFL": "Body",
+  "LegFR": "Body",
+  "LegBL": "Body",
+  "LegBR": "Body",
+  "Tail": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 524,
+  "CutBack": 280
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0
+}
