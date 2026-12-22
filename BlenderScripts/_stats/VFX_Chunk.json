@@ -1,0 +1,55 @@
+{
+ "id": "VFX_Chunk",
+ "category": "Props",
+ "class": "chunk",
+ "voxel_studs": 0.25,
+ "tris": 48,
+ "budget": 60,
+ "size_studs": {
+  "w": 1.0,
+  "d": 1.0,
+  "h": 1.0
+ },
+ "bbox_min": [
+  -0.5,
+  -0.5,
+  -0.5
+ ],
+ "bbox_max": [
+  0.5,
+  0.5,
+  0.5
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": null,
+ "symmetry_error": null,
+ "parts": [
+  {
+   "name": "VFX_Chunk",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 48,
+   "dims": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "near-white: tint with MeshPart.Color; origin at the centre",
+ "meta": {
+  "origin": "centre",
+  "tint": "MeshPart.Color"
+ },
+ "uv": "voxel",
+ "tints": {},
+ "glb": "Exports/GLB/Props/VFX_Chunk.glb",
+ "render": "Exports/Renders/Props/VFX_Chunk.png",
+ "compare": "BlenderScripts/_review/VFX_Chunk_compare.png",
+ "seconds": 6.8
+}

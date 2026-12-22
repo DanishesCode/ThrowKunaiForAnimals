@@ -1,0 +1,45 @@
+{
+ "id": "Egg_Frost_Event",
+ "category": "Eggs",
+ "class": "prop",
+ "voxel_studs": 0.29,
+ "tris": 1466,
+ "size_studs": {
+  "w": 3.77,
+  "d": 3.77,
+  "h": 4.93
+ },
+ "bbox_min": [
+  -1.885,
+  -1.74,
+  0.0
+ ],
+ "bbox_max": [
+  1.885,
+  2.03,
+  4.93
+ ],
+ "parts": [
+  {
+   "name": "Egg",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 1466,
+   "dims": [
+    3.77,
+    3.77,
+    4.93
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y"
+ },
+ "uv": "voxel",
+ "tints": {}
+}

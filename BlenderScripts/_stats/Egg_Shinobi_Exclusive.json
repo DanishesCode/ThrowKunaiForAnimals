@@ -1,0 +1,55 @@
+{
+ "id": "Egg_Shinobi_Exclusive",
+ "category": "Eggs",
+ "class": "prop",
+ "voxel_studs": 0.28,
+ "tris": 1250,
+ "budget": 1500,
+ "size_studs": {
+  "w": 3.64,
+  "d": 3.92,
+  "h": 5.04
+ },
+ "bbox_min": [
+  -1.82,
+  -1.96,
+  0.0
+ ],
+ "bbox_max": [
+  1.82,
+  1.96,
+  5.04
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": null,
+ "symmetry_error": null,
+ "parts": [
+  {
+   "name": "Egg",
+   "joint": [
+    0.0,
+    -0.28,
+    0.0
+   ],
+   "tris": 1250,
+   "dims": [
+    3.64,
+    3.92,
+    5.04
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y"
+ },
+ "uv": "voxel",
+ "tints": {},
+ "glb": "Exports/GLB/Eggs/Egg_Shinobi_Exclusive.glb",
+ "render": "Exports/Renders/Eggs/Egg_Shinobi_Exclusive.png",
+ "compare": "BlenderScripts/_review/Egg_Shinobi_Exclusive_compare.png",
+ "seconds": 12.0
+}

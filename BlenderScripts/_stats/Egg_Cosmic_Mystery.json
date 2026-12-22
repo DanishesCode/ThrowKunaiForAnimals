@@ -1,0 +1,56 @@
+{
+ "id": "Egg_Cosmic_Mystery",
+ "category": "Eggs",
+ "class": "prop",
+ "voxel_studs": 0.27,
+ "tris": 1352,
+ "budget": 1500,
+ "size_studs": {
+  "w": 3.51,
+  "d": 3.51,
+  "h": 4.86
+ },
+ "bbox_min": [
+  -1.755,
+  -1.62,
+  0.0
+ ],
+ "bbox_max": [
+  1.755,
+  1.89,
+  4.86
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": null,
+ "symmetry_error": null,
+ "parts": [
+  {
+   "name": "Egg",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 1352,
+   "dims": [
+    3.51,
+    3.51,
+    4.86
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y",
+  "glow": "the 3 x 3 ball on top (the top 0.54 studs) is the Neon-ready bit"
+ },
+ "uv": "voxel",
+ "tints": {},
+ "glb": "Exports/GLB/Eggs/Egg_Cosmic_Mystery.glb",
+ "render": "Exports/Renders/Eggs/Egg_Cosmic_Mystery.png",
+ "compare": "BlenderScripts/_review/Egg_Cosmic_Mystery_compare.png",
+ "seconds": 11.7
+}

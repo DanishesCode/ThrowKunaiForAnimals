@@ -1,0 +1,55 @@
+{
+ "id": "Egg_Basic_Voxel",
+ "category": "Eggs",
+ "class": "prop",
+ "voxel_studs": 0.29,
+ "tris": 1326,
+ "budget": 1500,
+ "size_studs": {
+  "w": 3.77,
+  "d": 3.77,
+  "h": 4.93
+ },
+ "bbox_min": [
+  -1.885,
+  -1.74,
+  0.0
+ ],
+ "bbox_max": [
+  1.885,
+  2.03,
+  4.93
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": null,
+ "symmetry_error": null,
+ "parts": [
+  {
+   "name": "Egg",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 1326,
+   "dims": [
+    3.77,
+    3.77,
+    4.93
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y"
+ },
+ "uv": "voxel",
+ "tints": {},
+ "glb": "Exports/GLB/Eggs/Egg_Basic_Voxel.glb",
+ "render": "Exports/Renders/Eggs/Egg_Basic_Voxel.png",
+ "compare": "BlenderScripts/_review/Egg_Basic_Voxel_compare.png",
+ "seconds": 11.8
+}
