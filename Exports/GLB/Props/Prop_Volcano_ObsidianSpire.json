@@ -1,0 +1,45 @@
+{
+ "id": "Prop_Volcano_ObsidianSpire",
+ "category": "Props",
+ "class": "prop",
+ "voxel_studs": 0.55,
+ "tris": 786,
+ "size_studs": {
+  "w": 6.05,
+  "d": 6.05,
+  "h": 12.1
+ },
+ "bbox_min": [
+  -3.025,
+  -2.75,
+  0.0
+ ],
+ "bbox_max": [
+  3.025,
+  3.3,
+  12.1
+ ],
+ "parts": [
+  {
+   "name": "Prop_Volcano_ObsidianSpire",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 786,
+   "dims": [
+    6.05,
+    6.05,
+    12.1
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y"
+ },
+ "uv": "stud",
+ "tints": {}
+}

@@ -1,0 +1,55 @@
+{
+ "id": "Prop_Swamp_WillowTree",
+ "category": "Props",
+ "class": "prop",
+ "voxel_studs": 0.8,
+ "tris": 618,
+ "budget": 1500,
+ "size_studs": {
+  "w": 12.0,
+  "d": 12.0,
+  "h": 12.8
+ },
+ "bbox_min": [
+  -6.0,
+  -5.6,
+  0.0
+ ],
+ "bbox_max": [
+  6.0,
+  6.4,
+  12.8
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": null,
+ "symmetry_error": null,
+ "parts": [
+  {
+   "name": "Prop_Swamp_WillowTree",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 618,
+   "dims": [
+    12.0,
+    12.0,
+    12.8
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y"
+ },
+ "uv": "stud",
+ "tints": {},
+ "glb": "Exports/GLB/Props/Prop_Swamp_WillowTree.glb",
+ "render": "Exports/Renders/Props/Prop_Swamp_WillowTree.png",
+ "compare": "BlenderScripts/_review/Prop_Swamp_WillowTree_compare.png",
+ "seconds": 8.6
+}

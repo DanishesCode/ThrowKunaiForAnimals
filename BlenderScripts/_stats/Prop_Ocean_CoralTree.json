@@ -1,0 +1,55 @@
+{
+ "id": "Prop_Ocean_CoralTree",
+ "category": "Props",
+ "class": "prop",
+ "voxel_studs": 0.5,
+ "tris": 482,
+ "budget": 1500,
+ "size_studs": {
+  "w": 7.0,
+  "d": 7.0,
+  "h": 10.0
+ },
+ "bbox_min": [
+  -3.5,
+  -3.5,
+  0.0
+ ],
+ "bbox_max": [
+  3.5,
+  3.5,
+  10.0
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": null,
+ "symmetry_error": null,
+ "parts": [
+  {
+   "name": "Prop_Ocean_CoralTree",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 482,
+   "dims": [
+    7.0,
+    7.0,
+    10.0
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y"
+ },
+ "uv": "stud",
+ "tints": {},
+ "glb": "Exports/GLB/Props/Prop_Ocean_CoralTree.glb",
+ "render": "Exports/Renders/Props/Prop_Ocean_CoralTree.png",
+ "compare": "BlenderScripts/_review/Prop_Ocean_CoralTree_compare.png",
+ "seconds": 4.1
+}

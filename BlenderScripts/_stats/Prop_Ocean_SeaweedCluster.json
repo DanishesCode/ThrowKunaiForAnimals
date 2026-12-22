@@ -1,0 +1,69 @@
+{
+ "id": "Prop_Ocean_SeaweedCluster",
+ "category": "Props",
+ "class": "prop",
+ "voxel_studs": 0.3,
+ "tris": 1054,
+ "budget": 1500,
+ "size_studs": {
+  "w": 4.5,
+  "d": 3.9,
+  "h": 8.4
+ },
+ "bbox_min": [
+  -2.25,
+  -1.8,
+  0.0
+ ],
+ "bbox_max": [
+  2.25,
+  2.1,
+  8.4
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": null,
+ "symmetry_error": null,
+ "parts": [
+  {
+   "name": "Weed",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 1030,
+   "dims": [
+    4.5,
+    3.9,
+    8.4
+   ]
+  },
+  {
+   "name": "Bubbles",
+   "joint": [
+    1.35,
+    0.0,
+    7.2
+   ],
+   "tris": 24,
+   "dims": [
+    0.9,
+    0.9,
+    1.5
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y"
+ },
+ "uv": "stud",
+ "tints": {},
+ "glb": "Exports/GLB/Props/Prop_Ocean_SeaweedCluster.glb",
+ "render": "Exports/Renders/Props/Prop_Ocean_SeaweedCluster.png",
+ "compare": "BlenderScripts/_review/Prop_Ocean_SeaweedCluster_compare.png",
+ "seconds": 14.8
+}

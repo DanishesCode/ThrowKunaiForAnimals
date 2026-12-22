@@ -1,0 +1,45 @@
+{
+ "id": "Prop_Spooky_JackOLantern",
+ "category": "Props",
+ "class": "prop",
+ "voxel_studs": 0.25,
+ "tris": 1316,
+ "size_studs": {
+  "w": 5.0,
+  "d": 5.0,
+  "h": 6.5
+ },
+ "bbox_min": [
+  -2.5,
+  -2.5,
+  0.0
+ ],
+ "bbox_max": [
+  2.5,
+  2.5,
+  6.5
+ ],
+ "parts": [
+  {
+   "name": "Prop_Spooky_JackOLantern",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 1316,
+   "dims": [
+    5.0,
+    5.0,
+    6.5
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y"
+ },
+ "uv": "stud",
+ "tints": {}
+}

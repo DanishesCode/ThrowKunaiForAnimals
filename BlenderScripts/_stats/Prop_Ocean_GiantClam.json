@@ -1,0 +1,55 @@
+{
+ "id": "Prop_Ocean_GiantClam",
+ "category": "Props",
+ "class": "prop",
+ "voxel_studs": 0.35,
+ "tris": 540,
+ "budget": 1500,
+ "size_studs": {
+  "w": 4.2,
+  "d": 3.5,
+  "h": 4.9
+ },
+ "bbox_min": [
+  -2.1,
+  -1.75,
+  0.0
+ ],
+ "bbox_max": [
+  2.1,
+  1.75,
+  4.9
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": null,
+ "symmetry_error": null,
+ "parts": [
+  {
+   "name": "Prop_Ocean_GiantClam",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 540,
+   "dims": [
+    4.2,
+    3.5,
+    4.9
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y"
+ },
+ "uv": "stud",
+ "tints": {},
+ "glb": "Exports/GLB/Props/Prop_Ocean_GiantClam.glb",
+ "render": "Exports/Renders/Props/Prop_Ocean_GiantClam.png",
+ "compare": "BlenderScripts/_review/Prop_Ocean_GiantClam_compare.png",
+ "seconds": 14.9
+}

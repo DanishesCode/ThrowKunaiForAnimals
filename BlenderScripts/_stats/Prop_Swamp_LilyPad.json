@@ -1,0 +1,55 @@
+{
+ "id": "Prop_Swamp_LilyPad",
+ "category": "Props",
+ "class": "prop",
+ "voxel_studs": 0.4,
+ "tris": 378,
+ "budget": 1500,
+ "size_studs": {
+  "w": 7.2,
+  "d": 4.8,
+  "h": 2.4
+ },
+ "bbox_min": [
+  -3.6,
+  -2.4,
+  0.0
+ ],
+ "bbox_max": [
+  3.6,
+  2.4,
+  2.4
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": null,
+ "symmetry_error": null,
+ "parts": [
+  {
+   "name": "Prop_Swamp_LilyPad",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 378,
+   "dims": [
+    7.2,
+    4.8,
+    2.4
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y"
+ },
+ "uv": "stud",
+ "tints": {},
+ "glb": "Exports/GLB/Props/Prop_Swamp_LilyPad.glb",
+ "render": "Exports/Renders/Props/Prop_Swamp_LilyPad.png",
+ "compare": "BlenderScripts/_review/Prop_Swamp_LilyPad_compare.png",
+ "seconds": 5.6
+}

@@ -1,0 +1,55 @@
+{
+ "id": "Prop_Ocean_Anchor",
+ "category": "Props",
+ "class": "prop",
+ "voxel_studs": 0.35,
+ "tris": 546,
+ "budget": 1500,
+ "size_studs": {
+  "w": 5.25,
+  "d": 2.1,
+  "h": 9.1
+ },
+ "bbox_min": [
+  -2.625,
+  -1.05,
+  0.0
+ ],
+ "bbox_max": [
+  2.625,
+  1.05,
+  9.1
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": null,
+ "symmetry_error": null,
+ "parts": [
+  {
+   "name": "Prop_Ocean_Anchor",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 546,
+   "dims": [
+    5.25,
+    2.1,
+    9.1
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y"
+ },
+ "uv": "stud",
+ "tints": {},
+ "glb": "Exports/GLB/Props/Prop_Ocean_Anchor.glb",
+ "render": "Exports/Renders/Props/Prop_Ocean_Anchor.png",
+ "compare": "BlenderScripts/_review/Prop_Ocean_Anchor_compare.png",
+ "seconds": 5.6
+}

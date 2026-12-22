@@ -1,0 +1,55 @@
+{
+ "id": "Prop_Spooky_TwistedDeadTree",
+ "category": "Props",
+ "class": "prop",
+ "voxel_studs": 0.5,
+ "tris": 724,
+ "budget": 1500,
+ "size_studs": {
+  "w": 7.5,
+  "d": 6.0,
+  "h": 12.0
+ },
+ "bbox_min": [
+  -3.75,
+  -2.5,
+  0.0
+ ],
+ "bbox_max": [
+  3.75,
+  3.5,
+  12.0
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": null,
+ "symmetry_error": null,
+ "parts": [
+  {
+   "name": "Prop_Spooky_TwistedDeadTree",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 724,
+   "dims": [
+    7.5,
+    6.0,
+    12.0
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y"
+ },
+ "uv": "stud",
+ "tints": {},
+ "glb": "Exports/GLB/Props/Prop_Spooky_TwistedDeadTree.glb",
+ "render": "Exports/Renders/Props/Prop_Spooky_TwistedDeadTree.png",
+ "compare": "BlenderScripts/_review/Prop_Spooky_TwistedDeadTree_compare.png",
+ "seconds": 5.2
+}

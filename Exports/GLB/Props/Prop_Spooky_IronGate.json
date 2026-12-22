@@ -1,0 +1,73 @@
+{
+ "id": "Prop_Spooky_IronGate",
+ "category": "Props",
+ "class": "prop",
+ "voxel_studs": 0.4,
+ "tris": 680,
+ "size_studs": {
+  "w": 10.8,
+  "d": 2.8,
+  "h": 9.2
+ },
+ "bbox_min": [
+  -5.4,
+  -1.2,
+  0.0
+ ],
+ "bbox_max": [
+  5.4,
+  1.6,
+  9.2
+ ],
+ "parts": [
+  {
+   "name": "Pillars",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 352,
+   "dims": [
+    10.8,
+    2.8,
+    9.2
+   ]
+  },
+  {
+   "name": "GateL",
+   "joint": [
+    2.6,
+    0.2,
+    0.4
+   ],
+   "tris": 164,
+   "dims": [
+    2.4,
+    0.4,
+    8.0
+   ]
+  },
+  {
+   "name": "GateR",
+   "joint": [
+    -2.6,
+    0.2,
+    0.4
+   ],
+   "tris": 164,
+   "dims": [
+    2.4,
+    0.4,
+    8.0
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y"
+ },
+ "uv": "stud",
+ "tints": {}
+}

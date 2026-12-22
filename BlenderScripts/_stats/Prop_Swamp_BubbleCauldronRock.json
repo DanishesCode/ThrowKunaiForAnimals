@@ -1,0 +1,69 @@
+{
+ "id": "Prop_Swamp_BubbleCauldronRock",
+ "category": "Props",
+ "class": "prop",
+ "voxel_studs": 0.35,
+ "tris": 976,
+ "budget": 1500,
+ "size_studs": {
+  "w": 5.25,
+  "d": 5.25,
+  "h": 5.95
+ },
+ "bbox_min": [
+  -2.625,
+  -2.45,
+  0.0
+ ],
+ "bbox_max": [
+  2.625,
+  2.8,
+  5.95
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": null,
+ "symmetry_error": null,
+ "parts": [
+  {
+   "name": "Rock",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 916,
+   "dims": [
+    5.25,
+    5.25,
+    3.5
+   ]
+  },
+  {
+   "name": "Bubbles",
+   "joint": [
+    -0.175,
+    0.0,
+    4.2
+   ],
+   "tris": 60,
+   "dims": [
+    2.1,
+    1.05,
+    2.8
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y"
+ },
+ "uv": "stud",
+ "tints": {},
+ "glb": "Exports/GLB/Props/Prop_Swamp_BubbleCauldronRock.glb",
+ "render": "Exports/Renders/Props/Prop_Swamp_BubbleCauldronRock.png",
+ "compare": "BlenderScripts/_review/Prop_Swamp_BubbleCauldronRock_compare.png",
+ "seconds": 14.4
+}

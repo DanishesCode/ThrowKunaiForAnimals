@@ -1,0 +1,45 @@
+{
+ "id": "Prop_Volcano_DinoRibcage",
+ "category": "Props",
+ "class": "prop",
+ "voxel_studs": 0.55,
+ "tris": 1064,
+ "size_studs": {
+  "w": 8.8,
+  "d": 11.0,
+  "h": 9.35
+ },
+ "bbox_min": [
+  -4.4,
+  -0.55,
+  0.0
+ ],
+ "bbox_max": [
+  4.4,
+  10.45,
+  9.35
+ ],
+ "parts": [
+  {
+   "name": "Prop_Volcano_DinoRibcage",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 1064,
+   "dims": [
+    8.8,
+    11.0,
+    9.35
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y"
+ },
+ "uv": "stud",
+ "tints": {}
+}

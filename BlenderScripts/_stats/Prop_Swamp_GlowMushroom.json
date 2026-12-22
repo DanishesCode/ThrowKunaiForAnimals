@@ -1,0 +1,55 @@
+{
+ "id": "Prop_Swamp_GlowMushroom",
+ "category": "Props",
+ "class": "prop",
+ "voxel_studs": 0.35,
+ "tris": 1030,
+ "budget": 1500,
+ "size_studs": {
+  "w": 5.25,
+  "d": 5.25,
+  "h": 7.0
+ },
+ "bbox_min": [
+  -2.625,
+  -2.45,
+  0.0
+ ],
+ "bbox_max": [
+  2.625,
+  2.8,
+  7.0
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": null,
+ "symmetry_error": null,
+ "parts": [
+  {
+   "name": "Prop_Swamp_GlowMushroom",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 1030,
+   "dims": [
+    5.25,
+    5.25,
+    7.0
+   ]
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "origin": "bottom centre",
+  "front": "-Y"
+ },
+ "uv": "stud",
+ "tints": {},
+ "glb": "Exports/GLB/Props/Prop_Swamp_GlowMushroom.glb",
+ "render": "Exports/Renders/Props/Prop_Swamp_GlowMushroom.png",
+ "compare": "BlenderScripts/_review/Prop_Swamp_GlowMushroom_compare.png",
+ "seconds": 12.3
+}
