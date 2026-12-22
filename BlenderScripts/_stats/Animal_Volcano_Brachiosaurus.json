@@ -1,0 +1,170 @@
+{
+ "id": "Animal_Volcano_Brachiosaurus",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.32,
+ "tris": 752,
+ "budget": 4000,
+ "size_studs": {
+  "w": 3.84,
+  "d": 8.64,
+  "h": 10.56
+ },
+ "bbox_min": [
+  -1.76,
+  -4.16,
+  0.0
+ ],
+ "bbox_max": [
+  2.08,
+  4.48,
+  10.56
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": null,
+ "symmetry_error": null,
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    -0.16,
+    0.0
+   ],
+   "tris": 250,
+   "dims": [
+    3.52,
+    3.84,
+    3.2
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -1.92,
+    5.12
+   ],
+   "tris": 298,
+   "dims": [
+    3.2,
+    3.2,
+    6.08
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFL",
+   "joint": [
+    1.28,
+    -1.12,
+    2.88
+   ],
+   "tris": 32,
+   "dims": [
+    0.96,
+    0.96,
+    3.2
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFR",
+   "joint": [
+    -1.28,
+    -1.12,
+    2.88
+   ],
+   "tris": 32,
+   "dims": [
+    0.96,
+    0.96,
+    3.2
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBL",
+   "joint": [
+    1.28,
+    1.12,
+    2.88
+   ],
+   "tris": 32,
+   "dims": [
+    0.96,
+    0.96,
+    3.2
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBR",
+   "joint": [
+    -1.28,
+    1.12,
+    2.88
+   ],
+   "tris": 32,
+   "dims": [
+    0.96,
+    0.96,
+    3.2
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    1.92,
+    4.48
+   ],
+   "tris": 76,
+   "dims": [
+    2.24,
+    2.88,
+    5.44
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body"
+  },
+  "body_colour": "#9B81E2",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegFL": "Body",
+  "LegFR": "Body",
+  "LegBL": "Body",
+  "LegBR": "Body",
+  "Tail": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 454,
+  "CutBack": 260
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0,
+ "glb": "Exports/GLB/Animals/Animal_Volcano_Brachiosaurus.glb",
+ "render": "Exports/Renders/Animals/Animal_Volcano_Brachiosaurus.png",
+ "compare": "BlenderScripts/_review/Animal_Volcano_Brachiosaurus_compare.png",
+ "seconds": 5.8
+}

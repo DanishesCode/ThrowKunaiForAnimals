@@ -1,0 +1,204 @@
+{
+ "id": "Animal_Volcano_MagmaDragon",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.26,
+ "tris": 2296,
+ "budget": 4000,
+ "size_studs": {
+  "w": 6.5,
+  "d": 9.1,
+  "h": 8.84
+ },
+ "bbox_min": [
+  -3.25,
+  -4.42,
+  0.0
+ ],
+ "bbox_max": [
+  3.25,
+  4.68,
+  8.84
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": "X",
+ "symmetry_error": {
+  "X": 0.0
+ },
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    -0.52,
+    0.0
+   ],
+   "tris": 372,
+   "dims": [
+    2.34,
+    3.38,
+    2.08
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -2.08,
+    3.38
+   ],
+   "tris": 620,
+   "dims": [
+    2.86,
+    3.12,
+    5.98
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFL",
+   "joint": [
+    0.78,
+    -1.43,
+    1.82
+   ],
+   "tris": 40,
+   "dims": [
+    0.78,
+    0.78,
+    2.08
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFR",
+   "joint": [
+    -0.78,
+    -1.43,
+    1.82
+   ],
+   "tris": 40,
+   "dims": [
+    0.78,
+    0.78,
+    2.08
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBL",
+   "joint": [
+    0.78,
+    0.65,
+    1.82
+   ],
+   "tris": 40,
+   "dims": [
+    0.78,
+    0.78,
+    2.08
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBR",
+   "joint": [
+    -0.78,
+    0.65,
+    1.82
+   ],
+   "tris": 40,
+   "dims": [
+    0.78,
+    0.78,
+    2.08
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    1.3,
+    2.86
+   ],
+   "tris": 284,
+   "dims": [
+    1.3,
+    3.64,
+    2.34
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "WingL",
+   "joint": [
+    1.17,
+    -1.04,
+    3.38
+   ],
+   "tris": 430,
+   "dims": [
+    2.34,
+    2.34,
+    4.16
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "WingR",
+   "joint": [
+    -1.17,
+    -1.04,
+    3.38
+   ],
+   "tris": 430,
+   "dims": [
+    2.34,
+    2.34,
+    4.16
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body"
+  },
+  "body_colour": "#BB2B1C",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegFL": "Body",
+  "LegFR": "Body",
+  "LegBL": "Body",
+  "LegBR": "Body",
+  "Tail": "Body",
+  "WingL": "Body",
+  "WingR": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 1008,
+  "CutBack": 852
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0,
+ "glb": "Exports/GLB/Animals/Animal_Volcano_MagmaDragon.glb",
+ "render": "Exports/Renders/Animals/Animal_Volcano_MagmaDragon.png",
+ "compare": "BlenderScripts/_review/Animal_Volcano_MagmaDragon_compare.png",
+ "seconds": 11.2
+}

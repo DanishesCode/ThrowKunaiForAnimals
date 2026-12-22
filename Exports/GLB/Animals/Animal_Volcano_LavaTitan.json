@@ -1,0 +1,145 @@
+{
+ "id": "Animal_Volcano_LavaTitan",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.27,
+ "tris": 1192,
+ "size_studs": {
+  "w": 7.29,
+  "d": 3.78,
+  "h": 8.64
+ },
+ "bbox_min": [
+  -3.645,
+  -1.89,
+  0.0
+ ],
+ "bbox_max": [
+  3.645,
+  1.89,
+  8.64
+ ],
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.135,
+    0.0
+   ],
+   "tris": 516,
+   "dims": [
+    4.05,
+    2.97,
+    6.48
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -0.27,
+    4.32
+   ],
+   "tris": 200,
+   "dims": [
+    2.43,
+    2.16,
+    2.43
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegL",
+   "joint": [
+    0.945,
+    0.135,
+    2.16
+   ],
+   "tris": 48,
+   "dims": [
+    1.35,
+    2.16,
+    2.43
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegR",
+   "joint": [
+    -0.945,
+    0.135,
+    2.16
+   ],
+   "tris": 48,
+   "dims": [
+    1.35,
+    2.16,
+    2.43
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "ArmL",
+   "joint": [
+    2.025,
+    0.135,
+    4.86
+   ],
+   "tris": 190,
+   "dims": [
+    1.89,
+    2.97,
+    5.13
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "ArmR",
+   "joint": [
+    -2.025,
+    0.135,
+    4.86
+   ],
+   "tris": 190,
+   "dims": [
+    1.89,
+    2.97,
+    5.13
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body",
+   "Arm": "Body"
+  },
+  "body_colour": "#3A2D3D",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegL": "Body",
+  "LegR": "Body",
+  "ArmL": "Body",
+  "ArmR": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 712,
+  "CutBack": 628
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0
+}

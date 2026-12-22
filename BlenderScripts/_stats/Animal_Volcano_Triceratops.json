@@ -1,0 +1,172 @@
+{
+ "id": "Animal_Volcano_Triceratops",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.27,
+ "tris": 1092,
+ "budget": 4000,
+ "size_studs": {
+  "w": 4.05,
+  "d": 5.67,
+  "h": 5.13
+ },
+ "bbox_min": [
+  -2.025,
+  -2.7,
+  0.0
+ ],
+ "bbox_max": [
+  2.025,
+  2.97,
+  5.13
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": "X",
+ "symmetry_error": {
+  "X": 0.0
+ },
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.27,
+    0.0
+   ],
+   "tris": 236,
+   "dims": [
+    2.43,
+    2.97,
+    1.89
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -0.81,
+    2.16
+   ],
+   "tris": 656,
+   "dims": [
+    4.05,
+    2.97,
+    3.78
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFL",
+   "joint": [
+    0.81,
+    -0.405,
+    1.35
+   ],
+   "tris": 38,
+   "dims": [
+    0.81,
+    0.81,
+    1.62
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFR",
+   "joint": [
+    -0.81,
+    -0.405,
+    1.35
+   ],
+   "tris": 38,
+   "dims": [
+    0.81,
+    0.81,
+    1.62
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBL",
+   "joint": [
+    0.81,
+    1.215,
+    1.35
+   ],
+   "tris": 32,
+   "dims": [
+    0.81,
+    0.81,
+    1.62
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBR",
+   "joint": [
+    -0.81,
+    1.215,
+    1.35
+   ],
+   "tris": 32,
+   "dims": [
+    0.81,
+    0.81,
+    1.62
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    1.89,
+    2.16
+   ],
+   "tris": 60,
+   "dims": [
+    1.35,
+    1.35,
+    1.35
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body"
+  },
+  "body_colour": "#4692B6",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegFL": "Body",
+  "LegFR": "Body",
+  "LegBL": "Body",
+  "LegBR": "Body",
+  "Tail": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 602,
+  "CutBack": 214
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0,
+ "glb": "Exports/GLB/Animals/Animal_Volcano_Triceratops.glb",
+ "render": "Exports/Renders/Animals/Animal_Volcano_Triceratops.png",
+ "compare": "BlenderScripts/_review/Animal_Volcano_Triceratops_compare.png",
+ "seconds": 11.0
+}

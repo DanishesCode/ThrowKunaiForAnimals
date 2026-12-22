@@ -1,0 +1,173 @@
+{
+ "id": "Animal_Volcano_TRex",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.29,
+ "tris": 896,
+ "budget": 4000,
+ "size_studs": {
+  "w": 3.19,
+  "d": 6.38,
+  "h": 7.54
+ },
+ "bbox_min": [
+  -1.595,
+  -3.19,
+  0.0
+ ],
+ "bbox_max": [
+  1.595,
+  3.19,
+  7.54
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": "X",
+ "symmetry_error": {
+  "X": 0.0
+ },
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    -0.145,
+    0.0
+   ],
+   "tris": 252,
+   "dims": [
+    2.61,
+    3.19,
+    4.06
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -0.29,
+    4.93
+   ],
+   "tris": 328,
+   "dims": [
+    2.61,
+    3.77,
+    3.19
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegL",
+   "joint": [
+    1.16,
+    -0.145,
+    2.32
+   ],
+   "tris": 32,
+   "dims": [
+    0.87,
+    2.03,
+    2.61
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegR",
+   "joint": [
+    -1.16,
+    -0.145,
+    2.32
+   ],
+   "tris": 32,
+   "dims": [
+    0.87,
+    2.03,
+    2.61
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    1.16,
+    2.32
+   ],
+   "tris": 164,
+   "dims": [
+    1.45,
+    2.32,
+    1.45
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "ArmL",
+   "joint": [
+    1.015,
+    -0.87,
+    3.77
+   ],
+   "tris": 44,
+   "dims": [
+    0.58,
+    1.16,
+    0.58
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "ArmR",
+   "joint": [
+    -1.015,
+    -0.87,
+    3.77
+   ],
+   "tris": 44,
+   "dims": [
+    0.58,
+    1.16,
+    0.58
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body",
+   "Arm": "Body"
+  },
+  "body_colour": "#5AB32D",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegL": "Body",
+  "LegR": "Body",
+  "Tail": "Body",
+  "ArmL": "Body",
+  "ArmR": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 466,
+  "CutBack": 330
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0,
+ "glb": "Exports/GLB/Animals/Animal_Volcano_TRex.glb",
+ "render": "Exports/Renders/Animals/Animal_Volcano_TRex.png",
+ "compare": "BlenderScripts/_review/Animal_Volcano_TRex_compare.png",
+ "seconds": 5.9
+}
