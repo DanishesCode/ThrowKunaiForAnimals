@@ -1,0 +1,144 @@
+{
+ "id": "Animal_Swamp_ToadKing",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.33,
+ "tris": 868,
+ "size_studs": {
+  "w": 4.29,
+  "d": 3.3,
+  "h": 4.62
+ },
+ "bbox_min": [
+  -2.145,
+  -1.65,
+  0.0
+ ],
+ "bbox_max": [
+  2.145,
+  1.65,
+  4.62
+ ],
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.165,
+    0.0
+   ],
+   "tris": 272,
+   "dims": [
+    3.63,
+    2.64,
+    2.31
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    0.0,
+    1.98
+   ],
+   "tris": 352,
+   "dims": [
+    3.63,
+    2.31,
+    3.3
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFL",
+   "joint": [
+    0.825,
+    -1.155,
+    0.99
+   ],
+   "tris": 24,
+   "dims": [
+    0.66,
+    0.99,
+    0.99
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFR",
+   "joint": [
+    -0.825,
+    -1.155,
+    0.99
+   ],
+   "tris": 24,
+   "dims": [
+    0.66,
+    0.99,
+    0.99
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBL",
+   "joint": [
+    1.98,
+    0.66,
+    0.99
+   ],
+   "tris": 98,
+   "dims": [
+    0.66,
+    2.64,
+    1.32
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBR",
+   "joint": [
+    -1.98,
+    0.66,
+    0.99
+   ],
+   "tris": 98,
+   "dims": [
+    0.66,
+    2.64,
+    1.32
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body"
+  },
+  "body_colour": "#82A426",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegFL": "Body",
+  "LegFR": "Body",
+  "LegBL": "Body",
+  "LegBR": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 326,
+  "CutBack": 314
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0
+}

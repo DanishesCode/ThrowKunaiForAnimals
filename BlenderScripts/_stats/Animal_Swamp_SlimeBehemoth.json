@@ -1,0 +1,123 @@
+{
+ "id": "Animal_Swamp_SlimeBehemoth",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.33,
+ "tris": 1182,
+ "budget": 4000,
+ "size_studs": {
+  "w": 6.27,
+  "d": 5.28,
+  "h": 6.27
+ },
+ "bbox_min": [
+  -3.135,
+  -2.64,
+  0.0
+ ],
+ "bbox_max": [
+  3.135,
+  2.64,
+  6.27
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": null,
+ "symmetry_error": null,
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tris": 1074,
+   "dims": [
+    4.95,
+    5.28,
+    4.62
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    0.0,
+    4.62
+   ],
+   "tris": 60,
+   "dims": [
+    2.31,
+    0.66,
+    2.31
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "ArmL",
+   "joint": [
+    2.475,
+    0.0,
+    1.98
+   ],
+   "tris": 24,
+   "dims": [
+    0.99,
+    0.99,
+    0.99
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "ArmR",
+   "joint": [
+    -2.475,
+    0.0,
+    1.98
+   ],
+   "tris": 24,
+   "dims": [
+    0.99,
+    0.99,
+    0.99
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "rig": "Slide",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body",
+   "Arm": "Body"
+  },
+  "body_colour": "#7BDC1E",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Slide",
+ "parents": {
+  "Head": "Body",
+  "ArmL": "Body",
+  "ArmR": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 734,
+  "CutBack": 634
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0,
+ "glb": "Exports/GLB/Animals/Animal_Swamp_SlimeBehemoth.glb",
+ "render": "Exports/Renders/Animals/Animal_Swamp_SlimeBehemoth.png",
+ "compare": "BlenderScripts/_review/Animal_Swamp_SlimeBehemoth_compare.png",
+ "seconds": 17.9
+}

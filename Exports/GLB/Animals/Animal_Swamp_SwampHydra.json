@@ -1,0 +1,160 @@
+{
+ "id": "Animal_Swamp_SwampHydra",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.29,
+ "tris": 1328,
+ "size_studs": {
+  "w": 5.51,
+  "d": 7.25,
+  "h": 7.54
+ },
+ "bbox_min": [
+  -2.755,
+  -3.48,
+  0.0
+ ],
+ "bbox_max": [
+  2.755,
+  3.77,
+  7.54
+ ],
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.145,
+    0.0
+   ],
+   "tris": 268,
+   "dims": [
+    3.19,
+    3.48,
+    2.03
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -1.45,
+    3.48
+   ],
+   "tris": 808,
+   "dims": [
+    5.51,
+    2.9,
+    4.64
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFL",
+   "joint": [
+    0.87,
+    -0.725,
+    2.03
+   ],
+   "tris": 32,
+   "dims": [
+    0.87,
+    0.87,
+    2.32
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFR",
+   "joint": [
+    -0.87,
+    -0.725,
+    2.03
+   ],
+   "tris": 32,
+   "dims": [
+    0.87,
+    0.87,
+    2.32
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBL",
+   "joint": [
+    0.87,
+    1.305,
+    2.03
+   ],
+   "tris": 32,
+   "dims": [
+    0.87,
+    0.87,
+    2.32
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBR",
+   "joint": [
+    -0.87,
+    1.305,
+    2.03
+   ],
+   "tris": 32,
+   "dims": [
+    0.87,
+    0.87,
+    2.32
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    2.03,
+    2.61
+   ],
+   "tris": 124,
+   "dims": [
+    1.45,
+    2.03,
+    1.45
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body"
+  },
+  "body_colour": "#329460",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegFL": "Body",
+  "LegFR": "Body",
+  "LegBL": "Body",
+  "LegBR": "Body",
+  "Tail": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 834,
+  "CutBack": 264
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0
+}

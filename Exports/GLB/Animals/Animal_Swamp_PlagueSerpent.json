@@ -1,0 +1,113 @@
+{
+ "id": "Animal_Swamp_PlagueSerpent",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.27,
+ "tris": 1300,
+ "size_studs": {
+  "w": 5.13,
+  "d": 5.13,
+  "h": 7.56
+ },
+ "bbox_min": [
+  -2.565,
+  -2.43,
+  0.0
+ ],
+ "bbox_max": [
+  2.565,
+  2.7,
+  7.56
+ ],
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.27,
+    0.0
+   ],
+   "tris": 496,
+   "dims": [
+    4.59,
+    4.32,
+    1.35
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -0.405,
+    5.4
+   ],
+   "tris": 224,
+   "dims": [
+    1.89,
+    2.7,
+    2.43
+   ],
+   "parent": "Neck"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    2.295,
+    0.81
+   ],
+   "tris": 56,
+   "dims": [
+    0.81,
+    0.54,
+    2.7
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Neck",
+   "joint": [
+    0.0,
+    0.675,
+    0.27
+   ],
+   "tris": 524,
+   "dims": [
+    5.13,
+    2.43,
+    6.75
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "meta": {
+  "rig": "Snake",
+  "parents": {
+   "Head": "Neck",
+   "Tail": "Body",
+   "Neck": "Body"
+  },
+  "body_colour": "#547D23",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Snake",
+ "parents": {
+  "Head": "Neck",
+  "Tail": "Body",
+  "Neck": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 464,
+  "CutBack": 750
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0
+}

@@ -1,0 +1,172 @@
+{
+ "id": "Animal_Swamp_VenomBasilisk",
+ "category": "Animals",
+ "class": "animal",
+ "voxel_studs": 0.25,
+ "tris": 964,
+ "budget": 4000,
+ "size_studs": {
+  "w": 2.25,
+  "d": 7.25,
+  "h": 6.0
+ },
+ "bbox_min": [
+  -1.125,
+  -3.5,
+  0.0
+ ],
+ "bbox_max": [
+  1.125,
+  3.75,
+  6.0
+ ],
+ "gate": "PASS",
+ "fails": [],
+ "symmetric": "X",
+ "symmetry_error": {
+  "X": 0.0
+ },
+ "parts": [
+  {
+   "name": "Body",
+   "joint": [
+    0.0,
+    0.625,
+    0.0
+   ],
+   "tris": 256,
+   "dims": [
+    2.25,
+    3.5,
+    3.75
+   ],
+   "parent": null
+  },
+  {
+   "name": "Head",
+   "joint": [
+    0.0,
+    -0.75,
+    3.0
+   ],
+   "tris": 328,
+   "dims": [
+    1.75,
+    3.25,
+    3.5
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFL",
+   "joint": [
+    0.75,
+    -0.375,
+    1.75
+   ],
+   "tris": 72,
+   "dims": [
+    0.75,
+    0.75,
+    2.0
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegFR",
+   "joint": [
+    -0.75,
+    -0.375,
+    1.75
+   ],
+   "tris": 72,
+   "dims": [
+    0.75,
+    0.75,
+    2.0
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBL",
+   "joint": [
+    0.75,
+    1.875,
+    1.75
+   ],
+   "tris": 72,
+   "dims": [
+    0.75,
+    0.75,
+    2.0
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "LegBR",
+   "joint": [
+    -0.75,
+    1.875,
+    1.75
+   ],
+   "tris": 72,
+   "dims": [
+    0.75,
+    0.75,
+    2.0
+   ],
+   "parent": "Body"
+  },
+  {
+   "name": "Tail",
+   "joint": [
+    0.0,
+    2.5,
+    2.375
+   ],
+   "tris": 92,
+   "dims": [
+    0.75,
+    1.5,
+    2.25
+   ],
+   "parent": "Body"
+  }
+ ],
+ "front": "-Y in Blender (must be -Z in Roblox; verify on import)",
+ "notes": "",
+ "meta": {
+  "rig": "Walk",
+  "parents": {
+   "Head": "Body",
+   "Tail": "Body"
+  },
+  "body_colour": "#8A35CC",
+  "cut_plane_y": 0.0
+ },
+ "uv": "voxel",
+ "tints": {},
+ "rig": "Walk",
+ "parents": {
+  "Head": "Body",
+  "LegFL": "Body",
+  "LegFR": "Body",
+  "LegBL": "Body",
+  "LegBR": "Body",
+  "Tail": "Body"
+ },
+ "cut": [
+  "CutFront",
+  "CutBack"
+ ],
+ "cut_tris": {
+  "CutFront": 396,
+  "CutBack": 312
+ },
+ "cut_cap": "#F6E3C4",
+ "cut_plane_y": 0.0,
+ "glb": "Exports/GLB/Animals/Animal_Swamp_VenomBasilisk.glb",
+ "render": "Exports/Renders/Animals/Animal_Swamp_VenomBasilisk.png",
+ "compare": "BlenderScripts/_review/Animal_Swamp_VenomBasilisk_compare.png",
+ "seconds": 5.7
+}
