@@ -99,6 +99,7 @@ Configs return arrays in progression order plus a `ById` map. Money and Range ar
 Typed wrapper: `Net.Event(name)`, `Net.Function(name)`; server handlers get type checks and a per-player rate limit. The client only ever sends intent.
 - **State to client:** `ProfileInit`, `ProfilePatch {path, value}`, `Notify {kind, text, icon?}`, `GoalUpdate`, `WeatherUpdate`, `ServerAnnounce`, `PlotUpdate`, `CorridorAnimals`
 - **Throw:** `RequestThrow {animalUid, lucky} -> ThrowResult {ok, throwId, animalId, luck, dice = {{type, face}}, sizeSteps, mutation?, income, oneIn, isNew, uid}`, `RevealDone {throwId}`, `SpectateThrow`
+- `oneIn` (reveal, leaderboard) is the chance of that catch with the starter kunai and no boosts (`Odds.Starter`), so it says how rare a catch is. The odds windows show the player's own chances.
 - **Training:** `DummyHit {}`, `DummyQTE {qteId, clientTime}`, `QTEStart`
 - **Plot:** `PlaceAnimal {uid, x?, z?}` (studs from the middle of the plot's area; without them a free slot's spot), `HoldPet {uid?}` (event: the animal in the hands, shown to everyone through the player attribute `HeldPet`), `AutoPlace {uid}`, `PickUp {uid}`, `Sell {uid}`, `SellAll`, `EquipBest`, `ExpandPlot`, `UpgradeDummy`
 - **Shop:** `BuyKunai {id}`, `EquipKunai {id}`, `EquipTrail {id}`, `SetRangeCap {value}`, `SetSetting {key, value}`, `RedeemCode {code}`, `PromptProduct {key, giftTo?}`, `GetOdds {key}`

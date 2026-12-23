@@ -7,12 +7,12 @@ local o2, s2, v2, rgb = UDim2.fromOffset, UDim2.fromScale, Vector2.new, Color3.f
 -- Square button: icon, then its label along the bottom edge. No label = icon only.
 local function square(name, label, key, role, order, props)
 	props = props or {}
-	props.Size, props.LayoutOrder = props.Size or o2(88, 88), order
-	props.S, props.T = props.S or { Size = o2(60, 60) }, props.T or { Size = o2(64, 64) }
+	props.Size, props.LayoutOrder = props.Size or o2(112, 112), order
+	props.S, props.T = props.S or { Size = o2(78, 78) }, props.T or { Size = o2(82, 82) }
 	local b = K.button(name, "", role, props, { corner = 13 })
 	icon("Icon", key, { AnchorPoint = K.UP, Position = s2(0.5, if label then 0.04 else 0.1), Size = if label then s2(0.64, 0.64) else s2(0.8, 0.8), Parent = b.Face })
 	if label then
-		text("Label", label, 24, { AnchorPoint = v2(0.5, 1), Position = UDim2.new(0.5, 0, 1, -2), Size = UDim2.new(1, 6, 0.34, 0), Fit = true, ZIndex = 2, Parent = b.Face })
+		text("Label", label, 30, { AnchorPoint = v2(0.5, 1), Position = UDim2.new(0.5, 0, 1, -2), Size = UDim2.new(1, 6, 0.34, 0), Fit = true, ZIndex = 2, Parent = b.Face })
 	end
 	return b
 end
@@ -108,7 +108,7 @@ return function()
 	})
 
 	-- left and right buttons
-	new("Frame", "LeftStack", { Position = UDim2.new(0, 8, 0.5, -70), Size = o2(88, 300), S = { Position = o2(8, 76), Size = o2(60, 210) }, T = { Position = UDim2.new(0, 8, 0.38, 0), Size = o2(64, 220) }, Parent = root }, {
+	new("Frame", "LeftStack", { Position = UDim2.new(0, 8, 0.5, -95), Size = o2(112, 350), S = { Position = o2(8, 76), Size = o2(78, 250) }, T = { Position = UDim2.new(0, 8, 0.38, 0), Size = o2(82, 260) }, Parent = root }, {
 		K.list("Y", 7),
 		square("ShopBtn", "Shop", "Shop", "Dark", 1),
 		square("IndexBtn", "Index", "Index", "Dark", 2),
@@ -118,7 +118,7 @@ return function()
 	x2.Icon.Size = s2(0.54, 0.54)
 	x2.Label.Position, x2.Label.Size = s2(0.5, 0.75), UDim2.new(1, 0, 0.27, 0)
 	pricePill(135, { AnchorPoint = v2(0.5, 1), Position = UDim2.new(0.5, 0, 1, -3), Size = UDim2.new(1, -8, 0.22, 0), BackgroundTransparency = 0.2, Parent = x2 })
-	new("Frame", "RightStack", { AnchorPoint = v2(1, 0), Position = UDim2.new(1, -8, 0.5, -70), Size = o2(88, 200), S = { Position = UDim2.new(1, -8, 0, 76), Size = o2(60, 130) }, T = { Position = UDim2.new(1, -8, 0.38, 0), Size = o2(64, 140) }, Parent = root }, {
+	new("Frame", "RightStack", { AnchorPoint = v2(1, 0), Position = UDim2.new(1, -8, 0.5, -95), Size = o2(112, 220), S = { Position = UDim2.new(1, -8, 0, 76), Size = o2(78, 150) }, T = { Position = UDim2.new(1, -8, 0.38, 0), Size = o2(82, 160) }, Parent = root }, {
 		K.list("Y", 7),
 		square("MyAnimalsBtn", nil, "MyAnimals", "Cyan", 1),
 	})

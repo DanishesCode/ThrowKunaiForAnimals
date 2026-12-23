@@ -84,7 +84,7 @@ local function reveal(root)
 		K.list("X", 10, "Center", "Center"), pop(), rowIcon("Icon", "Biome_Forest", 0.9, 1), word("Label", "Forest", 42, 28, 2), rowIcon("IconRight", "Biome_Forest", 0.9, 3),
 	}).IconRight.Visible = false
 	-- the odds tick up over the silhouette
-	text("OddsTicker", "[1 in 1]", 52, { AnchorPoint = K.UP, Position = UDim2.new(0.5, 0, 0, 62), Size = o2(520, 64), S = { Position = UDim2.new(0.5, 0, 0, 14), Size = o2(360, 46) }, T = { Position = UDim2.new(0.5, 0, 0, 50), Size = o2(400, 54) }, Rotation = -2, Fit = true, Visible = false, ZIndex = 2, Parent = f })
+	text("OddsTicker", "[1 in 1]", 84, { AnchorPoint = K.UP, Position = UDim2.new(0.5, 0, 0, 62), Size = o2(700, 104), S = { Position = UDim2.new(0.5, 0, 0, 14), Size = o2(480, 66) }, T = { Position = UDim2.new(0.5, 0, 0, 50), Size = o2(460, 78) }, Rotation = -2, Fit = true, Visible = false, ZIndex = 2, Parent = f })
 
 	-- sizes and mutation reached so far, small at the bottom
 	new("Frame", "SizeStack", { AnchorPoint = v2(0.5, 1), Position = UDim2.new(0.5, 0, 1, -18), Size = o2(400, 300), S = { Position = UDim2.new(0.5, 0, 1, -8), Size = o2(300, 220) }, T = { Position = UDim2.new(0.5, 0, 1, -90), Size = o2(300, 260) }, Visible = false, Parent = f }, { K.list("Y", 0, "Center", "Bottom") })
@@ -94,11 +94,15 @@ local function reveal(root)
 		text("NameLabel", "FOREST STAG", 70, { AnchorPoint = K.UP, Position = UDim2.new(0.5, 0, 0, 16), Size = o2(900, 78), S = { Position = UDim2.new(0.5, 0, 0, -4), Size = o2(560, 52) }, T = { Position = UDim2.new(0.5, 0, 0, 34), Size = o2(460, 62) }, Rotation = -2, Fit = true }),
 		text("RarityLabel", "EPIC", 34, { AnchorPoint = K.UP, Position = UDim2.new(0.5, 0, 0, 92), Size = o2(500, 38), S = { Position = UDim2.new(0.5, 0, 0, 44), Size = o2(360, 28) }, T = { Position = UDim2.new(0.5, 0, 0, 96), Size = o2(400, 34) }, TextColor3 = K.Icons.Rarity.Epic.Text, Fit = true }),
 		text("MutationLabel", "SILVER", 30, { AnchorPoint = K.UP, Position = UDim2.new(0.5, 0, 0, 128), Size = o2(500, 34), S = { Position = UDim2.new(0.5, 0, 0, 70), Size = o2(360, 26) }, T = { Position = UDim2.new(0.5, 0, 0, 128), Size = o2(400, 30) }, TextColor3 = rgb(222, 232, 246), Fit = true }),
-		text("OddsLabel", "[1 in 2,400]", 44, { AnchorPoint = K.MID, Position = UDim2.new(0.84, 0, 0, 150), Size = o2(340, 54), S = { Position = UDim2.new(0.85, 0, 0, 84), Size = o2(230, 40) }, T = { Position = UDim2.new(0.76, 0, 0, 190), Size = o2(210, 42) }, Rotation = 4, Fit = true }),
-		text("NewBadge", "NEW!", 62, { AnchorPoint = K.MID, Position = UDim2.new(0.16, 0, 0, 150), Size = o2(260, 74), S = { Position = UDim2.new(0.15, 0, 0, 84), Size = o2(180, 56) }, T = { Position = UDim2.new(0.22, 0, 0, 190), Size = o2(180, 56) }, TextColor3 = rgb(255, 232, 80), Rotation = -12, Fit = true }),
+		text("OddsLabel", "[1 in 2,400]", 74, { AnchorPoint = K.MID, Position = UDim2.new(0.84, 0, 0, 55), Size = o2(400, 88), S = { Position = UDim2.new(0.85, 0, 0, 22), Size = o2(280, 60) }, T = { Position = UDim2.new(0.67, 0, 0, 194), Size = o2(290, 62) }, Rotation = 0, Fit = true }),
+		text("NewBadge", "NEW!", 62, { AnchorPoint = K.MID, Position = UDim2.new(0.16, 0, 0, 55), Size = o2(260, 74), S = { Position = UDim2.new(0.15, 0, 0, 22), Size = o2(180, 56) }, T = { Position = UDim2.new(0.22, 0, 0, 190), Size = o2(180, 56) }, TextColor3 = rgb(255, 232, 80), Rotation = -12, Fit = true }),
 		text("IncomeLabel", "+$940/s", 48, { AnchorPoint = v2(0.5, 1), Position = UDim2.new(0.5, 0, 1, -70), Size = o2(520, 56), S = { Position = UDim2.new(0.5, 0, 1, -42), Size = o2(360, 42) }, T = { Position = UDim2.new(0.5, 0, 1, -142), Size = o2(400, 50) }, TextColor3 = K.MONEY, Fit = true }),
 		text("SizeLabel", "BIG", 44, { AnchorPoint = v2(0.5, 1), Position = UDim2.new(0.5, 0, 1, -20), Size = o2(520, 52), S = { Position = UDim2.new(0.5, 0, 1, -6), Size = o2(360, 38) }, T = { Position = UDim2.new(0.5, 0, 1, -94), Size = o2(400, 48) }, Fit = true }),
 	})
+	for _, label in { f.OddsTicker, card.OddsLabel } do
+		local colors = rainbow()
+		colors.Enabled, colors.Parent = false, label -- on from a million
+	end
 	for _, label in card:GetChildren() do
 		pop().Parent = label
 	end
