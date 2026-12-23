@@ -12,7 +12,7 @@ end
 
 -- The menu behind the gift icon: one row per feature.
 local function giftMenu(gui)
-	local _, body = K.window(gui, "GiftMenu", "Rewards", { theme = "Gold", w = 440, h = 510, icon = "Gift", short = v2(740, 304), tall = v2(440, 510) })
+	local _, body = K.window(gui, "GiftMenu", "Rewards", { theme = "Gold", w = 440, h = 370, icon = "Gift", short = v2(740, 234), tall = v2(440, 370) })
 	local list = new("Frame", "List", { Position = o2(12, 12), Size = UDim2.new(1, -24, 1, -24), Parent = body }, {
 		K.grid(UDim2.new(1, 0, 0, 62), 8, { S = { CellSize = UDim2.new(0.5, -4, 0, 62) } }),
 	})
@@ -21,8 +21,7 @@ local function giftMenu(gui)
 		{ "PlaytimeRow", "Playtime Gifts", "Gift", "" },
 		{ "DailyRow", "Daily Streak", "Calendar", "" },
 		{ "QuestsRow", "Quests", "Quests", "" },
-		{ "RebirthRow", "Rebirth", "Rebirth", "" },
-		{ "InviteRow", "Invite", "Friends", "+10% Luck" },
+		{ "RebirthRow", "Rebirth", "Rebirth", "" }, -- hidden while RetentionConfig.RebirthOn is false
 		{ "AfkDojoRow", "AFK Dojo", "AfkDojo", "" },
 	} do
 		local row = K.button(r[1], "", "Dark", { Size = o2(416, 62), LayoutOrder = i, Parent = list }, { corner = 13 })

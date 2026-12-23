@@ -113,7 +113,7 @@ return function()
 	})
 
 	-- left and right buttons
-	new("Frame", "LeftStack", { Position = UDim2.new(0, 8, 0.5, -115), Size = o2(112, 350), S = { Position = o2(8, 76), Size = o2(78, 250) }, T = { Position = UDim2.new(0, 8, 0.38, 0), Size = o2(82, 260) }, Parent = root }, {
+	new("Frame", "LeftStack", { Position = UDim2.new(0, 8, 0.5, -167), Size = o2(112, 350), S = { Position = o2(8, 76), Size = o2(78, 250) }, T = { Position = UDim2.new(0, 8, 0.38, 0), Size = o2(82, 260) }, Parent = root }, {
 		square("ShopBtn", "Shop", "Shop", "Dark", { o2(56, 56), o2(39, 39), o2(41, 41) }),
 		square("IndexBtn", "Index", "Index", "Dark", { o2(56, 175), o2(39, 124), o2(41, 130) }),
 		square("RangeX2Btn", "2x Range", "RangeX2", "Purple", { o2(44, 291), o2(34, 210), o2(34, 219) }, { Size = o2(88, 106), S = { Size = o2(68, 80) }, T = { Size = o2(68, 82) }, Visible = false }),
@@ -122,7 +122,7 @@ return function()
 	x2.Icon.Size = s2(0.54, 0.54)
 	x2.Label.Position, x2.Label.Size = s2(0.5, 0.75), UDim2.new(1, 0, 0.27, 0)
 	pricePill(135, { AnchorPoint = v2(0.5, 1), Position = UDim2.new(0.5, 0, 1, -3), Size = UDim2.new(1, -8, 0.22, 0), BackgroundTransparency = 0.2, Parent = x2 })
-	new("Frame", "RightStack", { AnchorPoint = v2(1, 0), Position = UDim2.new(1, -8, 0.5, -115), Size = o2(112, 220), S = { Position = UDim2.new(1, -8, 0, 76), Size = o2(78, 150) }, T = { Position = UDim2.new(1, -8, 0.38, 0), Size = o2(82, 160) }, Parent = root }, {
+	new("Frame", "RightStack", { AnchorPoint = v2(1, 0), Position = UDim2.new(1, -8, 0.5, -167), Size = o2(112, 220), S = { Position = UDim2.new(1, -8, 0, 76), Size = o2(78, 150) }, T = { Position = UDim2.new(1, -8, 0.38, 0), Size = o2(82, 160) }, Parent = root }, {
 		square("MyAnimalsBtn", nil, "MyAnimals", "Cyan", { o2(56, 56), o2(39, 39), o2(41, 41) }),
 	})
 
@@ -144,7 +144,7 @@ return function()
 
 	-- Counters: plain text. On touch they sit just right of the resting thumbstick; sideways
 	-- above the line of the hotbar, which reaches that far with every slot filled.
-	local low = new("Frame", "BottomLeft", { AnchorPoint = v2(0, 1), Position = UDim2.new(0, 12, 1, -10), Size = o2(420, 116), S = { Position = UDim2.new(0, 138, 1, -66), Size = o2(230, 96) }, T = { Position = UDim2.new(0, 138, 1, -8), Size = o2(230, 96) }, Parent = root }, { K.list("Y", 4, "Left", "Bottom") })
+	local low = new("Frame", "BottomLeft", { AnchorPoint = v2(0, 1), Position = UDim2.new(0, 12, 1, -10), Size = o2(420, 168), S = { Position = UDim2.new(0, 138, 1, -64), Size = o2(230, 156) }, T = { Position = UDim2.new(0, 138, 1, -8), Size = o2(230, 156) }, Parent = root }, { K.list("Y", 4, "Left", "Bottom") })
 	local range = counter("RangeCounter", "Range", "0", K.RED, 1, "TextButton", 56)
 	range.Text = ""
 	icon("Gear", "Settings", { Size = o2(34, 44), LayoutOrder = 4, S = { Size = o2(22, 30) }, T = { Size = o2(22, 31) }, Parent = range })
@@ -156,10 +156,21 @@ return function()
 		low.CashCounter:AddTag("Responsive")
 	end
 
+	-- The boost for friends in the server; a tap opens Roblox's invite window. Above the hotbar's line on phones.
+	new("TextButton", "FriendBoost", { Text = "", Size = o2(400, 48), LayoutOrder = 3, S = { Size = o2(190, 56) }, T = { Size = o2(190, 56) }, Parent = low }, {
+		K.list("X", 6, "Left", "Center"),
+		icon("Icon", "Friends", { Size = o2(46, 46), LayoutOrder = 1, S = { Size = o2(32, 32) }, T = { Size = o2(32, 32) } }),
+		text("Title", "Friend Boost", 30, { Size = o2(0, 46), AutomaticSize = Enum.AutomaticSize.X, LayoutOrder = 2, S = { Text = "Friends", Size = o2(0, 32), TextSize = 18 }, T = { Text = "Friends", Size = o2(0, 32), TextSize = 18 } }),
+		text("Value", "+0%", 32, { Size = o2(0, 46), AutomaticSize = Enum.AutomaticSize.X, TextColor3 = K.MONEY, LayoutOrder = 3, S = { Size = o2(0, 32), TextSize = 20 }, T = { Size = o2(0, 32), TextSize = 20 } }),
+		new("Frame", "Plus", { Size = o2(38, 38), BackgroundColor3 = rgb(76, 200, 60), LayoutOrder = 4, S = { Size = o2(28, 28) }, T = { Size = o2(28, 28) } }, {
+			K.corner(9), K.border(3), text("Label", "+", 34, { Size = s2(1, 1), S = { TextSize = 26 }, T = { TextSize = 26 } }),
+		}),
+	})
+
 	-- Opened by the gear beside Range (UIReferences/26).
 	local widget = new("Frame", "RangeMinMaxWidget", {
-		AnchorPoint = v2(0, 1), Position = UDim2.new(0, 122, 1, -134), Size = o2(350, 196), BackgroundColor3 = K.PANEL, Active = true, Visible = false, ZIndex = 5, Parent = root,
-		S = { AnchorPoint = v2(0.5, 1), Position = UDim2.new(0.5, 0, 1, -96) }, T = { AnchorPoint = v2(0.5, 1), Position = UDim2.new(0.5, 0, 1, -130) },
+		AnchorPoint = v2(0, 1), Position = UDim2.new(0, 122, 1, -186), Size = o2(350, 196), BackgroundColor3 = K.PANEL, Active = true, Visible = false, ZIndex = 5, Parent = root,
+		S = { AnchorPoint = v2(0.5, 1), Position = UDim2.new(0.5, 0, 1, -96) }, T = { AnchorPoint = v2(0.5, 1), Position = UDim2.new(0.5, 0, 1, -156) },
 	}, {
 		K.corner(16), K.border(4), K.shine(0.06),
 		icon("Icon", "Range", { Position = o2(12, 13), Size = o2(40, 40) }),
