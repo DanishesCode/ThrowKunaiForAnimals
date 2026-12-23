@@ -83,6 +83,13 @@ local function reveal(root)
 	new("Frame", "BiomeFlythroughToast", { AnchorPoint = K.UP, Position = UDim2.new(0.5, 0, 0, 4), Size = o2(440, 50), S = { Position = UDim2.new(0.5, 0, 0, -44), Size = o2(260, 40) }, T = { Position = UDim2.new(0.5, 0, 0, 8), Size = o2(340, 42) }, Visible = false, Parent = f }, {
 		K.list("X", 10, "Center", "Center"), pop(), rowIcon("Icon", "Biome_Forest", 0.9, 1), word("Label", "Forest", 42, 28, 2), rowIcon("IconRight", "Biome_Forest", 0.9, 3),
 	}).IconRight.Visible = false
+	-- a Lucky Throw, in the same place until the biome's name comes
+	local pill = new("Frame", "LuckyPill", { AnchorPoint = K.UP, Position = UDim2.new(0.5, 0, 0, 4), Size = o2(320, 46), S = { Position = UDim2.new(0.5, 0, 0, -44), Size = o2(230, 36) }, T = { Position = UDim2.new(0.5, 0, 0, 8), Size = o2(250, 40) }, BackgroundTransparency = 0, BackgroundColor3 = K.WHITE, Visible = false, Parent = f }, {
+		K.list("X", 10, "Center", "Center"), pop(), K.round(), K.grad(rgb(96, 30, 170), rgb(52, 12, 104)),
+		rowIcon("Icon", "LuckyThrow", 0.72, 1), word("Label", "LUCKY THROW", 26, 18, 2), rowIcon("IconRight", "LuckyThrow", 0.72, 3),
+		new("UIStroke", "Border", { Thickness = 4, Color = K.WHITE, ApplyStrokeMode = Enum.ApplyStrokeMode.Border }, { rainbow() }),
+	})
+	rainbow().Parent = pill.Label
 	-- the odds tick up over the silhouette
 	text("OddsTicker", "[1 in 1]", 84, { AnchorPoint = K.UP, Position = UDim2.new(0.5, 0, 0, 62), Size = o2(700, 104), S = { Position = UDim2.new(0.5, 0, 0, 14), Size = o2(480, 66) }, T = { Position = UDim2.new(0.5, 0, 0, 50), Size = o2(460, 78) }, Rotation = -2, Fit = true, Visible = false, ZIndex = 2, Parent = f })
 
