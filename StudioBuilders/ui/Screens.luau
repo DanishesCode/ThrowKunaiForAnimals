@@ -61,8 +61,10 @@ local function pack(parent, key, order, colors, iconKey, line, price, o)
 end
 
 -- Lying card: picture left, name and one sentence, price bottom right.
-local function wide(parent, key, order, colors, iconKey, title, line, price, odds)
-	local card = K.card(key, colors, { LayoutOrder = order, Size = s2(1, 1), Attr = { ProductKey = key }, Parent = parent }, { area = 60000 })
+local function wide(parent, key, order, colors, iconKey, title, line, price, odds, at)
+	at = at or { Size = s2(1, 1) }
+	at.LayoutOrder, at.Attr, at.Parent = order, { ProductKey = key }, parent
+	local card = K.card(key, colors, at, { area = 60000 })
 	new("Frame", "Art", { Position = o2(4, 6), Size = UDim2.new(0, 118, 1, -12), Parent = card }, {
 		K.burst(190, 0.66, 10), icon("Icon", iconKey, { AnchorPoint = K.MID, Position = s2(0.5, 0.5), Size = s2(0.88, 0.88), ZIndex = 2 }),
 	})
@@ -125,11 +127,13 @@ function M.RobuxShop()
 	pack(dice, "DiceVoid", 2, { rgb(140, 92, 240), rgb(62, 26, 140) }, "Die_Void", "Rolls 21-30", 299, { title = "Void Dice", odds = true })
 	pack(dice, "DiceGlitch", 3, { rgb(92, 232, 236), rgb(22, 120, 168) }, "Die_Glitch", "Rolls 31-40", 499, { title = "Glitch Dice", odds = true })
 
-	local passes = grid(section(list, "Passes", 5, "Passes", "Crown", 354, 718), 2, 172, 1)
-	wide(passes, "x2Money", 1, { rgb(112, 196, 255), rgb(36, 118, 222) }, "MoneyX2", "x2 Money", "Double money from every animal!", 135)
-	wide(passes, "x2Range", 2, { rgb(190, 126, 255), rgb(112, 52, 220) }, "RangeX2", "x2 Range", "Double range from every training session!", 135)
-	wide(passes, "AutoThrow", 3, { rgb(92, 228, 214), rgb(20, 148, 158) }, "AutoThrow", "Auto-Throw", "Aim and throw automatically until your backpack is full!", 135)
-	wide(passes, "VIP", 4, { rgb(255, 214, 92), rgb(238, 140, 30) }, "VIP", "VIP", "x2 AFK Dojo rewards and 12 hours of offline earnings!", 249)
+	local passes = section(list, "Passes", 5, "Passes", "Crown", 354, 536).Cards
+	local function pass(y, tallY, x, width)
+		return { Position = UDim2.new(x, 0, 0, y), Size = UDim2.new(width, -10, 0, 172), T = { Position = o2(0, tallY), Size = UDim2.new(1, 0, 0, 172) } }
+	end
+	wide(passes, "x2Money", 1, { rgb(112, 196, 255), rgb(36, 118, 222) }, "MoneyX2", "x2 Money", "Double money from every animal!", 149, false, pass(0, 0, 0, 0.5))
+	wide(passes, "x2Range", 2, { rgb(190, 126, 255), rgb(112, 52, 220) }, "RangeX2", "x2 Range", "Double range from every training session!", 149, false, pass(0, 182, 0.5, 0.5))
+	wide(passes, "VIP", 3, { rgb(255, 214, 92), rgb(238, 140, 30) }, "VIP", "VIP", "x2 AFK Dojo rewards and 12 hours of offline earnings!", 249, false, pass(182, 364, 0, 1))
 
 	local money = grid(section(list, "Money", 6, "Money", "Cash", 262, 534), 4, 262, 2)
 	local range = grid(section(list, "Range", 7, "Range", "Range", 262, 534), 3, 262, 2)
@@ -196,7 +200,7 @@ function M.Index()
 	text("Percent", "0%", 16, { Position = UDim2.new(0, 48, 0.5, 0), Size = UDim2.new(1, -54, 0.5, -4), TextXAlignment = K.LEFT, Fit = true, Parent = tab.Face })
 	local cell = K.card("AnimalCell", Rarity.Common, { Class = "TextButton", Text = "", AutoButtonColor = false, Visible = false, Parent = t }, { area = 12000, corner = 12 })
 	icon("Icon", "Animal_Farm_Chick", { AnchorPoint = K.UP, Position = s2(0.5, 0.04), Size = UDim2.new(0.86, 0, 0.94, -28), Parent = cell })
-	text("Title", "Chick", 16, { AnchorPoint = v2(0, 1), Position = UDim2.new(0, 4, 1, -3), Size = UDim2.new(1, -8, 0, 24), Fit = true, Parent = cell })
+	text("Title", "Chick", 16, { AnchorPoint = v2(0, 1), Position = UDim2.new(0, 4, 1, -3), Size = UDim2.new(1, -8, 0, 34), TextYAlignment = Enum.TextYAlignment.Bottom, Fit = true, Parent = cell }).Limit.MinTextSize = 9 -- names of three words; the panel beside shows them large
 	gui.Parent = game.StarterGui
 	return gui
 end

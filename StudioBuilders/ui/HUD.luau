@@ -44,23 +44,58 @@ local function counter(name, key, value, color, order, class, height)
 	})
 end
 
+-- Bottom right: the next event as plain text, always; while it runs its big icon with the time left. The offer card
+-- (RetentionController.Offers) slides in above it now and then.
+local function corner(root)
+	local stack = new("Frame", "BottomRight", { AnchorPoint = v2(1, 1), Position = s2(1, 1), Size = o2(300, 300), Parent = root })
+
+	-- RetentionController moves both aside when a jump button is in the way.
+	local offer = new("Frame", "Offer", {
+		AnchorPoint = v2(1, 1), Position = UDim2.new(1, -12, 1, -80), Size = o2(230, 76), Visible = false, Parent = stack,
+		S = { Position = UDim2.new(1, -8, 1, -62), Size = o2(196, 60) }, T = { Position = UDim2.new(1, -8, 1, -324), Size = o2(200, 62) },
+	})
+	local slide = new("Frame", "Slide", { AnchorPoint = K.MID, Position = s2(0.5, 0.5), Size = s2(1, 1), Parent = offer }, { new("UIScale", "Pop") })
+	local card = K.card("Card", { rgb(174, 108, 255), rgb(102, 46, 224) }, { Class = "TextButton", Size = s2(1, 1), Parent = slide }, { area = 30000 })
+	card.Text, card.AutoButtonColor = "", false
+	new("Frame", "Art", { Position = o2(4, 4), Size = UDim2.new(0, 72, 1, -8), S = { Size = UDim2.new(0, 56, 1, -8) }, T = { Size = UDim2.new(0, 58, 1, -8) }, Parent = card }, {
+		K.burst(150, 0.6, 10), icon("Icon", "Cash1", { AnchorPoint = K.MID, Position = s2(0.5, 0.5), Size = s2(0.96, 0.96), ZIndex = 2 }),
+	})
+	text("Title", "Cash Stack", 25, { Position = o2(82, 0), Size = UDim2.new(1, -92, 1, 0), S = { Position = o2(64, 0), Size = UDim2.new(1, -72, 1, 0) }, T = { Position = o2(66, 0), Size = UDim2.new(1, -74, 1, 0) }, TextXAlignment = K.LEFT, Fit = true, Parent = card })
+
+	new("Frame", "EventTimer", {
+		AnchorPoint = v2(1, 0.5), Position = UDim2.new(1, -12, 1, -40), Size = o2(300, 0), AutomaticSize = Enum.AutomaticSize.Y, Parent = stack, -- on the line of the hotbar
+		S = { Position = UDim2.new(1, -8, 1, -34) }, T = { Position = UDim2.new(1, -8, 1, -298) },
+	}, {
+		new("Frame", "Next", { Size = UDim2.new(1, 0, 0, 32), S = { Size = UDim2.new(1, 0, 0, 24) }, T = { Size = UDim2.new(1, 0, 0, 26) } }, {
+			K.list("X", 6, "Right", "Center"),
+			icon("Icon", "Weather_Blizzard", { Size = s2(1, 1), SizeConstraint = Enum.SizeConstraint.RelativeYY, LayoutOrder = 1 }),
+			text("Label", '<font color="#6EC8FF">BLIZZARD</font> IN 8:59', 25, { Size = s2(0, 1), AutomaticSize = Enum.AutomaticSize.X, S = { TextSize = 18 }, T = { TextSize = 19 }, RichText = true, LayoutOrder = 2 }),
+		}),
+		new("Frame", "Live", { Size = UDim2.new(1, 0, 0, 56), S = { Size = UDim2.new(1, 0, 0, 38) }, T = { Size = UDim2.new(1, 0, 0, 42) }, Visible = false }, {
+			icon("Icon", "Weather_Blizzard", { AnchorPoint = K.MID, Position = UDim2.new(1, -128, 0.5, 0), Size = o2(56, 56), S = { Position = UDim2.new(1, -92, 0.5, 0), Size = o2(38, 38) }, T = { Position = UDim2.new(1, -96, 0.5, 0), Size = o2(42, 42) } }),
+			new("Frame", "Time", { AnchorPoint = v2(1, 0.5), Position = s2(1, 0.5), Size = o2(92, 32), S = { Size = o2(68, 28) }, T = { Size = o2(72, 30) }, BackgroundColor3 = K.WELL, BackgroundTransparency = 0.15, ZIndex = 2 }, { K.round(), K.border(2.5), text("Label", "2:59", 22, { Fit = true }) }),
+			text("Title", "BLIZZARD", 25, { AnchorPoint = v2(1, 0.5), Position = UDim2.new(1, -162, 0.5, 0), Size = o2(196, 32), S = { Position = UDim2.new(1, -116, 0.5, 0), Size = o2(150, 28) }, T = { Position = UDim2.new(1, -122, 0.5, 0), Size = o2(160, 30) }, TextXAlignment = K.RIGHT, Fit = true }),
+		}),
+	})
+end
+
 return function()
 	local gui = K.gui("MainHUD", 10, nil, true)
 	local root = K.root(gui)
 
-	-- Top centre: the goal line, or the range block while training. Only the range block may rise into the top bar row.
+	-- Top centre: the goal line, or the range block while training. Either rises into the top bar row where it fits.
 	local top = new("Frame", "TopCenter", {
 		AnchorPoint = K.UP, Position = UDim2.new(0.5, 0, 0, 10), Size = o2(640, 0), AutomaticSize = Enum.AutomaticSize.Y, Parent = root,
-		S = { Position = UDim2.new(0.5, 0, 0, 0), Size = o2(470, 0) }, T = { Position = UDim2.new(0.5, 0, 0, 50), Size = o2(470, 0) },
+		S = { Position = UDim2.new(0.5, 0, 0, -10), Size = o2(470, 0) }, T = { Position = UDim2.new(0.5, 0, 0, 4), Size = o2(470, 0) },
 		Attr = { Dock = "Center", DockWidth = 244, DockWhen = "TrainingRangeBar" },
-	}, { K.list("Y", 4, "Center") })
+	}, { K.list("Y", 18, "Center") }) -- 18: the TAP TO CLAIM tag hangs 10 below the goal line
 	local goal = new("TextButton", "GoalBanner", { Size = UDim2.new(1, 0, 0, 76), S = { Size = UDim2.new(1, 0, 0, 56) }, T = { Size = UDim2.new(1, 0, 0, 58) }, LayoutOrder = 1, Text = "", Active = false, Interactable = false, Parent = top }, {
 		text("Title", "HUNT YOUR FIRST ANIMAL!", 42, { Size = UDim2.new(1, 0, 0, 50), S = { Size = UDim2.new(1, 0, 0, 30) }, T = { Size = UDim2.new(1, 0, 0, 32) }, Fit = true }),
 	})
 	new("Frame", "Progress", { AnchorPoint = K.UP, Position = UDim2.new(0.5, 0, 0, 53), Size = o2(260, 10), S = { Position = UDim2.new(0.5, 0, 0, 33), Size = o2(180, 8) }, T = { Position = UDim2.new(0.5, 0, 0, 35), Size = o2(200, 8) }, BackgroundColor3 = K.WELL, Visible = false, Parent = goal }, {
 		K.round(), K.border(2.5), new("Frame", "Fill", { Size = s2(0, 1), BackgroundColor3 = K.WHITE }, { K.round(), K.grad(rgb(255, 226, 104), rgb(255, 160, 32)) }),
 	})
-	K.tag("ClaimTag", "TAP TO CLAIM", rgb(66, 206, 40), { AnchorPoint = v2(0.5, 1), Position = s2(0.5, 1), Size = o2(0, 26), Visible = false, Parent = goal }, 17)
+	K.tag("ClaimTag", "TAP TO CLAIM", rgb(66, 206, 40), { AnchorPoint = v2(0.5, 1), Position = UDim2.new(0.5, 0, 1, 10), Size = o2(0, 26), Visible = false, Parent = goal }, 17)
 
 	new("Frame", "TrainingRangeBar", { Size = UDim2.new(1, 0, 0, 112), S = { Size = UDim2.new(1, 0, 0, 74) }, T = { Size = UDim2.new(1, 0, 0, 84) }, LayoutOrder = 2, Visible = false, Parent = top }, {
 		text("RangeText", 'RANGE: <font color="#FF6262">0</font>', 46, { AnchorPoint = K.UP, Position = s2(0.5, 0), Size = s2(1, 0.45), S = { Size = UDim2.new(0, 155, 0.45, 0) }, RichText = true, Fit = true }),
@@ -86,7 +121,6 @@ return function()
 	new("Frame", "RightStack", { AnchorPoint = v2(1, 0), Position = UDim2.new(1, -8, 0.5, -70), Size = o2(88, 200), S = { Position = UDim2.new(1, -8, 0, 76), Size = o2(60, 130) }, T = { Position = UDim2.new(1, -8, 0.38, 0), Size = o2(64, 140) }, Parent = root }, {
 		K.list("Y", 7),
 		square("MyAnimalsBtn", nil, "MyAnimals", "Cyan", 1),
-		square("AutoThrowBtn", "Auto", "AutoThrow", "Blue", 2),
 	})
 
 	-- Lucky Throw: purple bar, price pill over its lower edge, small Details button. Phones move it up into the top bar row.
@@ -146,12 +180,7 @@ return function()
 		K.button("AutoPlaceButton", "AUTO PLACE", "Green", { AnchorPoint = v2(0.5, 1), Position = s2(0.5, 1), Size = UDim2.new(1, 0, 0, 60), S = { Size = UDim2.new(1, 0, 0, 56) } }, { size = 29 }),
 	})
 
-	-- One small text line, only in the last minute before an event and while it runs.
-	new("Frame", "WeatherCountdownPill", { AnchorPoint = v2(1, 1), Position = UDim2.new(1, -12, 1, -8), Size = o2(240, 28), S = { AnchorPoint = v2(0, 0), Position = o2(8, 4), Size = o2(170, 24) }, T = { AnchorPoint = v2(0, 0), Position = o2(8, 100), Size = o2(190, 24) }, Visible = false, Parent = root }, {
-		K.list("X", 5, "Right", "Center", { S = { HorizontalAlignment = Enum.HorizontalAlignment.Left }, T = { HorizontalAlignment = Enum.HorizontalAlignment.Left } }),
-		icon("Icon", "Weather_Blizzard", { Size = s2(1, 1), SizeConstraint = Enum.SizeConstraint.RelativeYY, LayoutOrder = 1 }),
-		text("Label", '<font color="#8FD8FF">BLIZZARD</font> in 0:59', 21, { Size = s2(0, 1), AutomaticSize = Enum.AutomaticSize.X, S = { TextSize = 16 }, T = { TextSize = 17 }, RichText = true, LayoutOrder = 2 }),
-	})
+	corner(root)
 
 	new("Frame", "CurrencyPop", { AnchorPoint = K.MID, Size = o2(220, 44), Visible = false, Parent = K.templates(gui) }, {
 		K.list("X", 6, "Center", "Center"),

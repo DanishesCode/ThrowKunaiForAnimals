@@ -83,26 +83,25 @@ local function reveal(root)
 	new("Frame", "BiomeFlythroughToast", { AnchorPoint = K.UP, Position = UDim2.new(0.5, 0, 0, 4), Size = o2(440, 50), S = { Position = UDim2.new(0.5, 0, 0, -44), Size = o2(260, 40) }, T = { Position = UDim2.new(0.5, 0, 0, 8), Size = o2(340, 42) }, Visible = false, Parent = f }, {
 		K.list("X", 10, "Center", "Center"), pop(), rowIcon("Icon", "Biome_Forest", 0.9, 1), word("Label", "Forest", 42, 28, 2), rowIcon("IconRight", "Biome_Forest", 0.9, 3),
 	}).IconRight.Visible = false
-	text("OddsTicker", "1 in 1", 40, { AnchorPoint = v2(0.5, 1), Position = UDim2.new(0.5, 0, 1, -40), Size = o2(520, 52), S = { Position = UDim2.new(0.5, 0, 1, -12), Size = o2(360, 34) }, T = { Position = UDim2.new(0.5, 0, 1, -200), Size = o2(400, 38) }, Fit = true, Visible = false, ZIndex = 2, Parent = f })
+	-- the odds tick up over the silhouette
+	text("OddsTicker", "[1 in 1]", 52, { AnchorPoint = K.UP, Position = UDim2.new(0.5, 0, 0, 62), Size = o2(520, 64), S = { Position = UDim2.new(0.5, 0, 0, 14), Size = o2(360, 46) }, T = { Position = UDim2.new(0.5, 0, 0, 50), Size = o2(400, 54) }, Rotation = -2, Fit = true, Visible = false, ZIndex = 2, Parent = f })
 
-	-- sizes reached so far, newest at the bottom
-	new("Frame", "SizeStack", { AnchorPoint = v2(0, 0.5), Position = UDim2.new(0, 30, 0.5, 20), Size = o2(220, 400), S = { Position = UDim2.new(0, 12, 0.5, 20), Size = o2(150, 300) }, T = { Position = UDim2.new(0, 12, 0.5, 0), Size = o2(160, 320) }, Visible = false, Parent = f }, { K.list("Y", 4, "Left", "Center") })
+	-- sizes and mutation reached so far, small at the bottom
+	new("Frame", "SizeStack", { AnchorPoint = v2(0.5, 1), Position = UDim2.new(0.5, 0, 1, -18), Size = o2(400, 300), S = { Position = UDim2.new(0.5, 0, 1, -8), Size = o2(300, 220) }, T = { Position = UDim2.new(0.5, 0, 1, -90), Size = o2(300, 260) }, Visible = false, Parent = f }, { K.list("Y", 0, "Center", "Bottom") })
 
-	-- the catch banner
-	local card = new("Frame", "FinalRevealCard", { AnchorPoint = K.UP, Position = UDim2.new(0.5, 0, 0, 20), Size = o2(680, 200), S = { Position = UDim2.new(0.5, 0, 0, 2), Size = o2(470, 138) }, T = { Position = UDim2.new(0.5, 6, 0, 30), Size = o2(440, 164) }, BackgroundColor3 = K.WHITE, Visible = false, Parent = f }, {
-		K.corner(20), K.border(5), K.grad(rgb(112, 214, 255), rgb(104, 226, 108), 20), K.shine(0.2), pop(),
-		icon("Clover", "LuckyThrow", { AnchorPoint = K.MID, Position = s2(0.03, 0.42), Size = s2(0.74, 0.74), SizeConstraint = Enum.SizeConstraint.RelativeYY, Rotation = -12, ZIndex = 3 }),
-		text("Caught", "YOU CAUGHT", 30, { Position = s2(0.14, 0.04), Size = s2(0.72, 0.19), TextColor3 = rgb(255, 244, 196), Fit = true }),
-		text("NameLabel", "FOREST STAG", 60, { Position = s2(0.14, 0.4), Size = s2(0.82, 0.32), Fit = true }),
-		new("Frame", "Line", { Position = s2(0.14, 0.22), Size = s2(0.82, 0.18) }, {
-			K.list("X", 10, "Center", "Center"),
-			word("MutationLabel", "SILVER", 27, 19, 1, rgb(222, 232, 246)), word("SizeLabel", "BIG", 27, 19, 2), word("RarityLabel", "EPIC", 27, 19, 3, K.Icons.Rarity.Epic.Text),
-		}),
-		text("OddsLabel", "1 in 2,400", 34, { Position = s2(0.14, 0.73), Size = s2(0.42, 0.22), Fit = true }),
-		text("IncomeLabel", "+$940/s", 34, { Position = s2(0.56, 0.73), Size = s2(0.4, 0.22), TextColor3 = K.MONEY, Fit = true }),
+	-- the catch: loose texts round the animal, no card
+	local card = new("Frame", "FinalRevealCard", { Size = s2(1, 1), Visible = false, Parent = f }, {
+		text("NameLabel", "FOREST STAG", 70, { AnchorPoint = K.UP, Position = UDim2.new(0.5, 0, 0, 16), Size = o2(900, 78), S = { Position = UDim2.new(0.5, 0, 0, -4), Size = o2(560, 52) }, T = { Position = UDim2.new(0.5, 0, 0, 34), Size = o2(460, 62) }, Rotation = -2, Fit = true }),
+		text("RarityLabel", "EPIC", 34, { AnchorPoint = K.UP, Position = UDim2.new(0.5, 0, 0, 92), Size = o2(500, 38), S = { Position = UDim2.new(0.5, 0, 0, 44), Size = o2(360, 28) }, T = { Position = UDim2.new(0.5, 0, 0, 96), Size = o2(400, 34) }, TextColor3 = K.Icons.Rarity.Epic.Text, Fit = true }),
+		text("MutationLabel", "SILVER", 30, { AnchorPoint = K.UP, Position = UDim2.new(0.5, 0, 0, 128), Size = o2(500, 34), S = { Position = UDim2.new(0.5, 0, 0, 70), Size = o2(360, 26) }, T = { Position = UDim2.new(0.5, 0, 0, 128), Size = o2(400, 30) }, TextColor3 = rgb(222, 232, 246), Fit = true }),
+		text("OddsLabel", "[1 in 2,400]", 44, { AnchorPoint = K.MID, Position = UDim2.new(0.84, 0, 0, 150), Size = o2(340, 54), S = { Position = UDim2.new(0.85, 0, 0, 84), Size = o2(230, 40) }, T = { Position = UDim2.new(0.76, 0, 0, 190), Size = o2(210, 42) }, Rotation = 4, Fit = true }),
+		text("NewBadge", "NEW!", 62, { AnchorPoint = K.MID, Position = UDim2.new(0.16, 0, 0, 150), Size = o2(260, 74), S = { Position = UDim2.new(0.15, 0, 0, 84), Size = o2(180, 56) }, T = { Position = UDim2.new(0.22, 0, 0, 190), Size = o2(180, 56) }, TextColor3 = rgb(255, 232, 80), Rotation = -12, Fit = true }),
+		text("IncomeLabel", "+$940/s", 48, { AnchorPoint = v2(0.5, 1), Position = UDim2.new(0.5, 0, 1, -70), Size = o2(520, 56), S = { Position = UDim2.new(0.5, 0, 1, -42), Size = o2(360, 42) }, T = { Position = UDim2.new(0.5, 0, 1, -142), Size = o2(400, 50) }, TextColor3 = K.MONEY, Fit = true }),
+		text("SizeLabel", "BIG", 44, { AnchorPoint = v2(0.5, 1), Position = UDim2.new(0.5, 0, 1, -20), Size = o2(520, 52), S = { Position = UDim2.new(0.5, 0, 1, -6), Size = o2(360, 38) }, T = { Position = UDim2.new(0.5, 0, 1, -94), Size = o2(400, 48) }, Fit = true }),
 	})
-	K.tag("NewBadge", "NEW!", rgb(226, 46, 56), { AnchorPoint = K.MID, Position = s2(0.95, 0.05), Size = o2(0, 38), S = { Size = o2(0, 32) }, T = { Size = o2(0, 32) }, Rotation = 8, ZIndex = 4, Visible = false, Parent = card }, 22)
-	text("ContinueHint", "Tap to continue", 22, { AnchorPoint = v2(0.5, 1), Position = UDim2.new(0.5, 0, 1, -22), Size = o2(300, 30), S = { Position = UDim2.new(0.5, 0, 1, -10), Size = o2(260, 24) }, T = { Position = UDim2.new(0.5, 0, 1, -150), Size = o2(260, 26) }, Fit = true, Visible = false, Parent = f })
+	for _, label in card:GetChildren() do
+		pop().Parent = label
+	end
 end
 
 local function templates(gui)
@@ -114,13 +113,11 @@ local function templates(gui)
 	for _, d in tag:GetDescendants() do -- a billboard is drawn 1:1, whatever the HUD scale
 		d:RemoveTag("FitText")
 	end
-	for _, p in { { "DicePop", "x5", 58, rgb(204, 150, 255) }, { "SizeMutationPopText", "HUGE!", 84, K.WHITE } } do
-		local phone = { Size = o2(p[3] * 5, p[3] * 0.85) }
-		text(p[1], p[2], p[3], { AnchorPoint = K.MID, Position = s2(0.5, 0.5), Size = o2(p[3] * 7, p[3] * 1.25), S = phone, T = phone, TextColor3 = p[4], Fit = true, Visible = false, Parent = t })
-		pop().Parent = t[p[1]]
-	end
-	local chip = K.chip("SizeChip", { Size = o2(196, 40), S = { Size = o2(130, 29) }, T = { Size = o2(140, 31) }, Visible = false, Parent = t }, { pop(), text("Label", "BIG", 25, { Position = o2(8, 0), Size = UDim2.new(1, -16, 1, 0), Fit = true }) })
-	chip.Corner.CornerRadius = UDim.new(0, 9)
+	text("DicePop", "x5", 58, { AnchorPoint = K.MID, Position = s2(0.5, 0.5), Size = o2(406, 72), S = { Size = o2(290, 49) }, T = { Size = o2(290, 49) }, TextColor3 = rgb(204, 150, 255), Fit = true, Visible = false, Parent = t })
+	-- size and mutation words beside the animal
+	text("SizeMutationPopText", "HUGE!", 92, { AnchorPoint = K.MID, Position = s2(0.5, 0.5), Size = o2(400, 104), S = { Size = o2(270, 70) }, T = { Size = o2(215, 62) }, Fit = true, Visible = false, Parent = t })
+	pop().Parent, pop().Parent = t.DicePop, t.SizeMutationPopText
+	new("Frame", "SizeChip", { Size = o2(320, 38), S = { Size = o2(240, 28) }, T = { Size = o2(240, 32) }, Visible = false, Parent = t }, { pop(), text("Label", "BIG", 32, { Fit = true }) })
 	new("SurfaceGui", "MaxRangeWall", { SizingMode = Enum.SurfaceGuiSizingMode.FixedSize, CanvasSize = v2(1000, 500), LightInfluence = 0, Brightness = 1.4, Enabled = false, ResetOnSpawn = false, Parent = t }, {
 		new("Frame", "Wall", { Size = s2(1, 1), BackgroundColor3 = rgb(255, 40, 62), BackgroundTransparency = 0.45 }, {
 			new("UIGradient", "Gradient", { Rotation = 90, Transparency = NumberSequence.new(0, 0.35) }),
@@ -147,10 +144,13 @@ return function()
 		new("Frame", "Line", { AnchorPoint = K.MID, Position = s2(a[1], a[2]), Size = o2(a[3], a[4]), BackgroundColor3 = K.WHITE, Parent = cross }, { K.border(1.5) })
 	end
 	new("Frame", "Dot", { AnchorPoint = K.MID, Position = s2(0.5, 0.5), Size = o2(9, 9), BackgroundColor3 = rgb(255, 60, 70), Parent = cross }, { K.round(), K.border(1.5) })
+	-- Anim/ThrowStage rolls the dice in here; its background darkens the lane behind them.
+	new("ViewportFrame", "DiceView", { Size = s2(1, 1), Visible = false, BackgroundColor3 = rgb(0, 0, 0), Ambient = rgb(225, 225, 225), LightColor = rgb(70, 70, 70), LightDirection = Vector3.new(-0.4, -1, -0.8), Parent = over })
 	new("Frame", "ImpactFrameOverlay", { Size = s2(1, 1), Visible = false, Parent = over })
 	new("Frame", "CircularIrisWipe", { Size = s2(1, 1), Visible = false, ZIndex = 5, Parent = over }, {
 		new("Frame", "Hole", { AnchorPoint = K.MID, Position = s2(0.5, 0.5), Size = s2(1.3, 1.3), SizeConstraint = Enum.SizeConstraint.RelativeXX }, {
 			K.round(), new("UIStroke", "Black", { Thickness = 3000, Color = K.INK, ApplyStrokeMode = Enum.ApplyStrokeMode.Border }),
+			new("Frame", "Rim", { Size = s2(1, 1), ZIndex = 2 }, { K.round(), new("UIStroke", "White", { Thickness = 7, Color = K.WHITE, ApplyStrokeMode = Enum.ApplyStrokeMode.Border }) }),
 		}),
 		new("Frame", "Disc", { Size = s2(1, 1), BackgroundColor3 = K.INK, Visible = false, ZIndex = 2 }),
 	})
@@ -164,6 +164,7 @@ return function()
 	new("Frame", "SweetRing", { AnchorPoint = K.MID, Position = s2(0.5, 0.5), Size = s2(0.56, 0.56), Parent = ring }, { K.round(), new("UIStroke", "Stroke", { Thickness = 9, Color = rgb(122, 240, 96), Transparency = 0.45 }) })
 	new("Frame", "ShrinkRing", { AnchorPoint = K.MID, Position = s2(0.5, 0.5), Size = s2(1, 1), ZIndex = 3, Parent = ring }, { K.round(), new("UIStroke", "Stroke", { Thickness = 6, Color = rgb(255, 214, 82) }) })
 	text("ClickLabel", "CLICK!", 40, { AnchorPoint = K.MID, Position = s2(0.5, 0.98), Size = s2(1.2, 0.26), Rotation = -5, TextColor3 = K.GOLD, Fit = true, ZIndex = 4, Parent = ring })
+	K.button("ExitBtn", "TAP TO EXIT", "Red", { AnchorPoint = v2(0.5, 1), Position = UDim2.new(0.5, 0, 1, -14), Size = o2(250, 60), S = { Position = UDim2.new(0.5, 0, 1, -6), Size = o2(210, 56) }, T = { Position = UDim2.new(0.5, 0, 1, -124), Size = o2(220, 56) }, Visible = false, Parent = ring.Parent }, { size = 26 })
 	local t = K.templates(qte)
 	new("Frame", "PerfectPop", { AnchorPoint = K.MID, Position = s2(0.52, 0.34), Size = o2(360, 76), S = { Size = o2(240, 50) }, T = { Size = o2(260, 54) }, Rotation = -5, Visible = false, Parent = t }, { pop(), text("Label", "PERFECT!", 60, { TextColor3 = K.GOLD, Fit = true }) })
 	new("Frame", "RangePop", { AnchorPoint = K.MID, Position = s2(0.52, 0.26), Size = o2(220, 44), S = { Size = o2(160, 32) }, T = { Size = o2(170, 34) }, Visible = false, Parent = t }, {

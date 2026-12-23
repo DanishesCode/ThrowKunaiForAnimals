@@ -271,7 +271,6 @@ function P.Hud(state)
 		if state == "train" then
 			top.GoalBanner.Visible, top.TrainingRangeBar.Visible = false, true
 			r.LeftStack.RangeX2Btn.Visible = true
-			r.RightStack.AutoThrowBtn.Visible = false
 			top.TrainingRangeBar.RangeText.Text = 'RANGE: <font color="#FF6262">5.2K</font>'
 			top.TrainingRangeBar.NextText.Text = 'NEXT: <font color="#7AF060">SNOW</font>'
 			top.TrainingRangeBar.Progress.Label.Text, top.TrainingRangeBar.Progress.Fill.Size = "5.2K / 15K", UDim2.fromScale(0.35, 1)
@@ -281,7 +280,7 @@ function P.Hud(state)
 		elseif state == "place" then
 			r.AutoPlaceBar.Visible = true
 		elseif state == "weather" then
-			r.WeatherCountdownPill.Visible = true
+			r.BottomRight.Offer.Visible = true
 		end
 	end
 end
@@ -329,10 +328,10 @@ function P.Throw(state)
 				local p = g.Templates.SizeMutationPopText:Clone()
 				p.Visible, p.Parent = true, r
 			elseif state == "card" then
-				v.FinalRevealCard.Visible, v.FinalRevealCard.NewBadge.Visible, v.ContinueHint.Visible = true, true, true
+				v.FinalRevealCard.Visible = true
 				v.FinalRevealCard.NameLabel.Text = "COSMIC THUNDER DRAGON"
-				v.FinalRevealCard.Line.SizeLabel.Text, v.FinalRevealCard.Line.MutationLabel.Text, v.FinalRevealCard.Line.RarityLabel.Text = "GIGANTIC", "CELESTIAL", "LEGENDARY"
-				v.FinalRevealCard.OddsLabel.Text = "1 in 8,400,000"
+				v.FinalRevealCard.SizeLabel.Text, v.FinalRevealCard.MutationLabel.Text, v.FinalRevealCard.RarityLabel.Text = "GIGANTIC", "CELESTIAL", "LEGENDARY"
+				v.FinalRevealCard.OddsLabel.Text = "[1 in 8,400,000]"
 			end
 		elseif g.Name == "AimingAndRevealOverlay" then
 			g.Root.Crosshair.Visible = state == "aim"
