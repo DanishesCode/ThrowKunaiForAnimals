@@ -163,7 +163,9 @@ return function()
 		text("Title", "Friend Boost", 30, { Size = o2(0, 46), AutomaticSize = Enum.AutomaticSize.X, LayoutOrder = 2, S = { Text = "Friends", Size = o2(0, 32), TextSize = 18 }, T = { Text = "Friends", Size = o2(0, 32), TextSize = 18 } }),
 		text("Value", "+0%", 32, { Size = o2(0, 46), AutomaticSize = Enum.AutomaticSize.X, TextColor3 = K.MONEY, LayoutOrder = 3, S = { Size = o2(0, 32), TextSize = 20 }, T = { Size = o2(0, 32), TextSize = 20 } }),
 		new("Frame", "Plus", { Size = o2(38, 38), BackgroundColor3 = rgb(76, 200, 60), LayoutOrder = 4, S = { Size = o2(28, 28) }, T = { Size = o2(28, 28) } }, {
-			K.corner(9), K.border(3), text("Label", "+", 34, { Size = s2(1, 1), S = { TextSize = 26 }, T = { TextSize = 26 } }),
+			K.corner(9), K.border(3), -- two bars: the font's own + sits off centre
+			new("Frame", "Across", { AnchorPoint = K.MID, Position = s2(0.5, 0.5), Size = s2(0.58, 0.18), BackgroundColor3 = K.WHITE }, { K.round() }),
+			new("Frame", "Down", { AnchorPoint = K.MID, Position = s2(0.5, 0.5), Size = s2(0.18, 0.58), BackgroundColor3 = K.WHITE }, { K.round() }),
 		}),
 	})
 
