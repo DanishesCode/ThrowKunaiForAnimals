@@ -190,8 +190,6 @@ group("Hub/Shops", PLAIN, [
     marker("col", "SellStallCrates", (-96.75, 2, 17.75), size=(2, 4, 4.5), path="Collision"),
     marker("col", "ExclusiveKunai", (-56, 0.5, 19), size=(8, 1, 8), path="Collision"),
     marker("col", "ExclusiveEgg", (56, 0.5, 19), size=(8, 1, 8), path="Collision"),
-    marker("col", "FreeGiftBig", (37.5, 3.5, 46), size=(7, 7, 7), path="Collision"),
-    marker("col", "FreeGiftSmall", (30.75, 2, 49.25), size=(3.5, 4, 3.5), path="Collision"),
     marker("col", "MutationForge", (-137.5, 10, 40), size=(14, 20, 7), yaw=270, path="Collision"),
     marker("col", "ToriiL", (-141, 9.5, 73), size=(4, 19, 4), path="Collision"),
     marker("col", "ToriiR", (-141, 9.5, 59), size=(4, 19, 4), path="Collision"),
