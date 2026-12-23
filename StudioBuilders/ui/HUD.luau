@@ -40,8 +40,9 @@ end
 local function counter(name, key, value, color, order, class, height)
 	return new(class, name, { Size = UDim2.new(1, 0, 0, height), LayoutOrder = order }, {
 		K.list("X", 6, "Left", "Bottom"),
-		icon("Icon", key, { Size = o2(38, 38), LayoutOrder = 1, S = { Size = o2(27, 27) }, T = { Size = o2(29, 29) } }),
-		text("Value", value, 31, { Size = o2(0, 38), AutomaticSize = Enum.AutomaticSize.X, TextColor3 = color, LayoutOrder = 2, S = { Size = o2(0, 27), TextSize = 21 }, T = { Size = o2(0, 29), TextSize = 23 } }),
+		icon("Icon", key, { Size = o2(52, 52), LayoutOrder = 1, S = { Size = o2(34, 34) }, T = { Size = o2(35, 35) } }),
+		text("Value", value, 42, { Size = o2(0, 52), AutomaticSize = Enum.AutomaticSize.X, TextColor3 = color, LayoutOrder = 2, S = { Size = o2(0, 34), TextSize = 27 }, T = { Size = o2(0, 35), TextSize = 28 } }),
+		text("Mult", "(x1)", 30, { Size = o2(0, 46), AutomaticSize = Enum.AutomaticSize.X, TextColor3 = K.GOLD, LayoutOrder = 3, S = { Size = o2(0, 30), TextSize = 19 }, T = { Size = o2(0, 31), TextSize = 19 } }),
 	})
 end
 
@@ -61,7 +62,7 @@ local function corner(root)
 		new("Frame", "Art", { AnchorPoint = K.UP, Position = s2(0.5, 0), Size = s2(0.76, 0.76), SizeConstraint = Enum.SizeConstraint.RelativeYY }, {
 			icon("Icon", "Cash1", { AnchorPoint = K.MID, Position = s2(0.5, 0.5), Size = s2(0.96, 0.96), ZIndex = 2 }),
 		}),
-		text("Title", "Cash Stack", 28, { AnchorPoint = v2(0.5, 1), Position = s2(0.5, 1), Size = s2(1.1, 0.25), Fit = true, ZIndex = 3 }),
+		text("Title", "Cash Stack", 28, { AnchorPoint = v2(0.5, 1), Position = s2(0.5, 1), Size = s2(1, 0.25), Fit = true, ZIndex = 3 }),
 		text("Price", "R$ 25", 32, { AnchorPoint = K.MID, Position = s2(0.2, 0.56), Size = s2(0.56, 0.27), Rotation = -14, TextColor3 = rgb(255, 224, 64), Fit = true, ZIndex = 4 }),
 	})
 	new("UIScale", "Pulse").Parent = slide.Card.Price
@@ -112,7 +113,7 @@ return function()
 	})
 
 	-- left and right buttons
-	new("Frame", "LeftStack", { Position = UDim2.new(0, 8, 0.5, -95), Size = o2(112, 350), S = { Position = o2(8, 76), Size = o2(78, 250) }, T = { Position = UDim2.new(0, 8, 0.38, 0), Size = o2(82, 260) }, Parent = root }, {
+	new("Frame", "LeftStack", { Position = UDim2.new(0, 8, 0.5, -115), Size = o2(112, 350), S = { Position = o2(8, 76), Size = o2(78, 250) }, T = { Position = UDim2.new(0, 8, 0.38, 0), Size = o2(82, 260) }, Parent = root }, {
 		square("ShopBtn", "Shop", "Shop", "Dark", { o2(56, 56), o2(39, 39), o2(41, 41) }),
 		square("IndexBtn", "Index", "Index", "Dark", { o2(56, 175), o2(39, 124), o2(41, 130) }),
 		square("RangeX2Btn", "2x Range", "RangeX2", "Purple", { o2(44, 291), o2(34, 210), o2(34, 219) }, { Size = o2(88, 106), S = { Size = o2(68, 80) }, T = { Size = o2(68, 82) }, Visible = false }),
@@ -121,7 +122,7 @@ return function()
 	x2.Icon.Size = s2(0.54, 0.54)
 	x2.Label.Position, x2.Label.Size = s2(0.5, 0.75), UDim2.new(1, 0, 0.27, 0)
 	pricePill(135, { AnchorPoint = v2(0.5, 1), Position = UDim2.new(0.5, 0, 1, -3), Size = UDim2.new(1, -8, 0.22, 0), BackgroundTransparency = 0.2, Parent = x2 })
-	new("Frame", "RightStack", { AnchorPoint = v2(1, 0), Position = UDim2.new(1, -8, 0.5, -95), Size = o2(112, 220), S = { Position = UDim2.new(1, -8, 0, 76), Size = o2(78, 150) }, T = { Position = UDim2.new(1, -8, 0.38, 0), Size = o2(82, 160) }, Parent = root }, {
+	new("Frame", "RightStack", { AnchorPoint = v2(1, 0), Position = UDim2.new(1, -8, 0.5, -115), Size = o2(112, 220), S = { Position = UDim2.new(1, -8, 0, 76), Size = o2(78, 150) }, T = { Position = UDim2.new(1, -8, 0.38, 0), Size = o2(82, 160) }, Parent = root }, {
 		square("MyAnimalsBtn", nil, "MyAnimals", "Cyan", { o2(56, 56), o2(39, 39), o2(41, 41) }),
 	})
 
@@ -141,22 +142,23 @@ return function()
 	local details = slab("DetailsButton", K.Icons.Roles.Blue, { x = 0.5, y = 0, size = o2(88, 26), phone = o2(68, 21) }, { AnchorPoint = K.UP, Position = UDim2.new(0.56, 0, 0, 69), Size = o2(110, 56), S = { Position = UDim2.new(0.58, 0, 0, 56), Size = o2(96, 56) }, T = { Position = UDim2.new(0.58, 0, 0, 56), Size = o2(96, 56) }, Parent = lucky })
 	text("Label", "DETAILS", 18, { Fit = true, Parent = details.Face })
 
-	-- Counters: plain text. On touch they sit just right of the resting thumbstick.
-	local low = new("Frame", "BottomLeft", { AnchorPoint = v2(0, 1), Position = UDim2.new(0, 12, 1, -10), Size = o2(300, 100), S = { Position = UDim2.new(0, 138, 1, -4), Size = o2(170, 90) }, T = { Position = UDim2.new(0, 138, 1, -8), Size = o2(180, 90) }, Parent = root }, { K.list("Y", 4, "Left", "Bottom") })
+	-- Counters: plain text. On touch they sit just right of the resting thumbstick; sideways
+	-- above the line of the hotbar, which reaches that far with every slot filled.
+	local low = new("Frame", "BottomLeft", { AnchorPoint = v2(0, 1), Position = UDim2.new(0, 12, 1, -10), Size = o2(420, 116), S = { Position = UDim2.new(0, 138, 1, -66), Size = o2(230, 96) }, T = { Position = UDim2.new(0, 138, 1, -8), Size = o2(230, 96) }, Parent = root }, { K.list("Y", 4, "Left", "Bottom") })
 	local range = counter("RangeCounter", "Range", "0", K.RED, 1, "TextButton", 56)
 	range.Text = ""
-	icon("Gear", "Settings", { Size = o2(28, 34), LayoutOrder = 3, S = { Size = o2(20, 25) }, T = { Size = o2(21, 27) }, Parent = range })
+	icon("Gear", "Settings", { Size = o2(34, 44), LayoutOrder = 4, S = { Size = o2(22, 30) }, T = { Size = o2(22, 31) }, Parent = range })
 	range.Parent = low
-	counter("CashCounter", "Cash", "$0", K.MONEY, 2, "Frame", 38).Parent = low
-	for k, h in { S = 27, T = 29 } do
-		low.CashCounter:SetAttribute("W_Size", UDim2.new(1, 0, 0, 38))
+	counter("CashCounter", "Cash", "$0", K.MONEY, 2, "Frame", 52).Parent = low
+	for k, h in { S = 34, T = 35 } do
+		low.CashCounter:SetAttribute("W_Size", UDim2.new(1, 0, 0, 52))
 		low.CashCounter:SetAttribute(k .. "_Size", UDim2.new(1, 0, 0, h))
 		low.CashCounter:AddTag("Responsive")
 	end
 
 	-- Opened by the gear beside Range (UIReferences/26).
 	local widget = new("Frame", "RangeMinMaxWidget", {
-		AnchorPoint = v2(0, 1), Position = UDim2.new(0, 122, 1, -118), Size = o2(350, 196), BackgroundColor3 = K.PANEL, Active = true, Visible = false, ZIndex = 5, Parent = root,
+		AnchorPoint = v2(0, 1), Position = UDim2.new(0, 122, 1, -134), Size = o2(350, 196), BackgroundColor3 = K.PANEL, Active = true, Visible = false, ZIndex = 5, Parent = root,
 		S = { AnchorPoint = v2(0.5, 1), Position = UDim2.new(0.5, 0, 1, -96) }, T = { AnchorPoint = v2(0.5, 1), Position = UDim2.new(0.5, 0, 1, -130) },
 	}, {
 		K.corner(16), K.border(4), K.shine(0.06),
