@@ -4,11 +4,12 @@ local K = require(script.Parent.Kit)
 local new, text, icon = K.new, K.text, K.icon
 local o2, s2, v2, rgb = UDim2.fromOffset, UDim2.fromScale, Vector2.new, Color3.fromRGB
 
--- Square button: icon, then its label along the bottom edge. No label = icon only.
-local function square(name, label, key, role, order, props)
+-- Square button, anchored at its middle because it grows on hover: icon, then its label along the bottom edge. No label = icon only.
+local function square(name, label, key, role, at, props)
 	props = props or {}
-	props.Size, props.LayoutOrder = props.Size or o2(112, 112), order
+	props.AnchorPoint, props.Position, props.Size = K.MID, at[1], props.Size or o2(112, 112)
 	props.S, props.T = props.S or { Size = o2(78, 78) }, props.T or { Size = o2(82, 82) }
+	props.S.Position, props.T.Position = at[2], at[3]
 	local b = K.button(name, "", role, props, { corner = 13 })
 	icon("Icon", key, { AnchorPoint = K.UP, Position = s2(0.5, if label then 0.04 else 0.1), Size = if label then s2(0.64, 0.64) else s2(0.8, 0.8), Parent = b.Face })
 	if label then
@@ -112,18 +113,16 @@ return function()
 
 	-- left and right buttons
 	new("Frame", "LeftStack", { Position = UDim2.new(0, 8, 0.5, -95), Size = o2(112, 350), S = { Position = o2(8, 76), Size = o2(78, 250) }, T = { Position = UDim2.new(0, 8, 0.38, 0), Size = o2(82, 260) }, Parent = root }, {
-		K.list("Y", 7),
-		square("ShopBtn", "Shop", "Shop", "Dark", 1),
-		square("IndexBtn", "Index", "Index", "Dark", 2),
-		square("RangeX2Btn", "2x Range", "RangeX2", "Purple", 3, { Size = o2(88, 106), S = { Size = o2(68, 80) }, T = { Size = o2(68, 82) }, Visible = false }),
+		square("ShopBtn", "Shop", "Shop", "Dark", { o2(56, 56), o2(39, 39), o2(41, 41) }),
+		square("IndexBtn", "Index", "Index", "Dark", { o2(56, 175), o2(39, 124), o2(41, 130) }),
+		square("RangeX2Btn", "2x Range", "RangeX2", "Purple", { o2(44, 291), o2(34, 210), o2(34, 219) }, { Size = o2(88, 106), S = { Size = o2(68, 80) }, T = { Size = o2(68, 82) }, Visible = false }),
 	})
 	local x2 = root.LeftStack.RangeX2Btn.Face
 	x2.Icon.Size = s2(0.54, 0.54)
 	x2.Label.Position, x2.Label.Size = s2(0.5, 0.75), UDim2.new(1, 0, 0.27, 0)
 	pricePill(135, { AnchorPoint = v2(0.5, 1), Position = UDim2.new(0.5, 0, 1, -3), Size = UDim2.new(1, -8, 0.22, 0), BackgroundTransparency = 0.2, Parent = x2 })
 	new("Frame", "RightStack", { AnchorPoint = v2(1, 0), Position = UDim2.new(1, -8, 0.5, -95), Size = o2(112, 220), S = { Position = UDim2.new(1, -8, 0, 76), Size = o2(78, 150) }, T = { Position = UDim2.new(1, -8, 0.38, 0), Size = o2(82, 160) }, Parent = root }, {
-		K.list("Y", 7),
-		square("MyAnimalsBtn", nil, "MyAnimals", "Cyan", 1),
+		square("MyAnimalsBtn", nil, "MyAnimals", "Cyan", { o2(56, 56), o2(39, 39), o2(41, 41) }),
 	})
 
 	-- Lucky Throw: purple bar, price pill over its lower edge, small Details button. Phones move it up into the top bar row.

@@ -134,6 +134,7 @@ The server decides the throw result before any cutscene plays, saves it at once,
 - StarterGui is the master for the UI. `_UIBuilder` has not followed the changes of 2026-12-23: never rebuild a screen from it without porting them.
 - Aim mode always has a visible `ExitAimButton` of at least 44 px.
 - Font: Fredoka One. Ink `#141122`. Text at least 12 px, touch targets at least 44 px. Check 1920x1080, 667x375 and 390x844.
+- Every button gets its hover (grow, icon tilt, light, tick) and press from `HUDController.Feel`, bound once for all guis, clones included. Do not add other hover tweens or a second UIScale on a button. A button in a UIListLayout does not grow, or it pushes its neighbours.
 - One shared open/close path: `HUDController.OpenScreen(name)` / `CloseScreen(name)`; one modal at a time, none during the first 5 tutorial steps or a reveal.
 
 ## 9. Throw and reveal hooks
