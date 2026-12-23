@@ -44,23 +44,26 @@ local function counter(name, key, value, color, order, class, height)
 	})
 end
 
--- Bottom right: the next event as plain text, always; while it runs its big icon with the time left. The offer card
--- (RetentionController.Offers) slides in above it now and then.
+-- Bottom right: the next event as plain text, always; while it runs its big icon with the time left. The shop offer
+-- (RetentionController.Offers) stands above it.
 local function corner(root)
 	local stack = new("Frame", "BottomRight", { AnchorPoint = v2(1, 1), Position = s2(1, 1), Size = o2(300, 300), Parent = root })
 
 	-- RetentionController moves both aside when a jump button is in the way.
 	local offer = new("Frame", "Offer", {
-		AnchorPoint = v2(1, 1), Position = UDim2.new(1, -12, 1, -80), Size = o2(230, 76), Visible = false, Parent = stack,
-		S = { Position = UDim2.new(1, -8, 1, -62), Size = o2(196, 60) }, T = { Position = UDim2.new(1, -8, 1, -324), Size = o2(200, 62) },
+		AnchorPoint = v2(1, 1), Position = UDim2.new(1, -12, 1, -80), Size = o2(190, 156), Visible = false, Parent = stack,
+		S = { Position = UDim2.new(1, -8, 1, -62), Size = o2(156, 124) }, T = { Position = UDim2.new(1, -8, 1, -324), Size = o2(160, 128) },
 	})
 	local slide = new("Frame", "Slide", { AnchorPoint = K.MID, Position = s2(0.5, 0.5), Size = s2(1, 1), Parent = offer }, { new("UIScale", "Pop") })
-	local card = K.card("Card", { rgb(174, 108, 255), rgb(102, 46, 224) }, { Class = "TextButton", Size = s2(1, 1), Parent = slide }, { area = 30000 })
-	card.Text, card.AutoButtonColor = "", false
-	new("Frame", "Art", { Position = o2(4, 4), Size = UDim2.new(0, 72, 1, -8), S = { Size = UDim2.new(0, 56, 1, -8) }, T = { Size = UDim2.new(0, 58, 1, -8) }, Parent = card }, {
-		K.burst(150, 0.6, 10), icon("Icon", "Cash1", { AnchorPoint = K.MID, Position = s2(0.5, 0.5), Size = s2(0.96, 0.96), ZIndex = 2 }),
+	-- no card: picture, name and a tilted price straight on the game
+	new("TextButton", "Card", { Size = s2(1, 1), Text = "", AutoButtonColor = false, Parent = slide }, {
+		new("Frame", "Art", { AnchorPoint = K.UP, Position = s2(0.5, 0), Size = s2(0.76, 0.76), SizeConstraint = Enum.SizeConstraint.RelativeYY }, {
+			icon("Icon", "Cash1", { AnchorPoint = K.MID, Position = s2(0.5, 0.5), Size = s2(0.96, 0.96), ZIndex = 2 }),
+		}),
+		text("Title", "Cash Stack", 28, { AnchorPoint = v2(0.5, 1), Position = s2(0.5, 1), Size = s2(1.1, 0.25), Fit = true, ZIndex = 3 }),
+		text("Price", "R$ 25", 32, { AnchorPoint = K.MID, Position = s2(0.2, 0.56), Size = s2(0.56, 0.27), Rotation = -14, TextColor3 = rgb(255, 224, 64), Fit = true, ZIndex = 4 }),
 	})
-	text("Title", "Cash Stack", 25, { Position = o2(82, 0), Size = UDim2.new(1, -92, 1, 0), S = { Position = o2(64, 0), Size = UDim2.new(1, -72, 1, 0) }, T = { Position = o2(66, 0), Size = UDim2.new(1, -74, 1, 0) }, TextXAlignment = K.LEFT, Fit = true, Parent = card })
+	new("UIScale", "Pulse").Parent = slide.Card.Price
 
 	new("Frame", "EventTimer", {
 		AnchorPoint = v2(1, 0.5), Position = UDim2.new(1, -12, 1, -40), Size = o2(300, 0), AutomaticSize = Enum.AutomaticSize.Y, Parent = stack, -- on the line of the hotbar
