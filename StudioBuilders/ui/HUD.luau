@@ -54,16 +54,16 @@ local function corner(root)
 	-- RetentionController moves both aside when a jump button is in the way.
 	local offer = new("Frame", "Offer", {
 		AnchorPoint = v2(1, 1), Position = UDim2.new(1, -12, 1, -80), Size = o2(190, 156), Visible = false, Parent = stack,
-		S = { Position = UDim2.new(1, -8, 1, -62), Size = o2(156, 124) }, T = { Position = UDim2.new(1, -8, 1, -324), Size = o2(160, 128) },
+		S = { Size = o2(94, 112) }, T = { Size = o2(94, 112) }, -- on phones under the pet button
 	})
 	local slide = new("Frame", "Slide", { AnchorPoint = K.MID, Position = s2(0.5, 0.5), Size = s2(1, 1), Parent = offer }, { new("UIScale", "Pop") })
 	-- no card: picture, name and a tilted price straight on the game
 	new("TextButton", "Card", { Size = s2(1, 1), Text = "", AutoButtonColor = false, Parent = slide }, {
-		new("Frame", "Art", { AnchorPoint = K.UP, Position = s2(0.5, 0), Size = s2(0.76, 0.76), SizeConstraint = Enum.SizeConstraint.RelativeYY }, {
+		new("Frame", "Art", { AnchorPoint = K.UP, Position = s2(0.5, 0), Size = s2(0.76, 0.76), SizeConstraint = Enum.SizeConstraint.RelativeYY, S = { Size = s2(0.7, 0.7) }, T = { Size = s2(0.7, 0.7) } }, {
 			icon("Icon", "Cash1", { AnchorPoint = K.MID, Position = s2(0.5, 0.5), Size = s2(0.96, 0.96), ZIndex = 2 }),
 		}),
-		text("Title", "Cash Stack", 28, { AnchorPoint = v2(0.5, 1), Position = s2(0.5, 1), Size = s2(1, 0.25), Fit = true, ZIndex = 3 }),
-		text("Price", "R$ 25", 32, { AnchorPoint = K.MID, Position = s2(0.2, 0.56), Size = s2(0.56, 0.27), Rotation = -14, TextColor3 = rgb(255, 224, 64), Fit = true, ZIndex = 4 }),
+		text("Title", "Cash Stack", 28, { AnchorPoint = v2(0.5, 1), Position = s2(0.5, 1), Size = s2(1, 0.25), Fit = true, ZIndex = 3, S = { Size = s2(1, 0.31) }, T = { Size = s2(1, 0.31) } }),
+		text("Price", "R$ 25", 32, { AnchorPoint = K.MID, Position = s2(0.2, 0.56), Size = s2(0.56, 0.27), Rotation = -14, TextColor3 = rgb(255, 224, 64), Fit = true, ZIndex = 4, S = { Position = s2(0.26, 0.53), Size = s2(0.66, 0.24) }, T = { Position = s2(0.26, 0.53), Size = s2(0.66, 0.24) } }),
 	})
 	new("UIScale", "Pulse").Parent = slide.Card.Price
 

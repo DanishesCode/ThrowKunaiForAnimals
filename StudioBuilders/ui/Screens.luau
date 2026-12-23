@@ -212,24 +212,24 @@ function M.PlaytimeAlert()
 	local main = new("Frame", "Main", { AnchorPoint = K.MID, Position = s2(0.5, 0.5), Size = o2(1000, 480), BackgroundColor3 = K.PANEL, Parent = gui }, { K.corner(18), K.border(4), new("UIScale", "DeviceScale") })
 	new("Frame", "Header", { Size = o2(1000, 96), BackgroundColor3 = K.WHITE, ClipsDescendants = true, Parent = main }, {
 		new("UICorner", "Corner", { TopLeftRadius = UDim.new(0, 18), TopRightRadius = UDim.new(0, 18), BottomLeftRadius = UDim.new(0, 0), BottomRightRadius = UDim.new(0, 0) }),
-		K.grad(K.Theme.Red[1], K.Theme.Red[2]), K.studs(96000, 0.86), K.shine(0.26),
+		K.grad(K.Theme.Green[1], K.Theme.Green[2]), K.studs(96000, 0.86), K.shine(0.26),
 		new("Frame", "Line", { Position = o2(0, 92), Size = o2(1000, 4), BackgroundColor3 = K.INK }),
-		icon("Icon", "Gift", { Position = o2(18, 7), Size = o2(80, 80) }),
-		text("Title", "WAIT! DON'T LEAVE YET!", 49, { Position = o2(112, 0), Size = o2(770, 92), TextXAlignment = K.LEFT }),
+		icon("Icon", "Calendar", { Position = o2(18, 7), Size = o2(80, 80) }),
+		text("Title", "SEE YOU TOMORROW!", 49, { Position = o2(112, 0), Size = o2(770, 92), TextXAlignment = K.LEFT }),
 	})
 	new("Frame", "Art", { Position = o2(40, 120), Size = o2(250, 250), BackgroundColor3 = K.WELL, Parent = main }, {
 		K.corner(28), K.border(4, K.GOLD), K.burst(236, 0.72, 10),
-		icon("Icon", "Gift", { AnchorPoint = K.MID, Position = s2(0.5, 0.5), Size = s2(0.8, 0.8), ZIndex = 2 }),
+		icon("Icon", "Cash", { AnchorPoint = K.MID, Position = s2(0.5, 0.5), Size = s2(0.8, 0.8), ZIndex = 2 }),
 	})
 	new("UIScale", "Bob", { Parent = main.Art.Icon })
 	local function line(name, words, size, y, h, color, w)
 		text(name, words, size, { Position = o2(320, y), Size = o2(w or 640, h), TextXAlignment = K.LEFT, TextWrapped = true, RichText = true, TextColor3 = color, Parent = main })
 	end
 	-- Upright phones show this at about a third of its size, so the buttons are drawn extra large.
-	line("Headline", "PLAY 3 MORE MINUTES", 52, 104, 60, K.GOLD)
-	line("Sub", "for your FREE SHINOBI CHEST!", 34, 164, 46)
-	line("Countdown", "2:41", 56, 210, 60, nil, 300)
-	line("Note", "Your playtime saves all day, even if you leave.", 23, 272, 74, K.MUTED)
+	line("Headline", "COME BACK TO COLLECT", 52, 104, 60, K.GOLD)
+	line("Sub", "Your animals will earn you", 34, 164, 46)
+	line("Countdown", "$1M", 60, 208, 64, K.MONEY)
+	line("Note", "in 8 hours away. Tomorrow, Day 2 reward: 100 Forge Shards", 23, 272, 74, K.MUTED)
 	K.button("ActionButton", "KEEP PLAYING", "Green", { Position = o2(320, 344), Size = o2(640, 128), Parent = main }, { size = 44 })
 	K.button("CloseButton", "X", "Red", { AnchorPoint = K.MID, Position = UDim2.new(1, -44, 0, 40), Size = o2(128, 128), Parent = main }, { size = 58, plain = true })
 	for _, b in { main.ActionButton, main.CloseButton } do
