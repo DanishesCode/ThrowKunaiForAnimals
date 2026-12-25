@@ -41,21 +41,27 @@ local function buttons(card, price, odds, at, width)
 	end
 end
 
+-- The words that sell: white to gold.
+local function gold(label)
+	new("UIGradient", "Gradient", { Rotation = 90, Color = ColorSequence.new(rgb(255, 250, 190), rgb(255, 186, 40)), Parent = label })
+	return label
+end
+
 -- Upright card: badge or title on top, picture, one line, price.
 local function pack(parent, key, order, colors, iconKey, line, price, o)
 	local card = K.card(key, colors, { LayoutOrder = order, Attr = { ProductKey = key }, Parent = parent }, { area = 50000 })
 	if o.badge then
-		local tag = K.tag("Badge", string.upper(o.badge), BADGES[o.badge], { AnchorPoint = K.UP, Position = UDim2.new(0.5, 0, 0, 8), Size = o2(0, 28), Parent = card }, 16)
+		local tag = K.tag("Badge", string.upper(o.badge), BADGES[o.badge], { AnchorPoint = K.UP, Position = UDim2.new(0.5, 0, 0, 8), Size = o2(0, 28), ZIndex = 3, Parent = card }, 16)
 		if o.badge == "Most Value" then
 			new("UIGradient", "Gradient", { Color = RAINBOW, Parent = tag })
 		end
 	elseif o.title then
-		text("Title", o.title, 21, { Position = o2(6, 6), Size = UDim2.new(1, -12, 0, 30), Fit = true, Parent = card })
+		text("Title", o.title, 21, { Position = o2(6, 6), Size = UDim2.new(1, -12, 0, 30), ZIndex = 3, Fit = true, Parent = card })
 	end
 	new("Frame", "Art", { Position = o2(0, 38), Size = UDim2.new(1, 0, 1, -146), Parent = card }, {
-		K.burst(230, 0.62, 10), icon("Icon", iconKey, { AnchorPoint = K.MID, Position = s2(0.5, 0.5), Size = s2(0.94, 0.94), ZIndex = 2 }),
+		K.burst(330, 0.62, 10), icon("Icon", iconKey, { AnchorPoint = K.MID, Position = s2(0.5, 0.49), Size = s2(1, 1.2), ZIndex = 2 }),
 	})
-	K.chip("Amount", { AnchorPoint = v2(0.5, 1), Position = UDim2.new(0.5, 0, 1, -72), Size = UDim2.new(1, -16, 0, 32), Parent = card }, { text("Label", line, 18, { Position = o2(6, 0), Size = UDim2.new(1, -12, 1, 0), Fit = true }) }, 0.35)
+	new("Frame", "Amount", { AnchorPoint = v2(0.5, 1), Position = UDim2.new(0.5, 0, 1, -68), Size = UDim2.new(1, -12, 0, 38), ZIndex = 3, Parent = card }, { gold(text("Label", line, 28, { Size = s2(1, 1), Fit = true })) })
 	buttons(card, price, o.odds)
 	return card
 end
@@ -65,13 +71,24 @@ local function wide(parent, key, order, colors, iconKey, title, line, price, odd
 	at = at or { Size = s2(1, 1) }
 	at.LayoutOrder, at.Attr, at.Parent = order, { ProductKey = key }, parent
 	local card = K.card(key, colors, at, { area = 60000 })
-	new("Frame", "Art", { Position = o2(4, 6), Size = UDim2.new(0, 118, 1, -12), Parent = card }, {
-		K.burst(190, 0.66, 10), icon("Icon", iconKey, { AnchorPoint = K.MID, Position = s2(0.5, 0.5), Size = s2(0.88, 0.88), ZIndex = 2 }),
+	new("Frame", "Art", { Position = o2(2, 2), Size = UDim2.new(0, 158, 1, -4), Parent = card }, {
+		K.burst(300, 0.62, 10), icon("Icon", iconKey, { AnchorPoint = K.MID, Position = s2(0.5, 0.5), Size = s2(1, 1), Rotation = -6, ZIndex = 2 }),
 	})
-	text("Title", title, 25, { Position = o2(128, 8), Size = UDim2.new(1, -138, 0, 32), TextXAlignment = K.LEFT, Fit = true, Parent = card })
-	text("Text", line, 18, { Position = o2(128, 42), Size = UDim2.new(1, -138, 0, 46), TextXAlignment = K.LEFT, TextYAlignment = K.TOP, TextWrapped = true, Fit = true, Parent = card })
+	gold(text("Title", title, 34, { Position = o2(164, 6), Size = UDim2.new(1, -172, 0, 40), TextXAlignment = K.LEFT, Fit = true, Parent = card }))
+	text("Text", line, 24, { Position = o2(164, 46), Size = UDim2.new(1, -172, 0, 54), TextXAlignment = K.LEFT, TextYAlignment = K.TOP, TextWrapped = true, Fit = true, Parent = card })
 	buttons(card, price, odds, nil, o2(150, 57))
 	return card
+end
+
+-- Boost card: a picture too big for the card, a name, and what it does in huge letters.
+local function banner(parent, key, order, colors, iconKey, title, line, price)
+	local card = K.card(key, colors, { LayoutOrder = order, Size = s2(1, 1), Attr = { ProductKey = key }, Parent = parent }, { area = 60000 })
+	new("Frame", "Art", { Position = o2(-10, -14), Size = o2(200, 200), Parent = card }, {
+		K.burst(400, 0.58, 12), icon("Icon", iconKey, { AnchorPoint = K.MID, Position = s2(0.5, 0.5), Size = s2(1, 1), Rotation = -8, ZIndex = 2 }),
+	})
+	text("Title", title, 30, { Position = o2(180, 8), Size = UDim2.new(1, -190, 0, 36), Fit = true, Parent = card })
+	gold(text("Text", line, 48, { Position = o2(180, 44), Size = UDim2.new(1, -190, 0, 56), Fit = true, Parent = card }))
+	buttons(card, price, true, nil, o2(150, 57))
 end
 
 local function grid(sec, columns, h, tallColumns)
@@ -92,10 +109,26 @@ function M.RobuxShop()
 
 	local list = K.scroll("List", "Y", { Position = o2(8, 6), Size = UDim2.new(1, -16, 1, -12), Parent = body }, K.list("Y", 14), K.pad(8, 6, 16, 14))
 
-	local offer = section(list, "Offers", 1, "Starter Pack", "Gift", 172, 214)
+	-- The Starter Pack shows everything inside. Cash stands in for the Lucky Throws and the luck where random items may not be sold.
+	local offer = section(list, "Offers", 1, "Starter Pack", "Gift", 226, 275)
 	offer.Visible = false
-	local starter = wide(offer.Cards, "StarterPack", 1, { rgb(255, 196, 84), rgb(236, 104, 40) }, "StarterPack", "STARTER PACK", "Hex Shadow Kunai + 3 Lucky Throws + 2x Luck for 15 min + 2 plot slots", 79, true)
-	text("TimeLeft", "Ends in 23:59:59", 18, { AnchorPoint = v2(0, 1), Position = UDim2.new(0, 128, 1, -20), Size = UDim2.new(1, -370, 0, 30), T = { Position = UDim2.new(0, 128, 1, -70), Size = UDim2.new(1, -138, 0, 26) }, TextXAlignment = K.LEFT, Fit = true, Parent = starter })
+	local starter = wide(offer.Cards, "StarterPack", 1, { rgb(255, 196, 84), rgb(236, 104, 40) }, "StarterPack", "STARTER PACK", "", 9, true)
+	starter.Text:Destroy()
+	starter.Art:Destroy()
+	new("Frame", "Art", { Position = o2(4, 6), Size = UDim2.new(0, 118, 1, -78), T = { Size = o2(118, 82) }, Parent = starter }, {
+		K.burst(190, 0.66, 10), icon("Icon", "StarterPack", { AnchorPoint = K.MID, Position = s2(0.5, 0.5), Size = s2(0.96, 0.96), ZIndex = 2 }),
+	})
+	local items = new("Frame", "Items", { Position = o2(128, 44), Size = UDim2.new(1, -138, 0, 110), T = { Position = o2(8, 92), Size = UDim2.new(1, -16, 0, 110) }, Parent = starter }, {
+		K.list("X", 8, "Center", "Center"),
+	})
+	items.List.HorizontalFlex = Enum.UIFlexAlignment.Fill
+	for i, item in { { "Throws", "LuckyThrow3", "3 Lucky Throws" }, { "Luck", "LuckPotion", "2x Luck 15 min" }, { "Cash", "CashPack2", "$15K" }, { "Slots", "PlotSlots", "+2 Plot Slots" } } do
+		K.chip(item[1], { Size = o2(100, 110), LayoutOrder = i, Visible = item[1] ~= "Cash", Parent = items }, {
+			icon("Icon", item[2], { AnchorPoint = K.UP, Position = s2(0.5, 0.04), Size = s2(0.68, 0.68), SizeConstraint = Enum.SizeConstraint.RelativeYY }),
+			text("Label", item[3], 18, { AnchorPoint = v2(0.5, 1), Position = UDim2.new(0.5, 0, 1, -3), Size = UDim2.new(1, -8, 0, 26), Fit = true }),
+		}, 0.35)
+	end
+	text("TimeLeft", "Ends in 23:59:59", 18, { AnchorPoint = v2(0, 1), Position = UDim2.new(0, 14, 1, -20), Size = UDim2.new(1, -256, 0, 30), T = { Position = o2(128, 72), Size = UDim2.new(1, -138, 0, 28) }, TextXAlignment = K.LEFT, Fit = true, Parent = starter })
 
 	local lucky = grid(section(list, "LuckyThrows", 2, "Lucky Throws", "LuckyThrow", 262, 534), 4, 262, 2)
 	pack(lucky, "LuckyThrow1", 1, GREEN, "LuckyThrow1", "+1 Lucky Throw", 13, { title = "Lucky Throw", odds = true })
@@ -103,9 +136,13 @@ function M.RobuxShop()
 	pack(lucky, "LuckyThrow10", 3, GREEN, "LuckyThrow10", "+10 Lucky Throws", 108, { badge = "Great Value", odds = true })
 	pack(lucky, "LuckyThrow25", 4, GREEN, "LuckyThrow25", "+25 Lucky Throws", 243, { badge = "Most Value", odds = true })
 
+	local luck = grid(section(list, "Luck", 3, "Luck Boosts", "LuckPotion", 172, 354), 2, 172, 1)
+	banner(luck, "Luck2", 1, GREEN, "LuckPotion", "LUCK BOOST", "x2 + 15 MIN", 49)
+	banner(luck, "Luck3", 2, { rgb(190, 126, 255), rgb(112, 52, 220) }, "LuckPotion3", "LUCK BOOST", "x3 + 15 MIN", 99)
+
 	-- The egg shows its whole outcome table; the numbers are written from ShopConfig, the table the server rolls.
-	local exclusive = section(list, "Exclusive", 3, "Exclusive", "Egg_Shinobi", 292, 570).Cards
-	local egg = K.card("ShinobiEgg", { rgb(58, 44, 128), rgb(20, 18, 62) }, { Size = UDim2.new(1, -230, 1, 0), T = { Size = UDim2.new(1, 0, 0, 296) }, Attr = { ProductKey = "ShinobiEgg" }, Parent = exclusive }, { area = 90000 })
+	local exclusive = section(list, "Exclusive", 4, "Exclusive", "Egg_Shinobi", 336, 654).Cards
+	local egg = K.card("ShinobiEgg", { rgb(58, 44, 128), rgb(20, 18, 62) }, { Size = UDim2.new(1, -230, 1, 0), T = { Size = UDim2.new(1, 0, 0, 380) }, Attr = { ProductKey = "ShinobiEgg" }, Parent = exclusive }, { area = 90000 })
 	text("Title", "EXCLUSIVE SHINOBI EGG", 26, { Position = o2(12, 6), Size = UDim2.new(1, -24, 0, 34), Fit = true, Parent = egg })
 	new("UIGradient", "Gradient", { Color = RAINBOW, Parent = egg.Title })
 	text("Text", "Always BETTER than your best animal!", 18, { Position = o2(12, 40), Size = UDim2.new(1, -24, 0, 24), Fit = true, Parent = egg })
@@ -115,19 +152,21 @@ function M.RobuxShop()
 	local outcomes = new("Frame", "Outcomes", { Position = o2(10, 70), Size = UDim2.new(1, -190, 1, -144), T = { Size = UDim2.new(1, -134, 1, -144) }, Parent = egg }, { K.grid(UDim2.new(1 / 3, -6, 0.5, -4), 8, { T = { CellSize = UDim2.new(0.5, -4, 1 / 3, -6) } }) })
 	for i = 1, 6 do
 		K.chip("Outcome" .. i, { LayoutOrder = i, Parent = outcomes }, {
-			text("Mult", "x1.1", 18, { Position = s2(0, 0.02), Size = s2(1, 0.5), Fit = true, TextColor3 = K.MONEY }), text("Chance", "40%", 17, { Position = s2(0, 0.48), Size = s2(1, 0.5), Fit = true }),
+			icon("Icon", "Egg_Shinobi", { AnchorPoint = v2(0, 0.5), Position = s2(0.03, 0.5), Size = s2(0.46, 0.94), T = { AnchorPoint = v2(0.5, 0), Position = s2(0.5, 0.02), Size = s2(1, 0.64) } }),
+			text("Mult", "x1.1", 20, { Position = s2(0.49, 0.08), Size = s2(0.49, 0.44), T = { Position = s2(0.02, 0.65), Size = s2(0.48, 0.33) }, Fit = true, TextColor3 = K.MONEY }),
+			text("Chance", "40%", 19, { Position = s2(0.49, 0.48), Size = s2(0.49, 0.44), T = { Position = s2(0.5, 0.65), Size = s2(0.48, 0.33) }, Fit = true }),
 		}, 0.3)
 	end
 	buttons(egg, 79, true, UDim2.new(1, -8, 1, -8), o2(170, 57))
 	new("Frame", "Holder", { AnchorPoint = v2(1, 0), Position = s2(1, 0), Size = UDim2.new(0, 220, 1, 0), T = { AnchorPoint = v2(0, 1), Position = s2(0, 1), Size = UDim2.new(1, 0, 0, 262) }, Parent = exclusive })
 	pack(exclusive.Holder, "Kunai_16_CelestialAngelic", 1, Rarity.Exclusive, "Kunai_16_CelestialAngelic", "Always Gives +2 Sizes", 999, { title = "Celestial Kunai", odds = true }).Size = s2(1, 1)
 
-	local dice = grid(section(list, "Dice", 4, "Dice Upgrades", "Die_Gold", 262, 534), 3, 262, 2)
+	local dice = grid(section(list, "Dice", 5, "Dice Upgrades", "Die_Gold", 262, 534), 3, 262, 2)
 	pack(dice, "DiceRainbow", 1, { rgb(255, 150, 214), rgb(204, 60, 170) }, "Die_Rainbow", "Rolls 11-20", 69, { title = "Rainbow Dice", odds = true })
 	pack(dice, "DiceVoid", 2, { rgb(140, 92, 240), rgb(62, 26, 140) }, "Die_Void", "Rolls 21-30", 299, { title = "Void Dice", odds = true })
 	pack(dice, "DiceGlitch", 3, { rgb(92, 232, 236), rgb(22, 120, 168) }, "Die_Glitch", "Rolls 31-40", 499, { title = "Glitch Dice", odds = true })
 
-	local passes = section(list, "Passes", 5, "Passes", "Crown", 354, 536).Cards
+	local passes = section(list, "Passes", 6, "Passes", "Crown", 354, 536).Cards
 	local function pass(y, tallY, x, width)
 		return { Position = UDim2.new(x, 0, 0, y), Size = UDim2.new(width, -10, 0, 172), T = { Position = o2(0, tallY), Size = UDim2.new(1, 0, 0, 172) } }
 	end
@@ -135,8 +174,8 @@ function M.RobuxShop()
 	wide(passes, "x2Range", 2, { rgb(190, 126, 255), rgb(112, 52, 220) }, "RangeX2", "x2 Range", "Double range from every training session!", 149, false, pass(0, 182, 0.5, 0.5))
 	wide(passes, "VIP", 3, { rgb(255, 214, 92), rgb(238, 140, 30) }, "VIP", "VIP", "x2 AFK Dojo rewards and 12 hours of offline earnings!", 249, false, pass(182, 364, 0, 1))
 
-	local money = grid(section(list, "Money", 6, "Money", "Cash", 262, 534), 4, 262, 2)
-	local range = grid(section(list, "Range", 7, "Range", "Range", 262, 534), 3, 262, 2)
+	local money = grid(section(list, "Money", 8, "Money", "Cash", 262, 534), 4, 262, 2)
+	local range = grid(section(list, "Range", 9, "Range", "Range", 262, 534), 3, 262, 2)
 	local RED = { rgb(255, 138, 120), rgb(214, 48, 62) }
 	pack(money, "Cash1", 1, GREEN, "CashPack1", "$2.5K", 22, { title = "Cash Stack" })
 	pack(money, "Cash2", 2, GREEN, "CashPack2", "$12.5K", 54, { badge = "Good Value" })
@@ -146,9 +185,9 @@ function M.RobuxShop()
 	pack(range, "Range2", 2, RED, "RangePack2", "+30K Range", 90, { badge = "Good Value" })
 	pack(range, "Range3", 3, RED, "RangePack3", "+60K Range", 162, { badge = "Most Value" })
 
-	wide(section(list, "ServerLuck", 8, "Server Luck", "ServerLuck", 172, 172).Cards, "ServerLuck", 1, { rgb(255, 214, 92), rgb(58, 176, 74) }, "ServerLuck", "Server Luck Party", "2x Luck for everyone here for 15 minutes!", 99, true)
+	banner(section(list, "ServerLuck", 7, "Server Luck", "ServerLuck", 172, 172).Cards, "ServerLuck", 1, { rgb(140, 236, 84), rgb(30, 146, 62) }, "ServerLuck", "SERVER LUCK FOR EVERYONE", "x2 + 15 MIN", 99)
 
-	local codes = section(list, "Codes", 9, "Codes", "Codes", 66, 66).Cards
+	local codes = section(list, "Codes", 10, "Codes", "Codes", 66, 66).Cards
 	K.chip("Box", { Size = UDim2.new(1, -170, 0, 60), Parent = codes }, {
 		new("TextBox", "Input", { Position = o2(14, 0), Size = UDim2.new(1, -28, 1, 0), FontFace = K.FONT, TextSize = 22, Text = "", PlaceholderText = "Enter a code", PlaceholderColor3 = K.MUTED, TextColor3 = K.WHITE, TextXAlignment = K.LEFT, ClearTextOnFocus = false, ClipsDescendants = true }),
 	}, 0)
@@ -230,7 +269,7 @@ function M.PlaytimeAlert()
 	line("Sub", "Your animals will earn you", 34, 164, 46)
 	line("Countdown", "$1M", 60, 208, 64, K.MONEY)
 	line("Note", "in 8 hours away. Tomorrow, Day 2 reward: 100 Forge Shards", 23, 272, 74, K.MUTED)
-	K.button("ActionButton", "KEEP PLAYING", "Green", { Position = o2(320, 344), Size = o2(640, 128), Parent = main }, { size = 44 })
+	K.button("ActionButton", "OKAY, I'LL COME BACK TOMORROW", "Green", { Position = o2(320, 344), Size = o2(640, 128), Parent = main }, { size = 36 })
 	K.button("CloseButton", "X", "Red", { AnchorPoint = K.MID, Position = UDim2.new(1, -44, 0, 40), Size = o2(128, 128), Parent = main }, { size = 58, plain = true })
 	for _, b in { main.ActionButton, main.CloseButton } do
 		new("UIScale", "Press", { Parent = b })

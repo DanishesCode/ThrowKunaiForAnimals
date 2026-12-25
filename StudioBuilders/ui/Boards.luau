@@ -1,5 +1,5 @@
 --!nocheck
--- The three hub leaderboards, on plain parts in ServerStorage.BuildTools.Leaderboards until the models are placed.
+-- The four hub leaderboards, on plain parts in ServerStorage.BuildTools.Leaderboards until the models are placed.
 -- Everything is sized by scale, so the SurfaceGuis fit whatever size the model's Header and Panel turn out to be.
 local K = require(script.Parent.Kit)
 local new, text = K.new, K.text
@@ -9,6 +9,7 @@ local BOARDS = {
 	{ "TopMoney", "TOP MONEY", "Total money earned", "Cash" },
 	{ "BiggestRange", "BIGGEST RANGE", "Longest throw range", "Range" },
 	{ "LuckiestCatch", "LUCKIEST CATCH", "Rarest animal caught", "LuckyThrow" },
+	{ "LongestPlaytime", "LONGEST PLAYTIME", "Total time played", "Trophy" },
 }
 local COLORS = {
 	Row1 = { rgb(255, 226, 92), rgb(240, 160, 24) }, Row2 = { rgb(226, 234, 246), rgb(146, 160, 186) }, Row3 = { rgb(240, 164, 98), rgb(180, 94, 42) },

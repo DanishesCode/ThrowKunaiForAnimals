@@ -117,6 +117,36 @@ local function bounties(gui)
 	end
 end
 
+-- Asked when something costs more Cash than the player has.
+local function needCash(gui)
+	local _, body = K.window(gui, "NeedCashModal", "Not Enough Cash!", { theme = "Green", w = 540, h = 340, icon = "Cash", tall = v2(468, 340) })
+	text("Lead", "You still need", 22, { Position = o2(16, 12), Size = UDim2.new(1, -32, 0, 28), Fit = true, Parent = body })
+	new("Frame", "AmountRow", { Position = o2(16, 42), Size = UDim2.new(1, -32, 0, 88), Parent = body }, {
+		K.list("X", 12, "Center", "Center"),
+		icon("Icon", "Cash", { Size = o2(76, 76), LayoutOrder = 1 }),
+		text("Amount", "$0", 56, { Size = o2(0, 76), AutomaticSize = Enum.AutomaticSize.X, TextColor3 = K.MONEY, LayoutOrder = 2 }),
+	})
+	text("Ask", "Do you want to buy more cash?", 22, { Position = o2(16, 134), Size = UDim2.new(1, -32, 0, 28), Fit = true, Parent = body })
+	K.button("NoButton", "NO THANKS", "Grey", { AnchorPoint = v2(0, 1), Position = UDim2.new(0, 14, 1, -14), Size = UDim2.new(0.5, -20, 0, 74), Parent = body }, { size = 28 })
+	K.button("YesButton", "BUY CASH", "Green", { AnchorPoint = v2(1, 1), Position = UDim2.new(1, -14, 1, -14), Size = UDim2.new(0.5, -20, 0, 74), Parent = body }, { size = 28 })
+end
+
+-- What every weather event does, opened from the event timer and the forecast board. The rows sort themselves by time.
+local function events(gui)
+	local _, body = K.window(gui, "EventsModal", "Events", { theme = "Blue", w = 640, h = 536, icon = "Weather_GoldenStorm", short = v2(812, 346), tall = v2(468, 606) })
+	local list = K.scroll("List", "Y", { Position = o2(6, 2), Size = UDim2.new(1, -12, 1, -8), Parent = body }, K.grid(UDim2.new(1, -4, 0, 104), 8, { S = { CellSize = UDim2.new(0.5, -6, 0, 122) }, T = { CellSize = UDim2.new(1, -4, 0, 122) } }), K.pad(6, 6, 6, 6))
+	for i, id in { "Blizzard", "BloodMoon", "GoldenStorm", "Boss" } do
+		local row = K.chip(id, { Size = o2(600, 104), LayoutOrder = i, Parent = list }, {
+			icon("Icon", "Weather_" .. id, { AnchorPoint = v2(0, 0.5), Position = UDim2.new(0, 10, 0.5, 0), Size = o2(76, 76) }),
+			text("Title", "EVENT", 24, { Position = o2(96, 6), Size = UDim2.new(1, -206, 0, 30), TextXAlignment = K.LEFT, Fit = true }),
+			text("When", "IN 0:00", 20, { AnchorPoint = v2(1, 0), Position = UDim2.new(1, -12, 0, 6), Size = o2(94, 30), TextXAlignment = K.RIGHT, TextColor3 = K.MUTED, Fit = true }),
+			text("How", "What it does", 17, { Position = o2(96, 36), Size = UDim2.new(1, -108, 0, 36), S = { Size = UDim2.new(1, -108, 0, 50) }, T = { Size = UDim2.new(1, -108, 0, 50) }, TextXAlignment = K.LEFT, TextWrapped = true }),
+			text("Goal", "Goal", 17, { AnchorPoint = v2(0, 1), Position = UDim2.new(0, 96, 1, -6), Size = UDim2.new(1, -108, 0, 24), TextXAlignment = K.LEFT, TextColor3 = K.GOLD, Fit = true }),
+		}, 0)
+		row.Corner.CornerRadius = UDim.new(0, 14)
+	end
+end
+
 local function forge(gui)
 	local _, body = K.window(gui, "MutationForgeModal", "Mutation Forge", { theme = "Blue", w = 800, h = 570, icon = "Shard", short = v2(812, 380), tall = v2(468, 740) })
 	K.chip("Shards", { Position = o2(12, 10), Size = o2(150, 58), S = { Position = o2(12, 6) }, Parent = body }, {
@@ -171,22 +201,28 @@ local function settings(gui)
 	end
 end
 
--- Small banner at the top (UIReferences/02). It is not a screen: the player keeps playing under it.
+-- Small banner at the top (UIReferences/02): something to buy, or a gift or quest to claim. It is not a screen: the player
+-- keeps playing under it.
 local function newDummy(gui)
-	local main, body, header = K.window(gui, "NewDummyUnlockedModal", "NEW DUMMY UNLOCKED!", { theme = "Purple", w = 470, h = 204, short = v2(470, 200), tall = v2(462, 204) })
+	local main, body, header = K.window(gui, "NewDummyUnlockedModal", "NEW DUMMY UNLOCKED!", { theme = "Purple", w = 400, h = 128, short = v2(400, 128), tall = v2(400, 128) })
 	main:SetAttribute("Banner", true) -- drawn at the HUD's scale instead of filling the screen
 	main.AnchorPoint, main.Position = K.UP, UDim2.new(0.5, 0, 0, 6)
-	header.Title.Limit.MaxTextSize = 24
-	header.Title.Limit:SetAttribute("Size", 24)
-	new("Frame", "Portrait", { Position = o2(12, 12), Size = o2(96, 96), BackgroundColor3 = K.WHITE, Parent = body }, {
+	header.Size = UDim2.new(1, 0, 0, 40)
+	header.Title.Position, header.Title.Size = o2(14, 0), UDim2.new(1, -76, 1, -4)
+	header.Title.Limit.MaxTextSize = 20
+	header.Title.Limit:SetAttribute("Size", 20)
+	body.Position, body.Size = o2(0, 40), UDim2.new(1, 0, 1, -40)
+	local close = header.CloseButton -- as big as a thumb needs, so it stands out over the corner
+	close.AnchorPoint, close.Position, close.Size, close.ZIndex = v2(1, 0), UDim2.new(1, 12, 0, -6), o2(56, 52), 2
+	close.Parent = main
+	new("Frame", "Portrait", { Position = o2(10, 8), Size = o2(64, 64), BackgroundColor3 = K.WHITE, Parent = body }, {
 		K.corner(12), K.border(3), K.grad(rgb(122, 204, 255), rgb(42, 142, 238)), icon("Icon", "Dummy_02_StoneGolem", { AnchorPoint = K.MID, Position = s2(0.5, 0.5), Size = s2(0.9, 0.9) }),
 	})
-	text("Lead", "YOU CAN NOW BUY", 17, { Position = o2(120, 14), Size = o2(188, 22), TextXAlignment = K.LEFT, Fit = true, Parent = body })
-	text("NameLabel", "Stone Golem Dummy", 23, { Position = o2(120, 38), Size = o2(188, 30), TextXAlignment = K.LEFT, TextColor3 = rgb(120, 194, 255), Fit = true, Parent = body })
-	icon("CashIcon", "Cash", { Position = o2(118, 72), Size = o2(36, 36), Parent = body })
-	text("Price", "$250", 25, { Position = o2(158, 72), Size = o2(150, 36), TextXAlignment = K.LEFT, TextColor3 = K.MONEY, Fit = true, Parent = body })
-	K.button("BuyButton", "BUY", "Green", { AnchorPoint = v2(1, 0), Position = UDim2.new(1, -12, 0, 38), Size = o2(138, 64), Parent = body }, { size = 30 })
-	new("Frame", "Timer", { AnchorPoint = v2(0.5, 1), Position = UDim2.new(0.5, 0, 1, -8), Size = UDim2.new(1, -28, 0, 9), BackgroundColor3 = K.INK, Parent = body }, {
+	text("NameLabel", "Stone Golem Dummy", 20, { Position = o2(84, 6), Size = o2(192, 34), TextXAlignment = K.LEFT, TextWrapped = true, TextColor3 = rgb(120, 194, 255), Fit = true, Parent = body })
+	icon("CashIcon", "Cash", { Position = o2(82, 42), Size = o2(30, 30), Parent = body })
+	text("Price", "$250", 22, { Position = o2(116, 42), Size = o2(160, 30), TextXAlignment = K.LEFT, TextColor3 = K.MONEY, Fit = true, Parent = body })
+	K.button("BuyButton", "BUY", "Green", { AnchorPoint = v2(1, 0), Position = UDim2.new(1, -12, 0, 16), Size = o2(104, 56), Parent = body }, { size = 26 })
+	new("Frame", "Timer", { AnchorPoint = v2(0.5, 1), Position = UDim2.new(0.5, 0, 1, -5), Size = UDim2.new(1, -24, 0, 6), BackgroundColor3 = K.INK, Parent = body }, {
 		K.round(), new("Frame", "Fill", { Size = s2(1, 1), BackgroundColor3 = rgb(255, 160, 50) }, { K.round() }),
 	})
 end
@@ -225,7 +261,7 @@ end
 return function()
 	local gui = K.gui("ModalsGui", 30)
 	K.dim(gui)
-	for _, build in { giftMenu, offline, streak, playtime, bounties, forge, rebirth, settings, newDummy } do
+	for _, build in { giftMenu, offline, streak, playtime, bounties, needCash, events, forge, rebirth, settings, newDummy } do
 		build(gui)
 	end
 	for _, d in gui:GetChildren() do

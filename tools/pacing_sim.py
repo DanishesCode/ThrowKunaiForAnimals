@@ -18,16 +18,18 @@ A=[ [(3,C),(4,C),(4,C),(6,U),(7,U),(8,U),(14,Ra),(17,Ra)],
 sizes=[1,1.5,2.25,3.4,5,7.5,11,17]; sw=[1,.7,.25,.045,.004,.00018,4e-6,4.5e-8]
 muts=[1,1.5,2,2.5,3,5,10,20]; mw=[1,.10,.04,.015,.006,.002,.0005,.00005]
 faces={"N":range(1,7),"G":range(5,11),"R":range(11,21),"V":range(21,31),"X":range(31,41)} # X = Glitch
-KP=[("Rusty","N",0),("Bamboo","G",500),("Iron","GN",1000),("Leaf","RN",50e3),("Fang","RG",1e6),("Viper","VR",35e6),("Frost","VRN",1.2e9),("Tidal","VRG",13e9),("Storm","XVV",250e9),("Hex","VVRR",2.5e12),("Overdrive","XXVV",45e12),("Magma","XVVVR",550e12),("Dragonbone","XXXXX",1.2e15)]
-DP=[(3,0),(6,7.5e3),(12,90e3),(30,1.2e6),(60,18e6),(200,550e6),(1400,50e9),(15e3,650e9),(150e3,30e12),(5e6,400e12)]
-EP=[(8,0),(10,500e3),(12,250e6),(14,95e9),(16,25e12),(18,300e12),(20,900e12)]
-def sim(seed,K=KP,D=DP,E=EP,bm=bmin,An=A,maxmin=9000,train=.5,throwgap=19,rate=1.9,rebirth=False,hit=.85):
+KP=[("Rusty","N",0),("Bamboo","G",500),("Iron","GN",4e3),("Leaf","RN",50e3),("Fang","RG",350e3),("Viper","VR",10e6),("Frost","VRN",700e6),("Tidal","VRG",12e9),("Storm","XVV",180e9),("Hex","VVRR",4e12),("Overdrive","XXVV",40e12),("Magma","XVVVR",800e12),("Dragonbone","XXXXX",1.6e15)]
+DP=[(3,0),(8,2.5e3),(40,35e3),(75,4.5e6),(120,120e6),(200,6e9),(1500,120e9),(15e3,2e12),(150e3,20e12),(5e6,400e12)]
+EP=[(8,0),(10,15e3),(12,500e3),(14,300e6),(16,25e9),(18,350e9),(20,250e12)]
+def sim(seed,K=KP,D=DP,E=EP,bm=bmin,An=A,maxmin=9000,train=.5,throwgap=19,rate=1.9,rebirth=False,hit=.85,plan=None,pay=1):
+    # plan: {event: minute} buys each upgrade at that minute whatever it costs and returns the cash there was: that is its price
+    plan=dict(plan) if plan else None; found={}
     rnd=random.Random(seed)
     t=25.;rng=50.;cash=0.;k=d=e=0;rank=0
-    inc=[];times={};log=[];b=1;clock=throwgap;first=True;gift=False
+    inc=[];times={};log=[];b=1;clock=throwgap;first=True;gift=False;trained=False
     dt=5.
     while t<maxmin*60 and b<12:
-        t+=dt; mult=1+.5*rank
+        t+=dt; mult=(1+.5*rank)*pay
         cash+=sum(inc)*dt*mult
         if inc: rng+=D[d][0]*rate*train*dt*mult
         clock+=dt*((1-train) if inc else 1)*.85
@@ -38,6 +40,7 @@ def sim(seed,K=KP,D=DP,E=EP,bm=bmin,An=A,maxmin=9000,train=.5,throwgap=19,rate=1
                 m=min(inc)
                 if v>m: inc.remove(m);inc.append(v);cash+=m*30
                 else: cash+=v*30
+        if not trained and t>=70: trained=True; cash+=1000; rng+=100 # tutorial: 5 hits on the dummy
         if not gift and t>=180:
             gift=True; add(110); log.append((t/60,"gift: epic animal"))
         while clock>=throwgap:
@@ -52,7 +55,7 @@ def sim(seed,K=KP,D=DP,E=EP,bm=bmin,An=A,maxmin=9000,train=.5,throwgap=19,rate=1
             a=max(c,key=lambda a:a[0])
             L=sum(math.log10(rnd.choice(faces[x])) for x in K[k][1]); s=10**(.12*L)
             z=rnd.choices(sizes,[w*s**n for n,w in enumerate(sw)])[0]
-            if first: z=max(z,1.5); log.append((t/60,"first catch"))
+            if first: z=max(z,2.25); cash+=250; rng+=25; log.append((t/60,"first catch")) # Large at least, and the tutorial's first reward
             first=False
             add(a[0]*z*rnd.choices(muts,[w*s**(n/3) for n,w in enumerate(mw)])[0])
         while True:
@@ -61,9 +64,15 @@ def sim(seed,K=KP,D=DP,E=EP,bm=bmin,An=A,maxmin=9000,train=.5,throwgap=19,rate=1
             if d+1<len(D): o.append((D[d+1][1],"d"))
             if e+1<len(E): o.append((E[e+1][1],"e"))
             if not o: break
-            p,w=min(o)
-            if cash<p: break
-            cash-=p
+            if plan is not None:
+                n={"k":lambda:"kunai "+K[k+1][0],"d":lambda:"dummy%d"%(d+2),"e":lambda:"slots%d"%E[e+1][0]}
+                due=[w for _,w in o if plan.get(n[w](),9e9)*60<=t]
+                if not due: break
+                w=due[0]; found[n[w]()]=cash; cash=0
+            else:
+                p,w=min(o)
+                if cash<p: break
+                cash-=p
             if w=="k": k+=1; log.append((t/60,"kunai "+K[k][0]))
             if w=="d": d+=1; log.append((t/60,"dummy%d"%(d+1)))
             if w=="e": e+=1; log.append((t/60,"slots%d"%E[e][0]))
@@ -71,7 +80,7 @@ def sim(seed,K=KP,D=DP,E=EP,bm=bmin,An=A,maxmin=9000,train=.5,throwgap=19,rate=1
             cash=0;rng=50.;rank+=1;log.append((t/60,"REBIRTH%d"%rank))
         while b<12 and rng>=bm[b]:
             times[b]=t/60; log.append((t/60,"=="+R[b])); b+=1
-    return times,log
+    return (found,log) if plan is not None else (times,log)
 def med(n=9,**kw):
     ev={}
     for s in range(n):

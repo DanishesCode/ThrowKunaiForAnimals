@@ -240,10 +240,8 @@ function K.robux(name, price, props, size)
 end
 
 function K.gui(name, order, insets, enabled)
-	local old = game.StarterGui:FindFirstChild(name)
-	if old then
-		old:Destroy()
-	end
+	-- The saved screens have parts that were added by hand later (MainHUD's Hotbar), so nothing is replaced unasked.
+	assert(not game.StarterGui:FindFirstChild(name), name .. " exists: rename it first and compare")
 	return new("ScreenGui", name, {
 		DisplayOrder = order,
 		ScreenInsets = Enum.ScreenInsets[insets or "CoreUISafeInsets"],

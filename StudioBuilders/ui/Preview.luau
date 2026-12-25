@@ -198,7 +198,7 @@ function P.Kunais(g)
 	local t, list = g.Templates, g.Main.Body.Cards
 	local rows = {
 		{ "Celestial Kunai", "Exclusive", "Kunai_16_CelestialAngelic" }, { "Rusty Kunai", "Common", "Kunai_01_Rusty", "Grey", "EQUIP", { "Normal" } },
-		{ "Bamboo Kunai", "Common", "Kunai_02_Bamboo", "Blue", "EQUIPPED", { "Gold" } }, { "Iron Shinobi", "Common", "Kunai_03_IronShinobi", "Green", "$1,000", { "Gold", "Normal" } },
+		{ "Bamboo Kunai", "Common", "Kunai_02_Bamboo", "Blue", "EQUIPPED", { "Gold" } }, { "Iron Shinobi", "Common", "Kunai_03_IronShinobi", "Green", "$4,000", { "Gold", "Normal" } },
 		{ "Forest Leaf", "Uncommon", "Kunai_04_ForestLeaf", "Red", "$50K", { "Gold", "Gold" } }, { "Frost Shard", "Rare", "Kunai_07_FrostShard", "Red", "$9M", { "Gold", "Gold", "Gold", "Normal" } },
 		{ "Hex Shadow", "Epic", "Kunai_10_HexShadow", "Red", "$32T", { "Gold", "Gold", "Gold", "Gold", "Gold", "Normal" } }, { "Magma Core", "Legendary", "Kunai_12_MagmaCore", "Red", "$5.5Qa", {} },
 		{ "Astral Sovereign", "Cosmic", "Kunai_15_AstralSovereign", "Red", "86.5B RANGE", {} },
@@ -270,7 +270,6 @@ function P.Hud(state)
 		r.BottomLeft.RangeCounter.Value.Text = "5.2K"
 		if state == "train" then
 			top.GoalBanner.Visible, top.TrainingRangeBar.Visible = false, true
-			r.LeftStack.RangeX2Btn.Visible = true
 			top.TrainingRangeBar.RangeText.Text = 'RANGE: <font color="#FF6262">5.2K</font>'
 			top.TrainingRangeBar.NextText.Text = 'NEXT: <font color="#7AF060">SNOW</font>'
 			top.TrainingRangeBar.Progress.Label.Text, top.TrainingRangeBar.Progress.Fill.Size = "5.2K / 15K", UDim2.fromScale(0.35, 1)

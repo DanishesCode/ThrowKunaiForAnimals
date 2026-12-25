@@ -67,7 +67,7 @@ function H.Profile()
 	return {
 		Cash = 1250, Range = 5200, RangeCap = 0, LuckyThrows = 3, PaidLuckyThrows = 0, Shards = 40, DummyTier = 1, PlotSlots = 8, PlotTier = 0,
 		Kunais = { Kunai_01_Rusty = true, Kunai_02_Bamboo = true }, Equipped = "Kunai_02_Bamboo", Trail = "", Index = { Animal_Farm_Chick = 3, Animal_Farm_Pig = 1 },
-		Animals = {}, Boosts = {}, Passes = {}, DiceUpgrades = { Rainbow = 0, Void = 0, Glitch = 0, Extra = 0 }, Rebirths = 0, Playtime = { PackEnds = workspace:GetServerTimeNow() + 80000 },
+		Animals = {}, Boosts = {}, Passes = {}, DiceUpgrades = { Rainbow = 0, Void = 0, Glitch = 0, Extra = 0 }, Rebirths = 0, Playtime = { StarterEnds = workspace:GetServerTimeNow() + 80000 },
 		Settings = { Music = 0.6, SFX = 1, UI = 1, ReducedMotion = false, HideOthersVFX = false },
 	}
 end

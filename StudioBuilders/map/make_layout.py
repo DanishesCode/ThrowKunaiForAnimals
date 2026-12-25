@@ -159,7 +159,7 @@ SHOP = {   # name: (x, z, yaw)
     "FreeGift": (36, 46, 180),              # the page says X 27: moved 9 right, clear of Plot 3's dummy at (20, 47)
     "MutationForge": (-137.5, 40, 270), "MasterYeti": (-133, 27, 250), "AFKTorii": (-141, 66, 270),
     "BountyHunter": (-139, 92, 270),
-    "TopMoney": (141, 34, 90), "BiggestRange": (141, 56, 90), "LuckiestCatch": (141, 78, 90),
+    "TopMoney": (141, 23, 90), "BiggestRange": (141, 40, 90), "LuckiestCatch": (141, 57, 90), "LongestPlaytime": (141, 74, 90),
 }
 
 
@@ -198,7 +198,7 @@ group("Hub/Shops", PLAIN, [
     marker("col", "MasterYeti", (-133, 5, 27), size=(7, 10, 5), yaw=250, path="Collision"),
     marker("col", "BountyHunter", (-139, 3.25, 92), size=(4, 6.5, 3), yaw=270, path="Collision"),
 ])
-_lb = ("TopMoney", "BiggestRange", "LuckiestCatch")
+_lb = ("TopMoney", "BiggestRange", "LuckiestCatch", "LongestPlaytime")
 group("Hub/Leaderboards", PLAIN, [it("Hub_Leaderboard_Frame", at(n), yaw=90, name=n) for n in _lb]
       + [marker("col", n, at(n, 8), size=(13, 16, 3), yaw=90, path="Collision") for n in _lb])
 
@@ -289,7 +289,7 @@ if not TEMP:
     ])
 
 # ---- anchors and triggers: they move with their objects ------------------------------------------------------
-group("Anchors", PLAIN, [marker("spawn", "Spawn", (0, 3, 40), size=(8, 1, 8))]
+group("Anchors", PLAIN, [marker("spawn", "Spawn", (0, 3, 20), size=(8, 1, 8))]
       + [marker("part", n, at(n), yaw=SHOP[n][2]) for n in ("KunaiShop", "SellStall", "ExclusiveKunai", "ExclusiveEgg", "FreeGift",
                                                            "MutationForge", "MasterYeti", "BountyHunter", "AFKTorii",
                                                            "WeatherBoard", "UpdateBoard")]

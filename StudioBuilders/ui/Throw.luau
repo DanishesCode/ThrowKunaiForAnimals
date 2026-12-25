@@ -175,7 +175,10 @@ return function()
 	new("Frame", "SweetRing", { AnchorPoint = K.MID, Position = s2(0.5, 0.5), Size = s2(0.56, 0.56), Parent = ring }, { K.round(), new("UIStroke", "Stroke", { Thickness = 9, Color = rgb(122, 240, 96), Transparency = 0.45 }) })
 	new("Frame", "ShrinkRing", { AnchorPoint = K.MID, Position = s2(0.5, 0.5), Size = s2(1, 1), ZIndex = 3, Parent = ring }, { K.round(), new("UIStroke", "Stroke", { Thickness = 6, Color = rgb(255, 214, 82) }) })
 	text("ClickLabel", "CLICK!", 40, { AnchorPoint = K.MID, Position = s2(0.5, 0.98), Size = s2(1.2, 0.26), Rotation = -5, TextColor3 = K.GOLD, Fit = true, ZIndex = 4, Parent = ring })
-	K.button("ExitBtn", "TAP TO EXIT", "Red", { AnchorPoint = v2(0.5, 1), Position = UDim2.new(0.5, 0, 1, -14), Size = o2(250, 60), S = { Position = UDim2.new(0.5, 0, 1, -6), Size = o2(210, 56) }, T = { Position = UDim2.new(0.5, 0, 1, -150), Size = o2(220, 56) }, Visible = false, Parent = ring.Parent }, { size = 26 })
+	local exit = K.button("ExitBtn", "TAP TO EXIT", "Red", { AnchorPoint = v2(0.5, 1), Position = UDim2.new(0.5, 0, 1, -14), Size = o2(250, 60), S = { Position = UDim2.new(0.5, 0, 1, -6), Size = o2(210, 56) }, T = { Position = UDim2.new(0.5, 0, 1, -150), Size = o2(220, 56) }, Visible = false, Parent = ring.Parent }, { size = 26 })
+	-- the tutorial's nudge out of training; the point of the arrow is its anchor
+	icon("Cursor", "Cursor", { AnchorPoint = v2(0.2, 0.12), Position = s2(0.85, 0.12), Size = o2(76, 76), S = { Size = o2(64, 64) }, T = { Size = o2(64, 64) }, Visible = false, ZIndex = 6, Parent = exit })
+	new("UIScale", "Press").Parent = exit.Cursor
 	local t = K.templates(qte)
 	new("Frame", "PerfectPop", { AnchorPoint = K.MID, Position = s2(0.52, 0.34), Size = o2(360, 76), S = { Size = o2(240, 50) }, T = { Size = o2(260, 54) }, Rotation = -5, Visible = false, Parent = t }, { pop(), text("Label", "PERFECT!", 60, { TextColor3 = K.GOLD, Fit = true }) })
 	new("Frame", "RangePop", { AnchorPoint = K.MID, Position = s2(0.52, 0.26), Size = o2(220, 44), S = { Size = o2(160, 32) }, T = { Size = o2(170, 34) }, Visible = false, Parent = t }, {

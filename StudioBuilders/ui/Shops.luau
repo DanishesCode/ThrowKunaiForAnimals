@@ -58,6 +58,7 @@ function M.KunaiShop()
 	icon("Die", "Die_Normal", { Size = o2(24, 24), Visible = false, Parent = t })
 	text("OddsSection", "SIZE", 21, { Size = UDim2.new(1, 0, 0, 28), TextXAlignment = K.LEFT, TextColor3 = K.GOLD, Visible = false, Parent = t })
 	K.chip("OddsRow", { Size = UDim2.new(1, 0, 0, 42), Visible = false, Parent = t, Attr = { Panel = "KunaiOddsModal" } }, {
+		icon("Icon", "Egg_Shinobi", { AnchorPoint = v2(0, 0.5), Position = UDim2.new(0, 8, 0.5, 0), Size = o2(60, 60), Visible = false }), -- animals of an egg
 		text("Label", "Normal", 18, { Position = o2(12, 0), Size = UDim2.new(1, -250, 1, 0), TextXAlignment = K.LEFT, Fit = true }),
 		text("Old", "31.255%", 17, { AnchorPoint = v2(1, 0), Position = UDim2.new(1, -124, 0, 0), Size = UDim2.new(0, 112, 1, 0), TextXAlignment = K.RIGHT }),
 		text("New", "0%", 17, { AnchorPoint = v2(1, 0), Position = UDim2.new(1, -12, 0, 0), Size = UDim2.new(0, 108, 1, 0), TextXAlignment = K.RIGHT, TextColor3 = K.GOLD }),
@@ -127,7 +128,13 @@ function M.Drawer()
 		text("Title", "No animals yet!", 24, { Size = UDim2.new(1, 0, 0, 34), Fit = true }),
 		text("Sub", "Step on the launch strip and throw.", 18, { Position = o2(0, 36), Size = UDim2.new(1, 0, 0, 26), Fit = true, TextColor3 = K.MUTED }),
 	})
-	K.button("EquipBestButton", "EQUIP BEST", "Green", { AnchorPoint = v2(0.5, 1), Position = UDim2.new(0.5, 0, 1, -9), Size = UDim2.new(1, -18, 0, 62), S = { Size = UDim2.new(1, -18, 0, 57) }, Parent = panel }, { size = 28 })
+	K.button("EquipBestButton", "EQUIP BEST", "Green", { AnchorPoint = v2(0, 1), Position = UDim2.new(0, 9, 1, -9), Size = UDim2.new(1, -222, 0, 62), S = { Size = UDim2.new(1, -222, 0, 57) }, Parent = panel }, { size = 28 })
+	-- the way to the sell stall and the Mutation Forge
+	for _, b in { { "SellButton", "SELL", "Red", "Cash", 90, -115 }, { "MutateButton", "MUTATE", "Purple", "Shard", 98, -9 } } do
+		local button = K.button(b[1], "", b[3], { AnchorPoint = v2(1, 1), Position = UDim2.new(1, b[6], 1, -9), Size = o2(b[5], 62), S = { Size = o2(b[5], 57) }, Parent = panel }, { size = 20 })
+		icon("Icon", b[4], { AnchorPoint = K.UP, Position = UDim2.new(0.5, 0, 0, 2), Size = o2(30, 30), Parent = button.Face })
+		text("Label", b[2], 20, { AnchorPoint = v2(0, 1), Position = UDim2.new(0, 4, 1, -1), Size = UDim2.new(1, -8, 0, 24), Fit = true, Parent = button.Face })
+	end
 	K.button("CloseButton", ">", "Red", { AnchorPoint = v2(1, 0.5), Position = UDim2.new(1, -402, 0.5, 30), Size = o2(58, 58), Parent = root }, { size = 32, plain = true })
 
 	local up = K.button("MoneyX2Button", "", "Green", { AnchorPoint = v2(1, 0), Position = UDim2.new(1, -402, 0, 10), Size = o2(118, 126), S = { Size = o2(100, 104), Position = UDim2.new(1, -402, 0, 8) }, T = { Size = o2(84, 104) }, Parent = root }, { corner = 14 })

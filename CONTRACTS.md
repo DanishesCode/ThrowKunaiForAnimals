@@ -9,7 +9,8 @@ To change a contract, ask the lead. Never change one silently.
 - **First throw by about 10 s**, reveal finished by about 25 s for a new player.
 - **Prices:** Bamboo $500, Iron $1,000. **Savanna** unlocks at 1.5K Range. **Index total** is 104.
 - **Robux prices:** normal-looking numbers ending in 5 or 9 (user, 2026-12-23), not the odd Throw Axe ones. Change both `ShopConfig.Robux` and the live product; the 2x CLAIM button shows no price.
-- **Pace:** fast and rewarding for the first 20 minutes (something new every 1-5 minutes), then linear: something new every 5-20 minutes up to the last biome, no walls. Check price changes with `python tools/pacing_sim.py`.
+- **Pace:** very easy at the start (about one unlock a minute for the first 15 minutes), then harder: waits grow slowly to about an hour at the end, no sudden walls; the last biome after about 13 hours of play. Kunai prices, dummies and plot slots are tuned together: check changes with `python tools/pacing_sim.py` (NO REBIRTH while it is off).
+- **Offline earnings** pay `RetentionConfig.Offline.Share` (25%) of the plot income, up to 8 hours (VIP 12).
 - **SFX** use `Sound` + `SoundGroup` (pooled). The Esc ding uses the Audio API, as its skill ships it.
 - **Kid-friendly only (user's rule).** Nothing sexual, suggestive, gory, hateful or otherwise inappropriate in any picture, model, sound, name or text. Look at every picture and listen to or read the title of every sound before it is used; anything doubtful is dropped, not reworded. Only the lead uploads, after looking at each file.
 - Never publish the game. Never invent an asset id: unknown ids are `"rbxassetid://0"` with a `-- TODO asset` comment and a row in `Exports/asset_ids.json`.
@@ -39,7 +40,7 @@ Paths starting with a Roblox service are places in the open Studio place. The re
 - Hub ground top at `Y = 0`, `X -144..144`, `Z 12..120`, checker walls 15 high with terraces around it.
 - Launch strip: `X -45..45`, `Z 0..12`, top at `Y = 0`, flush with the lawn. Players throw toward `-Z`.
 - Corridor: `X -45..45`, floor top at `Y = -28`. Biome `i` (1..12) covers `Z = -120*(i-1)` to `-120*i`. Rims at `Y = 15` (lane walls 43 high), 40 studs wide on each side.
-- Spawn: `(0, 3, 40)` facing `-Z`.
+- Spawn: `(0, 3, 20)` facing `-Z`, a few steps from the throwing strip.
 - 5 plots, 48 x 48, in one row along the back wall, gates facing `-Z`: centres `X = -110, -55, 0, 55, 110`, `Z = 90`. **Server size is 5.**
 - Hub objects: never write a position in code. Read `Map.Anchors.<Name>` through `Shared.MapAnchors`, which waits for it. Positions are in the layout page.
 - **The hub layout is 1 to 1 with Throw Axe (user's decision): `StudioBuilders/map/THROW_AXE_LAYOUT.md` replaces the hub positions below. 5 plots, 5 players per server.**
@@ -87,6 +88,7 @@ Configs return arrays in progression order plus a `ById` map. Money and Range ar
 ### Hooks between SA-1 and SA-7
 - Currencies: `Cash, Range, LuckyThrows, Shards`.
 - SA-1 fires (`Shared/Signal`): `EconomyShopService.CurrencyChanged(player, currency, delta, balance, reason)`, `EconomyShopService.PurchaseGranted(player, productKey, robux)`, `ThrowService.Caught(player, {animalId, sizeSteps, mutation, luck, lucky, uid})`, `DummyTrainingService.Hit(player, isPerfect)`, `PlotService.Placed(player, uid)`.
+- **Spawn:** a player with at least one throw (`Stats.Throws > 0`) spawns and respawns at the gate of the own plot (`PlotConfig.GateZ`), looking at the animals; a new player starts at the `SpawnLocation`. `PlotService` moves the character and sets its attribute `AtPlot`; `PlotPlacementController` turns the camera.
 - SA-1 provides `PlotService.GiveAnimal(player, animalId, {Size, Mutation}) -> uid`. Server only, never reachable from a remote.
 - SA-7 sets player attributes from the server: `InTutorial`, `FrenzyUntil` (unix time), `LuckMult`, `CashMult`, `RangeMult`. SA-1 treats a missing one as 1 (or 0 for `FrenzyUntil`), clamps it to a sane maximum, and feeds `LuckMult` and the Frenzy die into `Odds` so shown odds match the roll.
 - SA-7 provides `WeatherEventService.Get()` and `WeatherEventService.SpawnMods(animalDef, biomeWeight) -> number, forcedMutation?`, where `biomeWeight` is the sum of that biome's own `SpawnWeight`s before mods.
@@ -108,9 +110,9 @@ Typed wrapper: `Net.Event(name)`, `Net.Function(name)`; server handlers get type
 
 ### Payloads and the shared client profile
 - `Shared/ClientProfile` (SA-1) is the only listener to `ProfileInit` and `ProfilePatch`. API: `Get()`, `WaitForLoaded()`, `Observe(path, fn) -> disconnect`, which also calls `fn` once with the current value. Every controller reads the profile through it.
-- `CorridorAnimals`: `{kind = "full", list}` on join or request, then `{kind = "delta", add, remove, move}`. Each animal is `{uid, id, x, z, yaw, mutation?}`. The client asks for the full list when its controller starts, so late joiners never miss it.
+- `CorridorAnimals`: `{kind = "full", list}` on join or request, then `{kind = "delta", add, remove, move}`. Each animal is `{uid, id, x, z, yaw, tx, tz, t0, t1, speed, stopAt, stopFor, bend, turns, phase, held?, mutation?}`; `RangeMath.WalkerPosition` turns that into a place. The client asks for the full list when its controller starts, so late joiners never miss it.
 - `SpectateThrow`: `{userId, throwId, kunaiId, animalId, targetUid, targetPos, sizeSteps, mutation?}`.
-- `QTEStart`: `{qteId, startsAt, duration, sweetFrom, sweetTo}` in `workspace:GetServerTimeNow()` time. `DummyQTE.clientTime` uses the same clock; the server clamps it by ping.
+- `QTEStart`: `{qteId, startsAt, duration, sweetFrom, sweetTo}` in `workspace:GetServerTimeNow()` time. `DummyQTE.clientTime` uses the same clock; the server clamps it by ping. During the tutorial's Train step a ring comes with the first hit and again whenever none is running; otherwise after `GameConfig.QTE.MinHits` to `MaxHits` hits.
 - `DummyHit` answers with `{gain, perfect}` so range pops show the real number.
 - `ThrowResult.first = true` on the player's first ever throw.
 
@@ -135,7 +137,7 @@ The server decides the throw result before any cutscene plays, saves it at once,
 - Aim mode always has a visible `ExitAimButton` of at least 44 px.
 - Font: Fredoka One. Ink `#141122`. Text at least 12 px, touch targets at least 44 px. Check 1920x1080, 667x375 and 390x844.
 - Every button gets its silent hover (grow, icon tilt, light) and press from `HUDController.Feel`, bound once for all guis, clones included. Do not add other hover tweens or a second UIScale on a button. A button in a UIListLayout does not grow, or it pushes its neighbours.
-- One shared open/close path: `HUDController.OpenScreen(name)` / `CloseScreen(name)`; one modal at a time, none during the first 5 tutorial steps or a reveal.
+- One shared open/close path: `HUDController.OpenScreen(name)` / `CloseScreen(name)`; one modal at a time, none during the 3 tutorial steps (hunt, place, train) or a reveal.
 
 ## 9. Throw and reveal hooks
 SA-6 owns the timeline and fires named markers. SA-5 supplies the effects:
@@ -144,11 +146,18 @@ SA-6 owns the timeline and fires named markers. SA-5 supplies the effects:
 - `ctx`: `{throwId, origin, target, camera, kunaiId, step?, face?, rarity?, mutation?, size?}`
 - Extra `ctx` fields: `lucky` (true on a Lucky Throw), `kunai` (the moving Model or part, on every marker from WindUp to Contact), `luck` (number, for LuckMerge), `spectate` (true for another player's throw: 3D sound, no camera effects). A place can be a Vector3, CFrame, Attachment, BasePart or Model.
 - The dice are screen UI, as in Snipe an Animal: `ThrowStage` draws them in `AimingAndRevealOverlay.DiceView`. They tumble in and settle in one flat row (rows of 4 on an upright phone); each number flies to the Luck line while later dice still roll.
-- Bottom right of the HUD (`MainHUD.Root.BottomRight`): `EventTimer` on the line of the hotbar (next event and countdown, or the running event and its time left), `Offer` above it (`RetentionController.Offers`: icon, name and a tilted `R$` price with no card behind them; Starter Pack while it runs, the passes, Server Luck and the Celestial Kunai, only what the player does not own, another every minute). A pass opens Roblox's purchase window; the others hold random items, so they open the shop at their card with its ODDS button. Admin action `ShowOffer` = next one now.
+- Single Lucky Throw price: `LuckySingle1` / `2` / `3` = first, second, every later one (R$ 5 / 9 / 25), by `data.SingleThrows`. Buttons use the key `LuckyThrow1`; `ShopConfig.For(key, data)` picks the product on server and client. Packs do not count. `RetentionController.LuckyDeal` shows the rainbow price and `% OFF` tag at the top right while the next one is below the live price of `LuckySingle3`. The old product behind `LuckyThrow1` stays only for versions up to v190.
+- Timed luck: `data.Boosts.Luck` (2x, also free potions), `Luck3` = the time each ends. Add only through `Odds.AddLuck`: strongest first, weaker ones wait. `Odds.LuckNow` = multiplier now (times 2 in a server luck party); `Odds.SetupFor` rolls with it. Products `Luck2` / `Luck3` (Grant.Type `Luck`, 15 minutes, shop section `Luck`). Admin action `Luck3` = x3 for 1 minute.
+- Boost row: `HUDController.Boosts` shows each timed boost above Range (`BottomLeft.Boosts`: Luck, Party, Range, Cash) as icon, multiplier and time, no background; the name shows on hover or a tap. `Odds.OwnLuck(data)` = own luck and its end, `Odds.PartyEnds(player)`, `Odds.LuckNow` = both multiplied.
+- Load order (client `Main`, starts at game loaded, reads the screens from StarterGui): throw animations, starter kunai, aiming, reveal, dice and Farm animal cuts together with the HUD and top bar; sounds; first dummy, training and Bamboo kunai; then the windows. No loading screen (user's choice). `ReplicatedFirst.JoinView` shows the hub from above until the character is at its plot (or the HUD is there): without it the camera sits inside the floor, which is black. `MainHUD.Root` is saved hidden and `TopbarGui` disabled; `HUDController` shows both once they are laid out.
+- `Kit.gui` refuses to replace a saved screen: MainHUD has parts the builder does not (Hotbar, HotbarSlot, PlaceButton, corner positions). The builder file `HUD` returns one function that builds MainHUD AND TopbarGui; never loop over it.
+- Starter Pack button (`MainHUD.Root.LeftStack.Starter`, run by `RetentionController.StarterButton`): from the end of the tutorial for `Retention.StarterPack.Lasts` (3 days of real time, saved as `Playtime.StarterEnds`, so it survives a rejoin) or until bought. Rainbow border, breathing size, countdown tag; opens the shop at the pack.
+- Bottom right of the HUD (`MainHUD.Root.BottomRight`): `EventTimer` on the line of the hotbar (next event and countdown, or the running event and its time left), `Offer` above it (`RetentionController.Offers`: icon, name and a tilted `R$` price with no card behind them; the passes, x2 / x3 Luck, Server Luck and the Celestial Kunai, only what the player does not own, another every minute). A pass opens Roblox's purchase window; the others hold random items, so they open the shop at their card with its ODDS button. Admin action `ShowOffer` = next one now.
 - Bottom left: Range and Money with `Mult` beside each (`Economy.RangeMult` / `CashMult`, everything included). E on the Celestial Kunai's stand opens the purchase window, R its odds. Walk speed is 24 (`StarterPlayer.CharacterWalkSpeed`). `FriendBoost` under Money: +10% Luck and Cash per friend here, a tap opens the invite window (`RetentionController`).
 - On phones the offer hangs centred under the pet button, away from the jump button.
 - Opening the Roblox menu shows SEE YOU TOMORROW! (`RetentionController.ComeBack`: what a full absence pays, tomorrow's daily reward). Joining with offline earnings opens their window at once: `OfflineVaultService` sets the player attribute `OfflineWaiting` when it has counted them, after `PassesChecked` (`EconomyShopService`).
-- Rebirth (Shinobi Rank) is off: `RetentionConfig.RebirthOn = false` removes its menu row, goal, bonus and remote. Saved ranks stay. The player list shows `Caught` instead of `Rebirths`. When it is back on, the GiftMenu needs 70 more height.
+- Rebirth (Shinobi Rank) is off: `RetentionConfig.RebirthOn = false` removes its menu row, goal, bonus and remote. Saved ranks stay. When it is back on, the GiftMenu needs 70 more height.
+- The endless goals are off: `RetentionConfig.GoalsOn = false`. After the tutorial `GoalUpdate` is `{id = "Off"}`, the line at the top centre is hidden and `ClaimGoal` pays nothing. The tutorial still uses the line. Event rewards are separate and stay.
 - `ctx.origin`: ground point at the thrower's front foot for WindUp to Release; that die's or total's position for Lucky to LuckMerge. `ctx.target`: the animal, from Slice to EggOpen an invisible part in its place, and from SilhouetteRise the caught animal's Model.
 - `ctx.halves` (Slice) and `ctx.egg` (CoreDrop to EggOpen): the models, moved by `Anim.Hatch`; nil when an asset is missing (then dust, and the old orb). `ctx.bodyColor`: colours of the hit animal for its dust and cubes. `ctx.length`: seconds the odds tick (OddsRoll).
 - Assets: `Assets.AnimalCuts.<animal id>` with `CutFront` and `CutBack`, pivot as the animal's; `Assets.Props.Egg_Mystery` with `ShellTop`, `ShellBottom`; every other part of the egg is a spot and takes the rarity colour.
@@ -164,6 +173,13 @@ SA-6 owns the timeline and fires named markers. SA-5 supplies the effects:
 
 - `StarterGui.AdminMetricsGui`, opened from Settings > Admin Panel or with K. Tabs TESTS and METRICS. `AdminController` sends the `Action` attribute of the pressed button; `AdminService` holds the only list of allowed actions.
 - Reset and undo: `PlayerDataService.ResetProgress` / `RestoreProgress` run on `Releasing`, in the last save before the rejoin. The first old save stays in `data.AdminBackup` until it is restored. Receipts, passes, gifts, paid Lucky Throws and settings are never reset.
+- Bottom right offer while training: x2 Range pass, or for its owners a Range pack with its amount (`Card.Amount`, `Economy.PackAmount`). On wide screens it stands 102 px higher then, above Upgrade Dummy (`placeCorner`).
+- Player list (leaderstats): `Cash` and `Cash/s`, as text. On big screens it is off until the first Tab, because it opens by itself and covers Lucky Throw; on phones it is under Roblox's menu, Leaderboard (that also counts as MenuOpened, so the come-back pop-up shows behind it).
+- A window can open before `HUDController.Start` binds the screens (offline earnings): `bindGui` must not hide the open one, or only its dim stays.
+- Hub boards: TopMoney, BiggestRange, LuckiestCatch, LongestPlaytime (`data.Playtime.Total`, active seconds: idle and AFK Dojo time do not count).
 - `data.AdminUsed`: that profile no longer writes to the global leaderboards. Currency with reason `admin` is not sent to AnalyticsService.
 - Forced weather: Workspace attributes `ForcedWeather` and `ForcedWeatherUntil`, read by `RetentionConfig.WeatherAt`. Forced throw: `ThrowService.Next[player]`.
-- Onboarding metrics: `GoalChainService.StepDone` is counted as `ob:<step id>` on the day the player first joined.
+- **WATCH tab:** `Spectate {userId?}` (no id = list, 0 = stop) goes to `SpectateService`, which checks the owner and asks only the watched client (`SpectateFeed {on}`) for its camera (10 a second) and screen (changes, 0.4 s). The answers go to the owner only (`SpectateView`). `SpectateController` holds both ends, `ScreenReader` reads the UI, `ScreenMirror` redraws it. Text being typed is never sent; Roblox's own menus cannot be. It takes `PlayerLock` as "Spectate" and does not set `AdminUsed`. In Studio you can watch yourself. UI: `StudioBuilders/ui/Spectate.luau`.
+- Onboarding funnel (`GoalChainService.FUNNEL`, new players only, last step saved as `Goals.Funnel`): 1 Joined, 2 Threw, 3 Hunt, 4 Place, 5 StartTrain, 6 Train (tutorial done), 7 ThrewAgain, 8 Upgraded. Each goes to Roblox with the custom field "Tutorial v2" and fires `StepDone`, counted as `ob:<step id>` on the day the player first joined (`MetricsServer.ONBOARDING` lists the same ids).
+- Everyone starts with dummy 1 (`DummyTier = 1`).
+- Small banner (`HUDController.DummyBanner`, `NewDummyUnlockedModal`): playtime gifts and finished quests to claim (`RetentionController.claimOffer`), then a dummy or kunai to buy. One at a time, 12 s apart, only when `HUD.IsFree()`; the button's outline pulses in colour only.

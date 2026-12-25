@@ -27,12 +27,21 @@ local function slab(name, colors, at, props)
 	})
 end
 
+-- Every colour on `parent`; RetentionController's modules turn it.
+local function rainbow(parent, on, strength)
+	local colors = {}
+	for i = 0, 6 do
+		table.insert(colors, ColorSequenceKeypoint.new(i / 6, Color3.fromHSV(i / 6 % 1, strength, 1)))
+	end
+	new("UIGradient", "Rainbow", { Color = ColorSequence.new(colors), Enabled = on, Parent = parent })
+end
+
 local function pricePill(price, props)
 	props.BackgroundColor3 = K.INK
 	return new("Frame", "Price", props, {
 		K.round(), K.list("X", 4, "Center", "Center"),
 		icon("Coin", "Robux", { Size = s2(0.72, 0.72), SizeConstraint = Enum.SizeConstraint.RelativeYY, LayoutOrder = 1 }),
-		text("Label", tostring(price), 17, { Size = s2(0, 1), AutomaticSize = Enum.AutomaticSize.X, S = { TextSize = 15 }, T = { TextSize = 15 }, LayoutOrder = 2 }),
+		text("Label", tostring(price), 21, { Size = s2(0, 1), AutomaticSize = Enum.AutomaticSize.X, S = { TextSize = 19 }, T = { TextSize = 19 }, LayoutOrder = 2 }),
 	})
 end
 
@@ -62,8 +71,9 @@ local function corner(root)
 		new("Frame", "Art", { AnchorPoint = K.UP, Position = s2(0.5, 0), Size = s2(0.76, 0.76), SizeConstraint = Enum.SizeConstraint.RelativeYY, S = { Size = s2(0.7, 0.7) }, T = { Size = s2(0.7, 0.7) } }, {
 			icon("Icon", "Cash1", { AnchorPoint = K.MID, Position = s2(0.5, 0.5), Size = s2(0.96, 0.96), ZIndex = 2 }),
 		}),
-		text("Title", "Cash Stack", 28, { AnchorPoint = v2(0.5, 1), Position = s2(0.5, 1), Size = s2(1, 0.25), Fit = true, ZIndex = 3, S = { Size = s2(1, 0.31) }, T = { Size = s2(1, 0.31) } }),
-		text("Price", "R$ 25", 32, { AnchorPoint = K.MID, Position = s2(0.2, 0.56), Size = s2(0.56, 0.27), Rotation = -14, TextColor3 = rgb(255, 224, 64), Fit = true, ZIndex = 4, S = { Position = s2(0.26, 0.53), Size = s2(0.66, 0.24) }, T = { Position = s2(0.26, 0.53), Size = s2(0.66, 0.24) } }),
+		text("Title", "Cash Stack", 28, { AnchorPoint = v2(0.5, 1), Position = s2(0.5, 1), Size = s2(1, 0.25), Fit = true, ZIndex = 3, S = { Size = s2(0.86, 0.31) }, T = { Size = s2(0.86, 0.31) } }),
+		text("Amount", "+13.2K", 40, { AnchorPoint = v2(0.5, 1), Position = s2(0.5, 0.79), Size = s2(1, 0.3), TextColor3 = rgb(255, 98, 98), Fit = true, Visible = false, ZIndex = 4, S = { Position = s2(0.5, 0.76), Size = s2(1, 0.33) }, T = { Position = s2(0.5, 0.76), Size = s2(1, 0.33) } }), -- Range packs
+		text("Price", "R$ 25", 32, { AnchorPoint = K.MID, Position = s2(0.74, 0.14), Size = s2(0.56, 0.27), Rotation = 14, TextColor3 = rgb(255, 224, 64), Fit = true, ZIndex = 4, S = { Position = s2(0.6, 0.12), Size = s2(0.66, 0.24) }, T = { Position = s2(0.6, 0.12), Size = s2(0.66, 0.24) } }),
 	})
 	new("UIScale", "Pulse").Parent = slide.Card.Price
 
@@ -82,6 +92,22 @@ local function corner(root)
 			text("Title", "BLIZZARD", 25, { AnchorPoint = v2(1, 0.5), Position = UDim2.new(1, -162, 0.5, 0), Size = o2(196, 32), S = { Position = UDim2.new(1, -116, 0.5, 0), Size = o2(150, 28) }, T = { Position = UDim2.new(1, -122, 0.5, 0), Size = o2(160, 30) }, TextXAlignment = K.RIGHT, Fit = true }),
 		}),
 	})
+	-- the tap on the event timer: RetentionController lays it over the text that shows
+	new("TextButton", "EventInfo", { AnchorPoint = v2(1, 0.5), Position = UDim2.new(1, -12, 1, -24), Size = o2(230, 48), BackgroundTransparency = 1, Text = "", AutoButtonColor = false, ZIndex = 2, Parent = stack, S = { Size = o2(150, 56) }, T = { Size = o2(150, 56) } }, {
+		new("Frame", "Badge", { AnchorPoint = v2(0, 0.5), Position = s2(0, 0.5), Size = o2(28, 28), S = { Size = o2(22, 22) }, T = { Size = o2(22, 22) }, BackgroundColor3 = rgb(52, 140, 255) }, { K.round(), K.border(2.5), text("Label", "?", 20, { Size = s2(1, 1), Fit = true }) }),
+	})
+end
+
+-- The Starter Pack for new players, under Index (sideways and upright beside it). RetentionController.StarterButton runs it.
+local function starterButton(stack)
+	local holder = new("Frame", "Starter", { AnchorPoint = K.MID, Position = o2(60, 306), Size = o2(112, 112), S = { Position = o2(217, 39), Size = o2(78, 78) }, T = { Position = o2(227, 41), Size = o2(82, 82) }, Visible = false, Parent = stack }, {
+		new("UIScale", "Pulse"),
+		square("StarterBtn", "Starter", "StarterPack", "Purple", { o2(56, 56), o2(39, 39), o2(41, 41) }),
+		K.tag("Time", "2d 23h", rgb(226, 46, 56), { AnchorPoint = K.MID, Position = s2(0.5, 0.02), Size = o2(0, 26), S = { Size = o2(0, 22) }, T = { Size = o2(0, 22) }, ZIndex = 3 }, 16),
+	})
+	local border = holder.StarterBtn.Border
+	border.Color, border.Thickness = K.WHITE, 5
+	rainbow(border, true, 0.75)
 end
 
 return function()
@@ -94,13 +120,21 @@ return function()
 		S = { Position = UDim2.new(0.5, 0, 0, -10), Size = o2(470, 0) }, T = { Position = UDim2.new(0.5, 0, 0, 4), Size = o2(470, 0) },
 		Attr = { Dock = "Center", DockWidth = 244, DockWhen = "TrainingRangeBar" },
 	}, { K.list("Y", 18, "Center") }) -- 18: the TAP TO CLAIM tag hangs 10 below the goal line
-	local goal = new("TextButton", "GoalBanner", { Size = UDim2.new(1, 0, 0, 76), S = { Size = UDim2.new(1, 0, 0, 56) }, T = { Size = UDim2.new(1, 0, 0, 58) }, LayoutOrder = 1, Text = "", Active = false, Interactable = false, Parent = top }, {
+	local goal = new("TextButton", "GoalBanner", { Size = UDim2.new(1, 0, 0, 76), S = { Size = UDim2.new(1, 0, 0, 56) }, T = { Size = UDim2.new(1, 0, 0, 58) }, LayoutOrder = 1, Text = "", Active = false, Interactable = false, Visible = false, Parent = top }, {
 		text("Title", "HUNT YOUR FIRST ANIMAL!", 42, { Size = UDim2.new(1, 0, 0, 50), S = { Size = UDim2.new(1, 0, 0, 30) }, T = { Size = UDim2.new(1, 0, 0, 32) }, Fit = true }),
 	})
+	goal:SetAttribute("Off", true) -- until the server says there is a goal
 	new("Frame", "Progress", { AnchorPoint = K.UP, Position = UDim2.new(0.5, 0, 0, 53), Size = o2(260, 10), S = { Position = UDim2.new(0.5, 0, 0, 33), Size = o2(180, 8) }, T = { Position = UDim2.new(0.5, 0, 0, 35), Size = o2(200, 8) }, BackgroundColor3 = K.WELL, Visible = false, Parent = goal }, {
 		K.round(), K.border(2.5), new("Frame", "Fill", { Size = s2(0, 1), BackgroundColor3 = K.WHITE }, { K.round(), K.grad(rgb(255, 226, 104), rgb(255, 160, 32)) }),
 	})
-	K.tag("ClaimTag", "TAP TO CLAIM", rgb(66, 206, 40), { AnchorPoint = v2(0.5, 1), Position = UDim2.new(0.5, 0, 1, 10), Size = o2(0, 26), Visible = false, Parent = goal }, 17)
+	new("Frame", "ClaimTag", { AnchorPoint = v2(0.5, 1), Position = UDim2.new(0.5, 0, 1, 10), Size = o2(0, 42), S = { Size = o2(0, 32) }, T = { Size = o2(0, 32) }, AutomaticSize = Enum.AutomaticSize.X, BackgroundColor3 = rgb(66, 206, 40), Visible = false, Parent = goal }, {
+		K.round(), K.border(2.5), K.pad(14, 0), K.list("X", 6, "Center", "Center"),
+		text("Label", "CLAIM", 26, { Size = s2(0, 1), AutomaticSize = Enum.AutomaticSize.X, LayoutOrder = 1, S = { TextSize = 19 }, T = { TextSize = 19 } }),
+		icon("CashIcon", "Cash", { Size = o2(36, 36), LayoutOrder = 2, S = { Size = o2(28, 28) }, T = { Size = o2(28, 28) } }),
+		text("Cash", "$250", 28, { Size = s2(0, 1), AutomaticSize = Enum.AutomaticSize.X, LayoutOrder = 3, TextColor3 = rgb(255, 236, 90), S = { TextSize = 21 }, T = { TextSize = 21 } }),
+		icon("ThrowIcon", "LuckyThrow", { Size = o2(36, 36), LayoutOrder = 4, S = { Size = o2(28, 28) }, T = { Size = o2(28, 28) } }),
+		text("Throws", "x1", 28, { Size = s2(0, 1), AutomaticSize = Enum.AutomaticSize.X, LayoutOrder = 5, TextColor3 = rgb(255, 236, 90), S = { TextSize = 21 }, T = { TextSize = 21 } }),
+	})
 
 	new("Frame", "TrainingRangeBar", { Size = UDim2.new(1, 0, 0, 112), S = { Size = UDim2.new(1, 0, 0, 74) }, T = { Size = UDim2.new(1, 0, 0, 84) }, LayoutOrder = 2, Visible = false, Parent = top }, {
 		text("RangeText", 'RANGE: <font color="#FF6262">0</font>', 46, { AnchorPoint = K.UP, Position = s2(0.5, 0), Size = s2(1, 0.45), S = { Size = UDim2.new(0, 155, 0.45, 0) }, RichText = true, Fit = true }),
@@ -113,42 +147,55 @@ return function()
 	})
 
 	-- left and right buttons
-	new("Frame", "LeftStack", { Position = UDim2.new(0, 8, 0.5, -167), Size = o2(112, 350), S = { Position = o2(8, 76), Size = o2(78, 250) }, T = { Position = UDim2.new(0, 8, 0.38, 0), Size = o2(82, 260) }, Parent = root }, {
+	new("Frame", "LeftStack", { Position = UDim2.new(0, 8, 0.5, -235), Size = o2(112, 350), S = { Position = o2(8, 64), Size = o2(250, 80) }, T = { Position = UDim2.new(0, 8, 0.38, -26), Size = o2(260, 82) }, Parent = root }, {
 		square("ShopBtn", "Shop", "Shop", "Dark", { o2(56, 56), o2(39, 39), o2(41, 41) }),
-		square("IndexBtn", "Index", "Index", "Dark", { o2(56, 175), o2(39, 124), o2(41, 130) }),
-		square("RangeX2Btn", "2x Range", "RangeX2", "Purple", { o2(44, 291), o2(34, 210), o2(34, 219) }, { Size = o2(88, 106), S = { Size = o2(68, 80) }, T = { Size = o2(68, 82) }, Visible = false }),
+		square("IndexBtn", "Index", "Index", "Dark", { o2(56, 175), o2(124, 39), o2(130, 41) }),
 	})
-	local x2 = root.LeftStack.RangeX2Btn.Face
-	x2.Icon.Size = s2(0.54, 0.54)
-	x2.Label.Position, x2.Label.Size = s2(0.5, 0.75), UDim2.new(1, 0, 0.27, 0)
-	pricePill(135, { AnchorPoint = v2(0.5, 1), Position = UDim2.new(0.5, 0, 1, -3), Size = UDim2.new(1, -8, 0.22, 0), BackgroundTransparency = 0.2, Parent = x2 })
-	new("Frame", "RightStack", { AnchorPoint = v2(1, 0), Position = UDim2.new(1, -8, 0.5, -167), Size = o2(112, 220), S = { Position = UDim2.new(1, -8, 0, 76), Size = o2(78, 150) }, T = { Position = UDim2.new(1, -8, 0.38, 0), Size = o2(82, 160) }, Parent = root }, {
+	starterButton(root.LeftStack)
+	new("Frame", "RightStack", { AnchorPoint = v2(1, 0), Position = UDim2.new(1, -8, 0.5, -235), Size = o2(112, 220), S = { Position = UDim2.new(1, -8, 0, 64), Size = o2(78, 150) }, T = { Position = UDim2.new(1, -8, 0.38, -26), Size = o2(82, 160) }, Parent = root }, {
 		square("MyAnimalsBtn", nil, "MyAnimals", "Cyan", { o2(56, 56), o2(39, 39), o2(41, 41) }),
 	})
 
 	-- Lucky Throw: purple bar, price pill over its lower edge, small Details button. Phones move it up into the top bar row.
 	local lucky = new("Frame", "LuckyThrowWidget", {
-		AnchorPoint = v2(1, 0), Position = UDim2.new(1, -8, 0, 14), Size = o2(204, 120), Parent = root, Attr = { Dock = "Right" },
+		AnchorPoint = v2(1, 0), Position = UDim2.new(1, -8, 0, 18), Size = o2(204, 120), Parent = root, Attr = { Dock = "Right" },
 		S = { Position = UDim2.new(1, -8, 0, 4), Size = o2(148, 112) }, T = { Position = UDim2.new(1, -8, 0, 160), Size = o2(148, 112) },
 	})
-	local buy = slab("BuyButton", K.Icons.Roles.Purple, { x = 1, y = 6, size = o2(186, 44), phone = o2(144, 32) }, { Size = UDim2.new(1, 0, 0, 62), S = { Size = UDim2.new(1, 0, 0, 56) }, T = { Size = UDim2.new(1, 0, 0, 56) }, Parent = lucky })
+	local buy = slab("BuyButton", K.Icons.Roles.Purple, { x = 1, y = 6, size = o2(186, 44), phone = o2(144, 32) }, { Size = UDim2.new(1, 0, 0, 62), S = { Position = o2(0, 9), Size = UDim2.new(1, 0, 0, 56) }, T = { Size = UDim2.new(1, 0, 0, 56) }, Parent = lucky })
 	text("Label", "LUCKY THROW", 21, { Position = o2(40, 0), Size = UDim2.new(1, -52, 1, 0), S = { Position = o2(33, 0), Size = UDim2.new(1, -37, 1, 0) }, T = { Position = o2(33, 0), Size = UDim2.new(1, -37, 1, 0) }, Fit = true, Parent = buy.Face })
-	pricePill(13, { AnchorPoint = K.UP, Position = UDim2.new(0.56, 0, 0, 42), Size = o2(74, 25), S = { Position = UDim2.new(0.58, 0, 0, 33), Size = o2(56, 21) }, T = { Position = UDim2.new(0.58, 0, 0, 33), Size = o2(56, 21) }, ZIndex = 2, Parent = buy })
-	local clover = new("Frame", "Clover", { AnchorPoint = K.MID, Position = o2(32, 26), Size = o2(62, 62), S = { Position = o2(20, 22), Size = o2(42, 42) }, T = { Position = o2(20, 22), Size = o2(42, 42) }, Parent = lucky }, {
+	pricePill(13, { AnchorPoint = K.UP, Position = UDim2.new(0.56, 0, 0, 42), Size = o2(86, 28), S = { Position = UDim2.new(0.58, 0, 0, 33), Size = o2(68, 24) }, T = { Position = UDim2.new(0.58, 0, 0, 33), Size = o2(68, 24) }, ZIndex = 2, Parent = buy })
+	-- The first single throws are cheaper (LuckyDeal): a rainbow price and how much is off, on the bar's top corner.
+	rainbow(buy.Price.Coin, false, 0.5)
+	rainbow(buy.Price.Label, false, 0.5)
+	K.tag("Off", "80% OFF", rgb(226, 46, 56), { AnchorPoint = K.MID, Position = UDim2.new(1, -42, 0, 3), Size = o2(0, 23), S = { Position = UDim2.new(1, -42, 0, 4), Size = o2(0, 20) }, T = { Position = UDim2.new(1, -42, 0, 4), Size = o2(0, 20) }, Rotation = 5, Visible = false, ZIndex = 4, Parent = buy }, 16)
+	local clover = new("Frame", "Clover", { AnchorPoint = K.MID, Position = o2(32, 26), Size = o2(62, 62), S = { Position = o2(20, 31), Size = o2(42, 42) }, T = { Position = o2(20, 22), Size = o2(42, 42) }, Parent = lucky }, {
 		K.burst(1, 0.45, 12), icon("Icon", "LuckyThrow", { Size = s2(1, 1) }),
 	})
 	clover.Burst.Size = s2(1.55, 1.55)
 	K.tag("Count", "x3", rgb(226, 46, 56), { AnchorPoint = K.MID, Position = s2(0.2, 0.95), Size = o2(0, 22), Visible = false, Parent = clover }, 15)
-	local details = slab("DetailsButton", K.Icons.Roles.Blue, { x = 0.5, y = 0, size = o2(88, 26), phone = o2(68, 21) }, { AnchorPoint = K.UP, Position = UDim2.new(0.56, 0, 0, 69), Size = o2(110, 56), S = { Position = UDim2.new(0.58, 0, 0, 56), Size = o2(96, 56) }, T = { Position = UDim2.new(0.58, 0, 0, 56), Size = o2(96, 56) }, Parent = lucky })
+	local details = slab("DetailsButton", K.Icons.Roles.Blue, { x = 0.5, y = 0, size = o2(88, 26), phone = o2(68, 21) }, { AnchorPoint = K.UP, Position = UDim2.new(0.56, 0, 0, 69), Size = o2(110, 56), S = { Position = UDim2.new(0.58, 0, 0, 65), Size = o2(96, 56) }, T = { Position = UDim2.new(0.58, 0, 0, 56), Size = o2(96, 56) }, Parent = lucky })
 	text("Label", "DETAILS", 18, { Fit = true, Parent = details.Face })
 
 	-- Counters: plain text. On touch they sit just right of the resting thumbstick; sideways
 	-- above the line of the hotbar, which reaches that far with every slot filled.
-	local low = new("Frame", "BottomLeft", { AnchorPoint = v2(0, 1), Position = UDim2.new(0, 12, 1, -10), Size = o2(420, 168), S = { Position = UDim2.new(0, 138, 1, -64), Size = o2(230, 156) }, T = { Position = UDim2.new(0, 138, 1, -8), Size = o2(230, 156) }, Parent = root }, { K.list("Y", 4, "Left", "Bottom") })
+	local low = new("Frame", "BottomLeft", { AnchorPoint = v2(0, 1), Position = UDim2.new(0, 12, 1, -10), Size = o2(420, 168), S = { Position = UDim2.new(0, 8, 1, -98), Size = o2(230, 156) }, T = { Position = UDim2.new(0, 8, 1, -310), Size = o2(230, 156) }, Parent = root }, { K.list("Y", 4, "Left", "Bottom") })
 	local range = counter("RangeCounter", "Range", "0", K.RED, 1, "TextButton", 56)
 	range.Text = ""
 	icon("Gear", "Settings", { Size = o2(34, 44), LayoutOrder = 4, S = { Size = o2(22, 30) }, T = { Size = o2(22, 31) }, Parent = range })
 	range.Parent = low
+
+	-- The boosts that run out by themselves, one picture each, only while they run (HUDController.Boosts). The name shows on
+	-- hover or a tap. On phones the row hangs into the empty top of the Range button.
+	local boosts = new("Frame", "Boosts", { Size = o2(400, 46), LayoutOrder = 0, ZIndex = 2, Visible = false, S = { Size = o2(230, 4) }, T = { Size = o2(230, 4) }, Parent = low }, { K.list("X", 14, "Left", "Top") })
+	for i, item in { { "Luck", "LuckPotion", "Luck Boost" }, { "Party", "ServerLuck", "Server Luck" }, { "Range", "RangePotion", "Range Boost" }, { "Cash", "Cash", "Money Boost" } } do
+		new("TextButton", item[1], { Text = "", LayoutOrder = i, Size = o2(0, 46), AutomaticSize = Enum.AutomaticSize.X, Visible = false, S = { Size = o2(0, 28) }, T = { Size = o2(0, 28) }, Parent = boosts }, {
+			K.list("X", 4, "Left", "Center"),
+			icon("Icon", item[2], { Size = o2(48, 48), LayoutOrder = 1, S = { Size = o2(30, 30) }, T = { Size = o2(30, 30) } }),
+			text("Mult", "x2", 34, { Size = o2(0, 46), AutomaticSize = Enum.AutomaticSize.X, TextColor3 = K.GOLD, LayoutOrder = 2, S = { Size = o2(0, 28), TextSize = 21 }, T = { Size = o2(0, 28), TextSize = 21 } }),
+			text("Time", "15:00", 28, { Size = o2(0, 46), AutomaticSize = Enum.AutomaticSize.X, LayoutOrder = 3, S = { Size = o2(0, 28), TextSize = 18 }, T = { Size = o2(0, 28), TextSize = 18 } }),
+			text("Title", item[3], 24, { Size = o2(0, 46), AutomaticSize = Enum.AutomaticSize.X, TextColor3 = K.GOLD, LayoutOrder = 4, Visible = false, S = { Size = o2(0, 28), TextSize = 17 }, T = { Size = o2(0, 28), TextSize = 17 } }),
+		})
+	end
 	counter("CashCounter", "Cash", "$0", K.MONEY, 2, "Frame", 52).Parent = low
 	for k, h in { S = 34, T = 35 } do
 		low.CashCounter:SetAttribute("W_Size", UDim2.new(1, 0, 0, 52))
@@ -157,15 +204,18 @@ return function()
 	end
 
 	-- The boost for friends in the server; a tap opens Roblox's invite window. Above the hotbar's line on phones.
-	new("TextButton", "FriendBoost", { Text = "", Size = o2(400, 48), LayoutOrder = 3, S = { Size = o2(190, 56) }, T = { Size = o2(190, 56) }, Parent = low }, {
+	new("Frame", "FriendBoost", { Size = o2(440, 48), LayoutOrder = 3, S = { Size = o2(230, 56) }, T = { Size = o2(230, 56) }, Parent = low }, {
 		K.list("X", 6, "Left", "Center"),
 		icon("Icon", "Friends", { Size = o2(46, 46), LayoutOrder = 1, S = { Size = o2(32, 32) }, T = { Size = o2(32, 32) } }),
 		text("Title", "Friend Boost", 30, { Size = o2(0, 46), AutomaticSize = Enum.AutomaticSize.X, LayoutOrder = 2, S = { Text = "Friends", Size = o2(0, 32), TextSize = 18 }, T = { Text = "Friends", Size = o2(0, 32), TextSize = 18 } }),
 		text("Value", "+0%", 32, { Size = o2(0, 46), AutomaticSize = Enum.AutomaticSize.X, TextColor3 = K.MONEY, LayoutOrder = 3, S = { Size = o2(0, 32), TextSize = 20 }, T = { Size = o2(0, 32), TextSize = 20 } }),
-		new("Frame", "Plus", { Size = o2(38, 38), BackgroundColor3 = rgb(76, 200, 60), LayoutOrder = 4, S = { Size = o2(28, 28) }, T = { Size = o2(28, 28) } }, {
-			K.corner(9), K.border(3), -- two bars: the font's own + sits off centre
-			new("Frame", "Across", { AnchorPoint = K.MID, Position = s2(0.5, 0.5), Size = s2(0.58, 0.18), BackgroundColor3 = K.WHITE }, { K.round() }),
-			new("Frame", "Down", { AnchorPoint = K.MID, Position = s2(0.5, 0.5), Size = s2(0.18, 0.58), BackgroundColor3 = K.WHITE }, { K.round() }),
+		-- The only part that can be pressed; larger than it looks, for thumbs.
+		new("TextButton", "Plus", { Text = "", Size = o2(48, 48), LayoutOrder = 4, S = { Size = o2(56, 56) }, T = { Size = o2(56, 56) } }, {
+			new("Frame", "Face", { AnchorPoint = v2(0, 0.5), Position = s2(0, 0.5), Size = o2(38, 38), BackgroundColor3 = rgb(76, 200, 60), S = { Size = o2(34, 34) }, T = { Size = o2(34, 34) } }, {
+				K.corner(9), K.border(3), -- two bars: the font's own + sits off centre
+				new("Frame", "Across", { AnchorPoint = K.MID, Position = s2(0.5, 0.5), Size = s2(0.58, 0.18), BackgroundColor3 = K.WHITE }, { K.round() }),
+				new("Frame", "Down", { AnchorPoint = K.MID, Position = s2(0.5, 0.5), Size = s2(0.18, 0.58), BackgroundColor3 = K.WHITE }, { K.round() }),
+			}),
 		}),
 	})
 
