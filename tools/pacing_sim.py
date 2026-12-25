@@ -26,7 +26,7 @@ def sim(seed,K=KP,D=DP,E=EP,bm=bmin,An=A,maxmin=9000,train=.5,throwgap=19,rate=1
     plan=dict(plan) if plan else None; found={}
     rnd=random.Random(seed)
     t=25.;rng=50.;cash=0.;k=d=e=0;rank=0
-    inc=[];times={};log=[];b=1;clock=throwgap;first=True;gift=False;trained=False
+    inc=[];times={};log=[];b=1;clock=throwgap;first=second=True;gift=False;trained=False
     dt=5.
     while t<maxmin*60 and b<12:
         t+=dt; mult=(1+.5*rank)*pay
@@ -56,6 +56,7 @@ def sim(seed,K=KP,D=DP,E=EP,bm=bmin,An=A,maxmin=9000,train=.5,throwgap=19,rate=1
             L=sum(math.log10(rnd.choice(faces[x])) for x in K[k][1]); s=10**(.12*L)
             z=rnd.choices(sizes,[w*s**n for n,w in enumerate(sw)])[0]
             if first: z=max(z,2.25); cash+=250; rng+=25; log.append((t/60,"first catch")) # Large at least, and the tutorial's first reward
+            elif second: a=max(a,(14,0),key=lambda a:a[0]); z=max(z,3.4); second=False; log.append((t/60,"second catch")) # GameConfig.EarlyThrows: Rare and Huge at least
             first=False
             add(a[0]*z*rnd.choices(muts,[w*s**(n/3) for n,w in enumerate(mw)])[0])
         while True:
